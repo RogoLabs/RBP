@@ -24791,7 +24791,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-0022",
+  "cve_id": "CVE-2026-28591",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -24825,7 +24825,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-28591",
+  "cve_id": "CVE-2026-0022",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -37129,9 +37129,9 @@
   "feed_count": 2,
   "dates": {
    "redhat": "2026-09-23",
-   "csaf": "2026-11-20"
+   "csaf": "2026-09-23"
   },
-  "refs": "csaf:Red Hat Product Security\tRHSA-2026:100749\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_100749.json;redhat:CVE-2026-84679",
+  "refs": "csaf:Red Hat Product Security\tRHSA-2026:71179\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_71179.json;redhat:CVE-2026-84679",
   "description": "automation-controller: automation-controller-container: automation-controller: the AWX_TASK_ENV setting applies arbitrary environment variables to the control-plane web and task processes, enabling TLS interception of external credentials",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -37151,7 +37151,7 @@
   "package": "CVE-2026-84679",
   "ecosystem": "",
   "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_100749.json",
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_71179.json",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-84679"
   },
   "veto_evaluated": false,
@@ -37345,9 +37345,9 @@
   "feed_count": 2,
   "dates": {
    "redhat": "2026-09-23",
-   "csaf": "2026-11-20"
+   "csaf": "2026-09-23"
   },
-  "refs": "csaf:Red Hat Product Security\tRHSA-2026:100765\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_100765.json;redhat:CVE-2026-84678",
+  "refs": "csaf:Red Hat Product Security\tRHSA-2026:71114\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_71114.json;redhat:CVE-2026-84678",
   "description": "automation-controller: automation-controller-container: automation-controller: GALAXY_TASK_ENV setting is not filtered for dynamic-linker / interpreter environment variables, allowing a system administrator to achieve code execution in the",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -37367,7 +37367,7 @@
   "package": "CVE-2026-84678",
   "ecosystem": "",
   "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_100765.json",
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_71114.json",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-84678"
   },
   "veto_evaluated": false,
@@ -45908,14 +45908,13 @@
   "cve_id": "CVE-2026-115936",
   "state": "RESERVED",
   "public_date": "2026-10-28",
-  "sources": "alas,debian,ubuntu,ubuntu-osv",
-  "feed_count": 4,
+  "sources": "alas,debian,ubuntu-osv",
+  "feed_count": 3,
   "dates": {
    "alas": "2026-10-28",
-   "ubuntu": "2026-10-28",
    "ubuntu-osv": "2026-10-28"
   },
-  "refs": "alas:CVE-2026-115936;debian:libio-compress-brotli-perl;ubuntu-osv:UBUNTU-CVE-2026-115936;ubuntu:CVE-2026-115936",
+  "refs": "alas:CVE-2026-115936;debian:libio-compress-brotli-perl;ubuntu-osv:UBUNTU-CVE-2026-115936",
   "description": "IO::Compress::Brotli versions from 0.004001 before 0.023 for Perl bundle a brotli library with an out-of-bounds write in the decoder.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -45937,7 +45936,6 @@
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-115936.html",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-115936",
-   "ubuntu": "https://ubuntu.com/security/CVE-2026-115936",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-115936"
   },
   "veto_evaluated": false,
@@ -45988,14 +45986,13 @@
   "cve_id": "CVE-2026-112818",
   "state": "RESERVED",
   "public_date": "2026-10-28",
-  "sources": "alpine,csaf,debian,ubuntu,ubuntu-osv",
-  "feed_count": 5,
+  "sources": "alpine,csaf,debian,ubuntu-osv",
+  "feed_count": 4,
   "dates": {
-   "ubuntu": "2026-10-28",
    "ubuntu-osv": "2026-10-28",
    "csaf": "2026-11-11"
   },
-  "refs": "alpine:git-annex;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22277-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22277-1.json;debian:git-annex;ubuntu-osv:UBUNTU-CVE-2026-112818;ubuntu:CVE-2026-112818",
+  "refs": "alpine:git-annex;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22277-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22277-1.json;debian:git-annex;ubuntu-osv:UBUNTU-CVE-2026-112818",
   "description": "git-annex",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -46018,7 +46015,6 @@
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-112818",
    "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22277-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-112818",
-   "ubuntu": "https://ubuntu.com/security/CVE-2026-112818",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-112818"
   },
   "veto_evaluated": false,
@@ -55517,9 +55513,9 @@
   "feed_count": 2,
   "dates": {
    "alas": "2026-11-19",
-   "csaf": "2026-11-20"
+   "csaf": "2026-11-27"
   },
-  "refs": "alas:CVE-2026-48841;csaf:SUSE Product Security Team\tCVE-2026-48841\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-48841.json",
+  "refs": "alas:CVE-2026-48841;csaf:SUSE Product Security Team\topenSUSE-SU-2026:12723-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12723-1.json",
   "description": "Integer overflow in uriparser ComposeQueryEngine, fixed in uriparser 1.0.3 (bundled in PHP 8.5.13 and 8.6.0)",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -55540,7 +55536,7 @@
   "ecosystem": "",
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-48841.html",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-48841.json"
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12723-1.json"
   },
   "veto_evaluated": false,
   "owner_nameable": false
