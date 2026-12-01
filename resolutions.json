@@ -4584,12 +4584,6 @@
   "CVE-2026-132262": {
    "first_public": "2026-11-17"
   },
-  "CVE-2026-132260": {
-   "first_public": "2026-11-17"
-  },
-  "CVE-2026-132256": {
-   "first_public": "2026-11-17"
-  },
   "CVE-2026-130170": {
    "first_public": "2026-11-17"
   },
@@ -4955,6 +4949,72 @@
   },
   "CVE-2026-107173": {
    "first_public": "2026-11-23"
+  },
+  "CVE-2026-46530": {
+   "first_public": "2026-06-15"
+  },
+  "CVE-2026-48481": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-84362": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-82401": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-108183": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-133995": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-133994": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-133992": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-133991": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-133989": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-131837": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-131836": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-131835": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-131834": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-131833": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-131832": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-131831": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-131830": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-131828": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-126961": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-61580": {
+   "first_public": "2026-11-24"
+  },
+  "CVE-2026-133996": {
+   "first_public": "2026-10-29"
   }
  },
  "resolved": [
@@ -32630,6 +32690,24 @@
    "published": "2026-11-27",
    "days_to_publish": 8,
    "closed_on": "2026-11-27"
+  },
+  {
+   "cve_id": "CVE-2026-132260",
+   "state": "PUBLISHED",
+   "transferred": false,
+   "first_public": "2026-11-17",
+   "published": "2026-11-25",
+   "days_to_publish": 8,
+   "closed_on": "2026-12-01"
+  },
+  {
+   "cve_id": "CVE-2026-132256",
+   "state": "PUBLISHED",
+   "transferred": false,
+   "first_public": "2026-11-17",
+   "published": "2026-11-25",
+   "days_to_publish": 8,
+   "closed_on": "2026-12-01"
   }
  ]
 }
