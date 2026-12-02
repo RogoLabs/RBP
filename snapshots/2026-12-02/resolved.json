@@ -1,0 +1,11 @@
+[
+ {
+  "cve_id": "CVE-2026-15268",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-08-05",
+  "published": "2026-12-01",
+  "days_to_publish": 118,
+  "closed_on": "2026-12-02"
+ }
+]
