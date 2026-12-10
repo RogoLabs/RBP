@@ -1,668 +1,362 @@
 [
  {
-  "cve_id": "CVE-2026-35511",
+  "cve_id": "CVE-2026-2574",
   "state": "PUBLISHED",
   "transferred": false,
-  "first_public": "2026-08-14",
-  "published": "2026-12-09",
-  "days_to_publish": 117,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-62944",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-52883",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-52882",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-52881",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-52847",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-49280",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-49273",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-47142",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-19496",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-23",
-  "published": "2026-12-09",
-  "days_to_publish": 139,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-61540",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-63507",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-54170",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-63624",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-54169",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-40932",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-42292",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-63013",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-63014",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77511",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-14",
-  "published": "2026-12-09",
-  "days_to_publish": 148,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77512",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-14",
-  "published": "2026-12-09",
-  "days_to_publish": 148,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77510",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-14",
-  "published": "2026-12-09",
-  "days_to_publish": 148,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77513",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-14",
-  "published": "2026-12-09",
-  "days_to_publish": 148,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77514",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-14",
-  "published": "2026-12-09",
-  "days_to_publish": 148,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77509",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-14",
-  "published": "2026-12-09",
-  "days_to_publish": 148,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77624",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77623",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-63348",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-64683",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-64681",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-64674",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-16",
-  "published": "2026-12-09",
-  "days_to_publish": 146,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-55080",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-63659",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77571",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-14",
-  "published": "2026-12-09",
-  "days_to_publish": 148,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77570",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-14",
-  "published": "2026-12-09",
-  "days_to_publish": 148,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-77569",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-14",
-  "published": "2026-12-09",
-  "days_to_publish": 148,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-81502",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-15",
-  "published": "2026-12-09",
-  "days_to_publish": 147,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-76594",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-02",
-  "published": "2026-12-09",
-  "days_to_publish": 98,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87053",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87054",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87055",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87056",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87049",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87050",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87051",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87052",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87057",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87058",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87059",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87060",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87061",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87062",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87063",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87064",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-87065",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-08",
-  "published": "2026-12-09",
-  "days_to_publish": 92,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-92218",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-09-16",
-  "published": "2026-12-09",
-  "days_to_publish": 84,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-92828",
-  "state": "REJECTED",
-  "transferred": false,
-  "first_public": "2026-09-16",
+  "first_public": "2026-02-16",
   "published": "2026-12-10",
-  "days_to_publish": null,
+  "days_to_publish": 297,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-92148",
+  "cve_id": "CVE-2026-55869",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-07-22",
+  "published": "2026-12-10",
+  "days_to_publish": 141,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-55868",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-07-22",
+  "published": "2026-12-10",
+  "days_to_publish": 141,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-67532",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-07-18",
+  "published": "2026-12-10",
+  "days_to_publish": 145,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-62678",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-07-17",
+  "published": "2026-12-10",
+  "days_to_publish": 146,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-71860",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-07-17",
+  "published": "2026-12-10",
+  "days_to_publish": 146,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-63631",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-07-17",
+  "published": "2026-12-10",
+  "days_to_publish": 146,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-87005",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-08-06",
+  "published": "2026-12-10",
+  "days_to_publish": 126,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-96785",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-07-20",
+  "published": "2026-12-10",
+  "days_to_publish": 143,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-96796",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-07-21",
+  "published": "2026-12-10",
+  "days_to_publish": 142,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-19772",
   "state": "PUBLISHED",
   "transferred": false,
   "first_public": "2026-09-18",
-  "published": "2026-12-09",
-  "days_to_publish": 82,
+  "published": "2026-12-10",
+  "days_to_publish": 83,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-74246",
+  "cve_id": "CVE-2026-97393",
   "state": "PUBLISHED",
   "transferred": false,
-  "first_public": "2026-09-28",
-  "published": "2026-12-09",
-  "days_to_publish": 72,
+  "first_public": "2026-07-21",
+  "published": "2026-12-10",
+  "days_to_publish": 142,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-96634",
+  "cve_id": "CVE-2026-63007",
   "state": "PUBLISHED",
   "transferred": false,
-  "first_public": "2026-10-30",
-  "published": "2026-12-09",
+  "first_public": "2026-07-21",
+  "published": "2026-12-10",
+  "days_to_publish": 142,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-63009",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-07-21",
+  "published": "2026-12-10",
+  "days_to_publish": 142,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-116470",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-10-23",
+  "published": "2026-12-10",
+  "days_to_publish": 48,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-101291",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-10-31",
+  "published": "2026-12-10",
   "days_to_publish": 40,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-96633",
+  "cve_id": "CVE-2026-116611",
   "state": "PUBLISHED",
   "transferred": false,
-  "first_public": "2026-10-30",
-  "published": "2026-12-09",
-  "days_to_publish": 40,
+  "first_public": "2026-11-08",
+  "published": "2026-12-10",
+  "days_to_publish": 32,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-96631",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-10-30",
-  "published": "2026-12-09",
-  "days_to_publish": 40,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-96632",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-10-30",
-  "published": "2026-12-09",
-  "days_to_publish": 40,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-96630",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-10-30",
-  "published": "2026-12-09",
-  "days_to_publish": 40,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-96629",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-10-30",
-  "published": "2026-12-09",
-  "days_to_publish": 40,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-111192",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-11-12",
-  "published": "2026-12-09",
-  "days_to_publish": 27,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-123873",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-11-13",
-  "published": "2026-12-09",
-  "days_to_publish": 26,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-130175",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-11-20",
-  "published": "2026-12-09",
-  "days_to_publish": 19,
-  "closed_on": "2026-12-10"
- },
- {
-  "cve_id": "CVE-2026-48481",
+  "cve_id": "CVE-2026-131837",
   "state": "PUBLISHED",
   "transferred": false,
   "first_public": "2026-11-24",
-  "published": "2026-12-09",
-  "days_to_publish": 15,
+  "published": "2026-12-10",
+  "days_to_publish": 16,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-133995",
+  "cve_id": "CVE-2026-131836",
   "state": "PUBLISHED",
   "transferred": false,
   "first_public": "2026-11-24",
-  "published": "2026-12-09",
-  "days_to_publish": 15,
+  "published": "2026-12-10",
+  "days_to_publish": 16,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-133994",
+  "cve_id": "CVE-2026-131835",
   "state": "PUBLISHED",
   "transferred": false,
   "first_public": "2026-11-24",
-  "published": "2026-12-09",
-  "days_to_publish": 15,
+  "published": "2026-12-10",
+  "days_to_publish": 16,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-133992",
+  "cve_id": "CVE-2026-131834",
   "state": "PUBLISHED",
   "transferred": false,
   "first_public": "2026-11-24",
-  "published": "2026-12-09",
-  "days_to_publish": 15,
+  "published": "2026-12-10",
+  "days_to_publish": 16,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-133991",
+  "cve_id": "CVE-2026-131833",
   "state": "PUBLISHED",
   "transferred": false,
   "first_public": "2026-11-24",
-  "published": "2026-12-09",
-  "days_to_publish": 15,
+  "published": "2026-12-10",
+  "days_to_publish": 16,
   "closed_on": "2026-12-10"
  },
  {
-  "cve_id": "CVE-2026-133989",
+  "cve_id": "CVE-2026-131832",
   "state": "PUBLISHED",
   "transferred": false,
   "first_public": "2026-11-24",
-  "published": "2026-12-09",
-  "days_to_publish": 15,
+  "published": "2026-12-10",
+  "days_to_publish": 16,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-131831",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-11-24",
+  "published": "2026-12-10",
+  "days_to_publish": 16,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-131830",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-11-24",
+  "published": "2026-12-10",
+  "days_to_publish": 16,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-131828",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-11-24",
+  "published": "2026-12-10",
+  "days_to_publish": 16,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-126961",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-11-24",
+  "published": "2026-12-10",
+  "days_to_publish": 16,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-133996",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-10-29",
+  "published": "2026-12-10",
+  "days_to_publish": 42,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-134008",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-01",
+  "published": "2026-12-10",
+  "days_to_publish": 9,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-146719",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-01",
+  "published": "2026-12-10",
+  "days_to_publish": 9,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-146718",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-01",
+  "published": "2026-12-10",
+  "days_to_publish": 9,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-146723",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-01",
+  "published": "2026-12-10",
+  "days_to_publish": 9,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-146724",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-01",
+  "published": "2026-12-10",
+  "days_to_publish": 9,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-146721",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-01",
+  "published": "2026-12-10",
+  "days_to_publish": 9,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-146722",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-01",
+  "published": "2026-12-10",
+  "days_to_publish": 9,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-146716",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-10-13",
+  "published": "2026-12-10",
+  "days_to_publish": 58,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-131826",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-03",
+  "published": "2026-12-10",
+  "days_to_publish": 7,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-131825",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-03",
+  "published": "2026-12-10",
+  "days_to_publish": 7,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-131824",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-03",
+  "published": "2026-12-10",
+  "days_to_publish": 7,
+  "closed_on": "2026-12-10"
+ },
+ {
+  "cve_id": "CVE-2026-131823",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-03",
+  "published": "2026-12-10",
+  "days_to_publish": 7,
   "closed_on": "2026-12-10"
  }
 ]
