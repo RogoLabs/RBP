@@ -3972,9 +3972,6 @@
   "CVE-2026-130824": {
    "first_public": "2026-11-17"
   },
-  "CVE-2026-130448": {
-   "first_public": "2026-11-18"
-  },
   "CVE-2026-111859": {
    "first_public": "2026-11-18"
   },
@@ -4096,9 +4093,6 @@
    "first_public": "2026-11-25"
   },
   "CVE-2026-13000": {
-   "first_public": "2026-11-25"
-  },
-  "CVE-2026-133623": {
    "first_public": "2026-11-25"
   },
   "CVE-2026-113784": {
@@ -38231,6 +38225,24 @@
    "published": "2026-12-11",
    "days_to_publish": 49,
    "closed_on": "2026-12-12"
+  },
+  {
+   "cve_id": "CVE-2026-130448",
+   "state": "PUBLISHED",
+   "transferred": false,
+   "first_public": "2026-11-18",
+   "published": "2026-12-13",
+   "days_to_publish": 25,
+   "closed_on": "2026-12-13"
+  },
+  {
+   "cve_id": "CVE-2026-133623",
+   "state": "PUBLISHED",
+   "transferred": false,
+   "first_public": "2026-11-25",
+   "published": "2026-12-13",
+   "days_to_publish": 18,
+   "closed_on": "2026-12-13"
   }
  ]
 }

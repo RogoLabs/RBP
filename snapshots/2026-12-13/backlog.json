@@ -20091,7 +20091,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-28591",
+  "cve_id": "CVE-2026-0022",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -20125,7 +20125,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-0022",
+  "cve_id": "CVE-2026-28591",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -47874,6 +47874,88 @@
   "owner_nameable": false
  },
  {
+  "cve_id": "CVE-2026-133669",
+  "state": "RESERVED",
+  "public_date": "2026-11-20",
+  "sources": "csaf,debian,redhat,ubuntu,ubuntu-osv",
+  "feed_count": 5,
+  "dates": {
+   "ubuntu": "2026-11-26",
+   "ubuntu-osv": "2026-11-26",
+   "redhat": "2026-11-20",
+   "csaf": "2026-11-20"
+  },
+  "refs": "csaf:Red Hat Product Security\tCVE-2026-133669\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-133669.json;debian:tnef;redhat:CVE-2026-133669;ubuntu-osv:UBUNTU-CVE-2026-133669;ubuntu:CVE-2026-133669",
+  "description": "tnef",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 23,
+  "clock_known": true,
+  "hours_public": 552,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-11-20",
+  "advisory_days_public": 23,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "tnef",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-133669.json",
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-133669",
+   "redhat": "https://access.redhat.com/security/cve/CVE-2026-133669",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-133669",
+   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-133669"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-133668",
+  "state": "RESERVED",
+  "public_date": "2026-11-20",
+  "sources": "csaf,debian,redhat,ubuntu,ubuntu-osv",
+  "feed_count": 5,
+  "dates": {
+   "ubuntu": "2026-11-26",
+   "ubuntu-osv": "2026-11-26",
+   "redhat": "2026-11-20",
+   "csaf": "2026-11-20"
+  },
+  "refs": "csaf:Red Hat Product Security\tCVE-2026-133668\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-133668.json;debian:tnef;redhat:CVE-2026-133668;ubuntu-osv:UBUNTU-CVE-2026-133668;ubuntu:CVE-2026-133668",
+  "description": "tnef",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 23,
+  "clock_known": true,
+  "hours_public": 552,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-11-20",
+  "advisory_days_public": 23,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "tnef",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-133668.json",
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-133668",
+   "redhat": "https://access.redhat.com/security/cve/CVE-2026-133668",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-133668",
+   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-133668"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
   "cve_id": "CVE-2026-124749",
   "state": "RESERVED",
   "public_date": "2026-11-20",
@@ -47904,84 +47986,6 @@
   "source_urls": {
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-124749",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-124749"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-133669",
-  "state": "RESERVED",
-  "public_date": "2026-11-20",
-  "sources": "csaf,debian,redhat,ubuntu-osv",
-  "feed_count": 4,
-  "dates": {
-   "ubuntu-osv": "2026-11-26",
-   "redhat": "2026-11-20",
-   "csaf": "2026-11-20"
-  },
-  "refs": "csaf:Red Hat Product Security\tCVE-2026-133669\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-133669.json;debian:tnef;redhat:CVE-2026-133669;ubuntu-osv:UBUNTU-CVE-2026-133669",
-  "description": "tnef",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 23,
-  "clock_known": true,
-  "hours_public": 552,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-11-20",
-  "advisory_days_public": 23,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "tnef",
-  "ecosystem": "",
-  "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-133669.json",
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-133669",
-   "redhat": "https://access.redhat.com/security/cve/CVE-2026-133669",
-   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-133669"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-133668",
-  "state": "RESERVED",
-  "public_date": "2026-11-20",
-  "sources": "csaf,debian,redhat,ubuntu-osv",
-  "feed_count": 4,
-  "dates": {
-   "ubuntu-osv": "2026-11-26",
-   "redhat": "2026-11-20",
-   "csaf": "2026-11-20"
-  },
-  "refs": "csaf:Red Hat Product Security\tCVE-2026-133668\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-133668.json;debian:tnef;redhat:CVE-2026-133668;ubuntu-osv:UBUNTU-CVE-2026-133668",
-  "description": "tnef",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 23,
-  "clock_known": true,
-  "hours_public": 552,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-11-20",
-  "advisory_days_public": 23,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "tnef",
-  "ecosystem": "",
-  "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-133668.json",
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-133668",
-   "redhat": "https://access.redhat.com/security/cve/CVE-2026-133668",
-   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-133668"
   },
   "veto_evaluated": false,
   "owner_nameable": false
@@ -48059,45 +48063,6 @@
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-143879",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-143879",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-143879"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-130448",
-  "state": "RESERVED",
-  "public_date": "2026-11-21",
-  "sources": "alas,csaf,debian,ubuntu-osv",
-  "feed_count": 4,
-  "dates": {
-   "alas": "2026-11-24",
-   "ubuntu-osv": "2026-11-23",
-   "csaf": "2026-11-21"
-  },
-  "refs": "alas:CVE-2026-130448;csaf:SUSE Product Security Team\tCVE-2026-130448\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-130448.json;debian:wireshark;ubuntu-osv:UBUNTU-CVE-2026-130448",
-  "description": "The attached capture contains Exported PDU metadata that creates a 24-byte struct tcpinfo object and selects the rtp.rfc2198 dissector.",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 22,
-  "clock_known": true,
-  "hours_public": 528,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-11-21",
-  "advisory_days_public": 22,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "wireshark",
-  "ecosystem": "",
-  "source_urls": {
-   "alas": "https://explore.alas.aws.amazon.com/CVE-2026-130448.html",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-130448.json",
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-130448",
-   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-130448"
   },
   "veto_evaluated": false,
   "owner_nameable": false
@@ -48181,14 +48146,15 @@
   "cve_id": "CVE-2026-135330",
   "state": "RESERVED",
   "public_date": "2026-11-23",
-  "sources": "csaf,debian,redhat,ubuntu-osv",
-  "feed_count": 4,
+  "sources": "csaf,debian,redhat,ubuntu,ubuntu-osv",
+  "feed_count": 5,
   "dates": {
+   "ubuntu": "2026-11-30",
    "ubuntu-osv": "2026-11-30",
    "redhat": "2026-11-23",
    "csaf": "2026-11-23"
   },
-  "refs": "csaf:Red Hat Product Security\tCVE-2026-135330\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135330.json;debian:catdoc;redhat:CVE-2026-135330;ubuntu-osv:UBUNTU-CVE-2026-135330",
+  "refs": "csaf:Red Hat Product Security\tCVE-2026-135330\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135330.json;debian:catdoc;redhat:CVE-2026-135330;ubuntu-osv:UBUNTU-CVE-2026-135330;ubuntu:CVE-2026-135330",
   "description": "catdoc",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -48211,7 +48177,84 @@
    "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135330.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-135330",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-135330",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-135330",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-135330"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-135102",
+  "state": "RESERVED",
+  "public_date": "2026-11-23",
+  "sources": "csaf,redhat,ubuntu",
+  "feed_count": 3,
+  "dates": {
+   "ubuntu": "2026-11-30",
+   "redhat": "2026-11-23",
+   "csaf": "2026-11-23"
+  },
+  "refs": "csaf:Red Hat Product Security\tCVE-2026-135102\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135102.json;redhat:CVE-2026-135102;ubuntu:CVE-2026-135102",
+  "description": "CVE-2026-135102",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 20,
+  "clock_known": true,
+  "hours_public": 480,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-11-23",
+  "advisory_days_public": 20,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "CVE-2026-135102",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135102.json",
+   "redhat": "https://access.redhat.com/security/cve/CVE-2026-135102",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-135102"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-135101",
+  "state": "RESERVED",
+  "public_date": "2026-11-23",
+  "sources": "csaf,redhat,ubuntu",
+  "feed_count": 3,
+  "dates": {
+   "ubuntu": "2026-11-30",
+   "redhat": "2026-11-23",
+   "csaf": "2026-11-23"
+  },
+  "refs": "csaf:Red Hat Product Security\tCVE-2026-135101\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135101.json;redhat:CVE-2026-135101;ubuntu:CVE-2026-135101",
+  "description": "CVE-2026-135101",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 20,
+  "clock_known": true,
+  "hours_public": 480,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-11-23",
+  "advisory_days_public": 20,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "CVE-2026-135101",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135101.json",
+   "redhat": "https://access.redhat.com/security/cve/CVE-2026-135101",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-135101"
   },
   "veto_evaluated": false,
   "owner_nameable": false
@@ -48248,78 +48291,6 @@
   "source_urls": {
    "csaf": "https://advisories.ncsc.nl/csaf/v2/2026/ncsc-2026-0526.json",
    "ghsa-repos": "https://github.com/GeoWebCache/geowebcache/security/advisories/GHSA-xqwh-vc83-cp7g"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-135101",
-  "state": "RESERVED",
-  "public_date": "2026-11-23",
-  "sources": "csaf,redhat",
-  "feed_count": 2,
-  "dates": {
-   "redhat": "2026-11-23",
-   "csaf": "2026-11-23"
-  },
-  "refs": "csaf:Red Hat Product Security\tCVE-2026-135101\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135101.json;redhat:CVE-2026-135101",
-  "description": "libkrun: Windows virtio-fs symlink creation writes the link's metadata to the target file",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 20,
-  "clock_known": true,
-  "hours_public": 480,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-11-23",
-  "advisory_days_public": 20,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "CVE-2026-135101",
-  "ecosystem": "",
-  "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135101.json",
-   "redhat": "https://access.redhat.com/security/cve/CVE-2026-135101"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-135102",
-  "state": "RESERVED",
-  "public_date": "2026-11-23",
-  "sources": "csaf,redhat",
-  "feed_count": 2,
-  "dates": {
-   "redhat": "2026-11-23",
-   "csaf": "2026-11-23"
-  },
-  "refs": "csaf:Red Hat Product Security\tCVE-2026-135102\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135102.json;redhat:CVE-2026-135102",
-  "description": "libkrun: Windows virtio-fs rename and link with a trailing dot or space act on another entry, bypassing guest sticky-bit checks",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 20,
-  "clock_known": true,
-  "hours_public": 480,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-11-23",
-  "advisory_days_public": 20,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "CVE-2026-135102",
-  "ecosystem": "",
-  "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-135102.json",
-   "redhat": "https://access.redhat.com/security/cve/CVE-2026-135102"
   },
   "veto_evaluated": false,
   "owner_nameable": false
@@ -48631,40 +48602,6 @@
   "ecosystem": "",
   "source_urls": {
    "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-13000.json"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-133623",
-  "state": "RESERVED",
-  "public_date": "2026-11-25",
-  "sources": "csaf",
-  "feed_count": 1,
-  "dates": {
-   "csaf": "2026-11-25"
-  },
-  "refs": "csaf:SUSE Product Security Team\tCVE-2026-133623\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-133623.json",
-  "description": "CVE-2026-133623",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 18,
-  "clock_known": true,
-  "hours_public": 432,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-11-25",
-  "advisory_days_public": 18,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "",
-  "ecosystem": "",
-  "source_urls": {
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-133623.json"
   },
   "veto_evaluated": false,
   "owner_nameable": false
@@ -49051,14 +48988,15 @@
   "cve_id": "CVE-2026-115839",
   "state": "RESERVED",
   "public_date": "2026-11-27",
-  "sources": "alas,debian,osv,ubuntu-osv",
-  "feed_count": 4,
+  "sources": "alas,debian,osv,ubuntu,ubuntu-osv",
+  "feed_count": 5,
   "dates": {
    "alas": "2026-11-30",
+   "ubuntu": "2026-11-30",
    "ubuntu-osv": "2026-11-30",
    "osv": "2026-11-27"
   },
-  "refs": "alas:CVE-2026-115839;debian:rust-sequoia-openpgp;osv:crates.io:sequoia-openpgp;ubuntu-osv:UBUNTU-CVE-2026-115839",
+  "refs": "alas:CVE-2026-115839;debian:rust-sequoia-openpgp;osv:crates.io:sequoia-openpgp;ubuntu-osv:UBUNTU-CVE-2026-115839;ubuntu:CVE-2026-115839",
   "description": "Sequoia OpenPGP versions prior to 2.5.0 incorrectly accept RSA public keys with an exponent of 1 when using the Nettle and OpenSSL cryptographic backends.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -49081,6 +49019,7 @@
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-115839.html",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-115839",
    "osv": "https://osv.dev/list?q=CVE-2026-115839",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-115839",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-115839"
   },
   "veto_evaluated": false,
@@ -49090,14 +49029,15 @@
   "cve_id": "CVE-2026-123917",
   "state": "RESERVED",
   "public_date": "2026-11-27",
-  "sources": "alas,csaf,debian,ubuntu-osv",
-  "feed_count": 4,
+  "sources": "alas,csaf,debian,ubuntu,ubuntu-osv",
+  "feed_count": 5,
   "dates": {
    "alas": "2026-11-27",
+   "ubuntu": "2026-11-27",
    "ubuntu-osv": "2026-11-27",
    "csaf": "2026-12-05"
   },
-  "refs": "alas:CVE-2026-123917;csaf:SUSE Product Security Team\topenSUSE-SU-2026:12782-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12782-1.json;debian:open-vm-tools;ubuntu-osv:UBUNTU-CVE-2026-123917",
+  "refs": "alas:CVE-2026-123917;csaf:SUSE Product Security Team\topenSUSE-SU-2026:12782-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12782-1.json;debian:open-vm-tools;ubuntu-osv:UBUNTU-CVE-2026-123917;ubuntu:CVE-2026-123917",
   "description": "open-vm-tools contains a denial-of-service vulnerability in VGAuth service.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -49120,6 +49060,7 @@
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-123917.html",
    "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_12782-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-123917",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-123917",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-123917"
   },
   "veto_evaluated": false,
@@ -49443,12 +49384,13 @@
   "cve_id": "CVE-2026-131961",
   "state": "RESERVED",
   "public_date": "2026-11-30",
-  "sources": "debian,ubuntu-osv",
-  "feed_count": 2,
+  "sources": "debian,ubuntu,ubuntu-osv",
+  "feed_count": 3,
   "dates": {
+   "ubuntu": "2026-11-30",
    "ubuntu-osv": "2026-11-30"
   },
-  "refs": "debian:ark;ubuntu-osv:UBUNTU-CVE-2026-131961",
+  "refs": "debian:ark;ubuntu-osv:UBUNTU-CVE-2026-131961;ubuntu:CVE-2026-131961",
   "description": "[maliciously crafted archive can write files outside the extraction directory]",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -49469,6 +49411,7 @@
   "ecosystem": "",
   "source_urls": {
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-131961",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-131961",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-131961"
   },
   "veto_evaluated": false,
@@ -49587,15 +49530,16 @@
   "cve_id": "CVE-2026-141380",
   "state": "RESERVED",
   "public_date": "2026-12-01",
-  "sources": "alas,csaf,debian,redhat,ubuntu-osv",
-  "feed_count": 5,
+  "sources": "alas,csaf,debian,redhat,ubuntu,ubuntu-osv",
+  "feed_count": 6,
   "dates": {
    "alas": "2026-12-02",
+   "ubuntu": "2026-12-03",
    "ubuntu-osv": "2026-12-03",
    "redhat": "2026-12-01",
    "csaf": "2026-12-01"
   },
-  "refs": "alas:CVE-2026-141380;csaf:Red Hat Product Security\tCVE-2026-141380\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-141380.json;debian:netkit-telnet-ssl;redhat:CVE-2026-141380;ubuntu-osv:UBUNTU-CVE-2026-141380",
+  "refs": "alas:CVE-2026-141380;csaf:Red Hat Product Security\tCVE-2026-141380\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-141380.json;debian:netkit-telnet-ssl;redhat:CVE-2026-141380;ubuntu-osv:UBUNTU-CVE-2026-141380;ubuntu:CVE-2026-141380",
   "description": "A flaw was found in telnet.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -49619,6 +49563,7 @@
    "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-141380.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-141380",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-141380",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-141380",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-141380"
   },
   "veto_evaluated": false,
@@ -49628,13 +49573,14 @@
   "cve_id": "CVE-2026-118490",
   "state": "RESERVED",
   "public_date": "2026-12-01",
-  "sources": "alas,debian,ubuntu-osv",
-  "feed_count": 3,
+  "sources": "alas,debian,ubuntu,ubuntu-osv",
+  "feed_count": 4,
   "dates": {
    "alas": "2026-12-01",
+   "ubuntu": "2026-12-02",
    "ubuntu-osv": "2026-12-02"
   },
-  "refs": "alas:CVE-2026-118490;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-118490",
+  "refs": "alas:CVE-2026-118490;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-118490;ubuntu:CVE-2026-118490",
   "description": "A vulnerability in QEMU's network packet handling allows short Ethernet packets to be transmitted without the required padding when using certain network backends, including socket and datagram backends.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -49656,6 +49602,7 @@
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-118490.html",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-118490",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-118490",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-118490"
   },
   "veto_evaluated": false,
@@ -50668,7 +50615,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-80015",
+  "cve_id": "CVE-2026-59052",
   "state": "RESERVED",
   "public_date": "2026-12-01",
   "sources": "samsung",
@@ -50702,7 +50649,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-59052",
+  "cve_id": "CVE-2026-80015",
   "state": "RESERVED",
   "public_date": "2026-12-01",
   "sources": "samsung",
@@ -50739,13 +50686,14 @@
   "cve_id": "CVE-2026-127233",
   "state": "RESERVED",
   "public_date": "2026-12-02",
-  "sources": "alas,debian,ubuntu-osv",
-  "feed_count": 3,
+  "sources": "alas,debian,ubuntu,ubuntu-osv",
+  "feed_count": 4,
   "dates": {
    "alas": "2026-12-08",
+   "ubuntu": "2026-12-02",
    "ubuntu-osv": "2026-12-02"
   },
-  "refs": "alas:CVE-2026-127233;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-127233",
+  "refs": "alas:CVE-2026-127233;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-127233;ubuntu:CVE-2026-127233",
   "description": "A heap out-of-bounds read vulnerability exists in QEMU's network checksum calculation implementation.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50767,6 +50715,7 @@
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-127233.html",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-127233",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-127233",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-127233"
   },
   "veto_evaluated": false,
@@ -50776,13 +50725,14 @@
   "cve_id": "CVE-2026-132127",
   "state": "RESERVED",
   "public_date": "2026-12-02",
-  "sources": "alas,debian,ubuntu-osv",
-  "feed_count": 3,
+  "sources": "alas,debian,ubuntu,ubuntu-osv",
+  "feed_count": 4,
   "dates": {
    "alas": "2026-12-04",
+   "ubuntu": "2026-12-02",
    "ubuntu-osv": "2026-12-02"
   },
-  "refs": "alas:CVE-2026-132127;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-132127",
+  "refs": "alas:CVE-2026-132127;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-132127;ubuntu:CVE-2026-132127",
   "description": "A buffer bounds validation vulnerability exists in QEMU's PAPR virtual SCSI (vSCSI) device implementation.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50804,6 +50754,7 @@
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-132127.html",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-132127",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-132127",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-132127"
   },
   "veto_evaluated": false,
@@ -50813,13 +50764,14 @@
   "cve_id": "CVE-2026-118594",
   "state": "RESERVED",
   "public_date": "2026-12-02",
-  "sources": "alas,debian,ubuntu-osv",
-  "feed_count": 3,
+  "sources": "alas,debian,ubuntu,ubuntu-osv",
+  "feed_count": 4,
   "dates": {
    "alas": "2026-12-04",
+   "ubuntu": "2026-12-02",
    "ubuntu-osv": "2026-12-02"
   },
-  "refs": "alas:CVE-2026-118594;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-118594",
+  "refs": "alas:CVE-2026-118594;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-118594;ubuntu:CVE-2026-118594",
   "description": "A heap memory disclosure vulnerability exists in QEMU's QED block driver due to an incorrect cluster size calculation in the `qed_bytes_to_clusters()` function.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50841,6 +50793,7 @@
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-118594.html",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-118594",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-118594",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-118594"
   },
   "veto_evaluated": false,
@@ -50850,13 +50803,14 @@
   "cve_id": "CVE-2026-50625",
   "state": "RESERVED",
   "public_date": "2026-12-02",
-  "sources": "alas,debian,ubuntu-osv",
-  "feed_count": 3,
+  "sources": "alas,debian,ubuntu,ubuntu-osv",
+  "feed_count": 4,
   "dates": {
    "alas": "2026-12-04",
+   "ubuntu": "2026-12-02",
    "ubuntu-osv": "2026-12-02"
   },
-  "refs": "alas:CVE-2026-50625;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-50625",
+  "refs": "alas:CVE-2026-50625;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-50625;ubuntu:CVE-2026-50625",
   "description": "A use-after-free vulnerability exists in QEMU's virtio-crypto device implementation.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50878,6 +50832,7 @@
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-50625.html",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-50625",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-50625",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-50625"
   },
   "veto_evaluated": false,
@@ -50887,13 +50842,14 @@
   "cve_id": "CVE-2026-128868",
   "state": "RESERVED",
   "public_date": "2026-12-02",
-  "sources": "alas,debian,ubuntu-osv",
-  "feed_count": 3,
+  "sources": "alas,debian,ubuntu,ubuntu-osv",
+  "feed_count": 4,
   "dates": {
    "alas": "2026-12-04",
+   "ubuntu": "2026-12-02",
    "ubuntu-osv": "2026-12-02"
   },
-  "refs": "alas:CVE-2026-128868;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-128868",
+  "refs": "alas:CVE-2026-128868;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-128868;ubuntu:CVE-2026-128868",
   "description": "A re-entrancy vulnerability exists in QEMU's RTL8139 network device emulation.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50915,6 +50871,7 @@
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-128868.html",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-128868",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-128868",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-128868"
   },
   "veto_evaluated": false,
@@ -51519,14 +51476,15 @@
   "cve_id": "CVE-2026-142094",
   "state": "RESERVED",
   "public_date": "2026-12-03",
-  "sources": "alas,alpine,csaf,debian,ubuntu-osv",
-  "feed_count": 5,
+  "sources": "alas,alpine,csaf,debian,ubuntu,ubuntu-osv",
+  "feed_count": 6,
   "dates": {
    "alas": "2026-12-05",
+   "ubuntu": "2026-12-03",
    "ubuntu-osv": "2026-12-03",
    "csaf": "2026-12-03"
   },
-  "refs": "alas:CVE-2026-142094;alpine:openvpn;csaf:Bundesamt f\u00fcr Sicherheit in der Informationstechnik\tWID-SEC-W-2026-4986\thttps://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4986.json;debian:openvpn;ubuntu-osv:UBUNTU-CVE-2026-142094",
+  "refs": "alas:CVE-2026-142094;alpine:openvpn;csaf:Bundesamt f\u00fcr Sicherheit in der Informationstechnik\tWID-SEC-W-2026-4986\thttps://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4986.json;debian:openvpn;ubuntu-osv:UBUNTU-CVE-2026-142094;ubuntu:CVE",
   "description": "A denial-of-service vulnerability exists in OpenVPN due to improper handling of UDP datagrams originating from unspecified source addresses.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -51550,6 +51508,7 @@
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-142094",
    "csaf": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4986.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-142094",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-142094",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-142094"
   },
   "veto_evaluated": false,
