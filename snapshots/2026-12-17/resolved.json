@@ -1,0 +1,11 @@
+[
+ {
+  "cve_id": "CVE-2026-154580",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-09",
+  "published": "2026-12-16",
+  "days_to_publish": 7,
+  "closed_on": "2026-12-17"
+ }
+]
