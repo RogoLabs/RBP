@@ -2247,9 +2247,6 @@
   "CVE-2026-93408": {
    "first_public": "2026-08-14"
   },
-  "CVE-2026-93407": {
-   "first_public": "2026-07-20"
-  },
   "CVE-2026-82374": {
    "first_public": "2026-09-17"
   },
@@ -4841,6 +4838,9 @@
   },
   "CVE-2026-127038": {
    "first_public": "2026-11-12"
+  },
+  "CVE-2026-125308": {
+   "first_public": "2026-11-05"
   }
  },
  "resolved": [
@@ -39490,6 +39490,15 @@
    "first_public": "2026-12-09",
    "published": "2026-12-18",
    "days_to_publish": 9,
+   "closed_on": "2026-12-18"
+  },
+  {
+   "cve_id": "CVE-2026-93407",
+   "state": "PUBLISHED",
+   "transferred": false,
+   "first_public": "2026-07-20",
+   "published": "2026-12-18",
+   "days_to_publish": 151,
    "closed_on": "2026-12-18"
   }
  ]

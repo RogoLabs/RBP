@@ -1,11 +1,11 @@
 [
  {
-  "cve_id": "CVE-2026-154903",
+  "cve_id": "CVE-2026-93407",
   "state": "PUBLISHED",
   "transferred": false,
-  "first_public": "2026-12-09",
+  "first_public": "2026-07-20",
   "published": "2026-12-18",
-  "days_to_publish": 9,
+  "days_to_publish": 151,
   "closed_on": "2026-12-18"
  }
 ]
