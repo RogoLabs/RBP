@@ -1,20 +1,11 @@
 [
  {
-  "cve_id": "CVE-2026-86072",
+  "cve_id": "CVE-2026-154903",
   "state": "PUBLISHED",
   "transferred": false,
-  "first_public": "2026-07-21",
-  "published": "2026-12-17",
-  "days_to_publish": 149,
-  "closed_on": "2026-12-18"
- },
- {
-  "cve_id": "CVE-2026-93417",
-  "state": "PUBLISHED",
-  "transferred": false,
-  "first_public": "2026-07-21",
-  "published": "2026-12-17",
-  "days_to_publish": 149,
+  "first_public": "2026-12-09",
+  "published": "2026-12-18",
+  "days_to_publish": 9,
   "closed_on": "2026-12-18"
  }
 ]
