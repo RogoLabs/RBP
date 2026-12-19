@@ -1,32 +1,34 @@
 {
- "baseline_scored_at": "2026-09-08T18:58:56+00:00",
+ "baseline_scored_at": "2026-12-19T16:47:23+00:00",
  "feeds": {
   "acronis": {
-   "cnas_new_effective": 0,
-   "cnas_new_effective_names": [],
+   "cnas_new_effective": 1,
+   "cnas_new_effective_names": [
+    "Acronis"
+   ],
    "combine": "union",
    "lead_n": 21,
-   "unpublished_n": 3,
-   "verdict": "redundant",
-   "wall_seconds": 2.9
+   "unpublished_n": 4,
+   "verdict": "detecting",
+   "wall_seconds": 3.1
   },
   "alas": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 992,
-   "unpublished_n": 123,
+   "lead_n": 1244,
+   "unpublished_n": 147,
    "verdict": "redundant",
-   "wall_seconds": 1.1
+   "wall_seconds": 1.2
   },
   "alpine": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
    "lead_n": 0,
-   "unpublished_n": 158,
+   "unpublished_n": 244,
    "verdict": "redundant",
-   "wall_seconds": 5.7
+   "wall_seconds": 5.5
   },
   "arch": {
    "cnas_new_effective": 0,
@@ -35,7 +37,7 @@
    "lead_n": 0,
    "unpublished_n": 0,
    "verdict": "unmeasurable",
-   "wall_seconds": 1.5
+   "wall_seconds": 1.8
   },
   "broadcom": {
    "cnas_new_effective": 1,
@@ -43,251 +45,223 @@
     "ca"
    ],
    "combine": "union",
-   "lead_n": 152,
-   "unpublished_n": 36,
+   "lead_n": 248,
+   "unpublished_n": 3,
    "verdict": "detecting",
-   "wall_seconds": 1.1
+   "wall_seconds": 1.2
   },
   "certcc": {
-   "cnas_new_effective": 0,
-   "cnas_new_effective_names": [],
+   "cnas_new_effective": 2,
+   "cnas_new_effective_names": [
+    "Insyde",
+    "twcert"
+   ],
    "combine": "union",
-   "lead_n": 56,
-   "unpublished_n": 16,
-   "verdict": "redundant",
-   "wall_seconds": 15.2
+   "lead_n": 65,
+   "unpublished_n": 17,
+   "verdict": "detecting",
+   "wall_seconds": 16.2
   },
   "csaf": {
-   "cnas_new_effective": 64,
+   "cnas_new_effective": 46,
    "cnas_new_effective_names": [
-    "Absolute",
     "Axis",
     "BD",
     "BT",
     "Baxter",
-    "CIRCL",
-    "CSA",
     "Carrier",
     "Citrix",
-    "Commvault",
-    "ConnectWise",
     "CyberDanube",
     "DEVOLUTIONS",
     "Danfoss",
     "Dragos",
-    "Eaton",
-    "Esri",
     "Fortra",
-    "GEN",
     "GE_Vernova",
     "GitHub_P",
     "HCL",
     "Hanwha_Vision",
     "Hitachi_Energy",
     "Honeywell",
-    "INCD",
-    "Insyde",
+    "Kaspersky",
     "Mandiant",
     "Medtronic",
     "Moxa",
     "N-able",
-    "NCSC-FI",
     "NCSC-NL",
     "NetScaler",
     "Octopus",
-    "Omnissa",
-    "PTC",
-    "Pega",
-    "Phoenix",
     "SEC-VLab",
     "SICK_AG",
     "SN",
     "Salesforce",
-    "Sophos",
+    "Silabs",
     "Tanium",
     "Trellix",
     "Ubiquiti",
-    "Wiz",
     "Xerox",
     "YokogawaGroup",
     "Zohocorp",
     "Zoom",
-    "Zscaler",
     "Zyxel",
     "atlassian",
     "avaya",
-    "blackberry",
     "jci",
     "juniper",
     "krcert",
     "netapp",
     "palo_alto",
-    "tibco",
-    "twcert"
+    "wibu"
    ],
    "combine": "union",
-   "lead_n": 11235,
-   "unpublished_n": 820,
+   "lead_n": 7419,
+   "unpublished_n": 501,
    "verdict": "detecting",
-   "wall_seconds": 990.6
+   "wall_seconds": 1384.4
   },
   "debian": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
    "lead_n": 0,
-   "unpublished_n": 341,
+   "unpublished_n": 426,
    "verdict": "redundant",
-   "wall_seconds": 2.3
+   "wall_seconds": 2.8
   },
   "ghsa": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 4312,
-   "unpublished_n": 345,
+   "lead_n": 4838,
+   "unpublished_n": 42,
    "verdict": "redundant",
-   "wall_seconds": 264.8
+   "wall_seconds": 273.5
   },
   "ghsa-repos": {
-   "cnas_new_effective": 2,
+   "cnas_new_effective": 5,
    "cnas_new_effective_names": [
+    "Okta",
     "ThinkstAppliedResearch",
-    "netflix"
+    "chainguard",
+    "netflix",
+    "postiz"
    ],
    "combine": "union",
-   "lead_n": 6592,
-   "unpublished_n": 1368,
+   "lead_n": 9313,
+   "unpublished_n": 678,
    "verdict": "detecting",
-   "wall_seconds": 145.4
+   "wall_seconds": 193.7
   },
   "jvn": {
-   "cnas_new_effective": 3,
+   "cnas_new_effective": 4,
    "cnas_new_effective_names": [
     "NEC",
     "OMRON",
-    "Panasonic_Holdings_Corporation"
+    "Panasonic_Holdings_Corporation",
+    "Xerox"
    ],
    "combine": "union",
-   "lead_n": 658,
-   "unpublished_n": 9,
+   "lead_n": 707,
+   "unpublished_n": 13,
    "verdict": "detecting",
-   "wall_seconds": 9.8
+   "wall_seconds": 8.2
   },
   "mozilla": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 169,
-   "unpublished_n": 1,
+   "lead_n": 171,
+   "unpublished_n": 0,
    "verdict": "redundant",
-   "wall_seconds": 11.2
+   "wall_seconds": 11.1
   },
   "msrc": {
+   "cnas_new_effective": 1,
+   "cnas_new_effective_names": [
+    "twcert"
+   ],
+   "combine": "union",
+   "lead_n": 473,
+   "unpublished_n": 11,
+   "verdict": "detecting",
+   "wall_seconds": 11.7
+  },
+  "osv": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 7453,
-   "unpublished_n": 972,
+   "lead_n": 8275,
+   "unpublished_n": 133,
    "verdict": "redundant",
-   "wall_seconds": 12.2
-  },
-  "osv": {
-   "cnas_new_effective": 1,
-   "cnas_new_effective_names": [
-    "Kong"
-   ],
-   "combine": "union",
-   "lead_n": 6616,
-   "unpublished_n": 639,
-   "verdict": "detecting",
-   "wall_seconds": 17.5
+   "wall_seconds": 16.5
   },
   "redhat": {
-   "cnas_new_effective": 3,
+   "cnas_new_effective": 2,
    "cnas_new_effective_names": [
-    "CSA",
     "Payara",
     "Yugabyte"
    ],
    "combine": "union",
-   "lead_n": 2718,
-   "unpublished_n": 120,
+   "lead_n": 3470,
+   "unpublished_n": 175,
    "verdict": "detecting",
-   "wall_seconds": 17.8
+   "wall_seconds": 30.8
   },
   "samsung": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 263,
-   "unpublished_n": 158,
+   "lead_n": 666,
+   "unpublished_n": 70,
    "verdict": "redundant",
-   "wall_seconds": 1.7
+   "wall_seconds": 1.4
   },
   "ubuntu": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 15,
-   "unpublished_n": 141,
+   "lead_n": 16,
+   "unpublished_n": 153,
    "verdict": "redundant",
-   "wall_seconds": 413.9
+   "wall_seconds": 366.5
   },
   "ubuntu-osv": {
    "cnas_new_effective": 1,
    "cnas_new_effective_names": [
-    "INCD"
+    "Jaspersoft"
    ],
    "combine": "union",
-   "lead_n": 546,
-   "unpublished_n": 275,
+   "lead_n": 644,
+   "unpublished_n": 392,
    "verdict": "detecting",
-   "wall_seconds": 33.4
+   "wall_seconds": 82.0
   },
   "zdi": {
    "cnas_new_effective": 4,
    "cnas_new_effective_names": [
+    "Lexmark",
     "PaperCut",
     "WDC_PSIRT",
-    "blackberry",
     "bosch"
    ],
    "combine": "union",
-   "lead_n": 2356,
-   "unpublished_n": 39,
+   "lead_n": 2525,
+   "unpublished_n": 72,
    "verdict": "detecting",
-   "wall_seconds": 9.7
+   "wall_seconds": 11.2
   }
  },
  "live": {
-  "effective_n": 272,
-  "fetched": "2026-10-29",
-  "generated_at": "2026-10-29T14:03:24+00:00",
-  "ids_short": 65493,
+  "effective_n": 286,
+  "fetched": "2026-12-19",
+  "generated_at": "2026-12-19T12:35:26+00:00",
+  "ids_short": 42661,
   "pinned": true,
   "rows_short": {
-   "acronis": 13,
-   "alas": 4839,
-   "alpine": 518,
-   "arch": 1,
-   "broadcom": 67,
-   "certcc": 39,
-   "csaf": 28060,
-   "debian": 7297,
-   "ghsa": 1756,
-   "ghsa-repos": 1546,
-   "mozilla": 424,
-   "msrc": 5214,
-   "osv": 2328,
-   "redhat": 6681,
-   "samsung": 62,
-   "ubuntu": 3,
-   "ubuntu-osv": 6470,
-   "zdi": 175
+   "csaf": 42629,
+   "ghsa-repos": 32
   },
-  "source_commit": "ad0976ba6f0e"
+  "source_commit": "ba5f59d43cc6"
  },
  "note": "each feed scored against ALL THE OTHERS, so these marginal figures do not sum: two feeds that both uniquely cover the same CNA each score 0",
- "scored_at": "2026-10-29T14:38:05+00:00"
+ "scored_at": "2026-12-19T16:47:51+00:00"
 }

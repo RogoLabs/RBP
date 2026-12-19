@@ -21,93 +21,64 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-09-08T18:58:56+00:00"
+  "scored_at": "2026-12-19T16:47:23+00:00"
  },
- "bytes": 300909588,
- "cnas_effective_alone": 104,
- "cnas_new_effective": 1,
- "cnas_new_effective_names": [
-  "Kong"
- ],
- "cnas_reached": 137,
+ "bytes": 323832960,
+ "cnas_effective_alone": 106,
+ "cnas_new_effective": 0,
+ "cnas_new_effective_names": [],
+ "cnas_reached": 140,
  "combine": "union",
  "disclosure": {
-  "dated_n": 20007,
+  "dated_n": 24804,
   "lead_examples": [
    "CVE-2025-25300",
-   "CVE-2026-4800",
    "CVE-2024-22050",
-   "CVE-2023-54354",
-   "CVE-2023-54356"
+   "CVE-2023-54396",
+   "CVE-2023-54395",
+   "CVE-2023-54394"
   ],
   "lead_max_days": 1985,
-  "lead_median_days": 10,
-  "lead_n": 6616,
-  "lead_pct": 33.07,
-  "mirror_n": 13391,
-  "undated_n": 16,
+  "lead_median_days": 11,
+  "lead_n": 8275,
+  "lead_pct": 33.36,
+  "mirror_n": 16529,
+  "undated_n": 19,
   "unpublished_examples": [
    "CVE-2023-21119",
-   "CVE-2023-32198",
-   "CVE-2023-37366",
    "CVE-2023-37465",
-   "CVE-2023-45023"
+   "CVE-2023-49667",
+   "CVE-2023-49668",
+   "CVE-2024-10039"
   ],
-  "unpublished_n": 639
+  "unpublished_n": 133
  },
  "feed": "osv",
  "health": {},
- "ids": 20662,
- "ids_new": 1519,
+ "ids": 24956,
+ "ids_new": 2938,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 272,
-  "fetched": "2026-10-29",
-  "generated_at": "2026-10-29T14:03:24+00:00",
-  "ids_short": 65493,
+  "effective_n": 286,
+  "fetched": "2026-12-19",
+  "generated_at": "2026-12-19T12:35:26+00:00",
+  "ids_short": 42661,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 65,493 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
   "rows_short": {
-   "acronis": 13,
-   "alas": 4839,
-   "alpine": 518,
-   "arch": 1,
-   "broadcom": 67,
-   "certcc": 39,
-   "csaf": 28060,
-   "debian": 7297,
-   "ghsa": 1756,
-   "ghsa-repos": 1546,
-   "mozilla": 424,
-   "msrc": 5214,
-   "osv": 2328,
-   "redhat": 6681,
-   "samsung": 62,
-   "ubuntu": 3,
-   "ubuntu-osv": 6470,
-   "zdi": 175
+   "csaf": 42629,
+   "ghsa-repos": 32
   },
-  "source_commit": "ad0976ba6f0e",
+  "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-10-29T14:38:03+00:00",
- "stability": {
-  "fetches": 2,
-  "max": 20662,
-  "min": 20366,
-  "swing_pct": 1.4,
-  "years": [
-   2023,
-   2024,
-   2025,
-   2026
-  ]
- },
- "verdict": "detecting",
- "verdict_reason": "1 marginal CNA(s) and 6616 lead / 639 unpublished references",
- "wall_seconds": 17.5,
+ "scored_at": "2026-12-19T16:47:49+00:00",
+ "stability": null,
+ "verdict": "redundant",
+ "verdict_reason": "no marginal CNA, but it references ids that were unpublished at the time, so it clears admissibility test 2 and STAYS IN THE NUMERATOR: redundant on coverage, not a publication mirror",
+ "wall_seconds": 16.5,
  "years": [
   2023,
   2024,

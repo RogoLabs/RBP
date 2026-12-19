@@ -277,8 +277,17 @@ def test_a_hand_verified_condition_expires():
     Deriving what the run can observe is the better fix and is done for
     conditions 1 to 4. For the rest, "met once in August" must stop reading as
     "met today"."""
-    fresh = launch.status(_summary(), _gate(), today="2026-08-25")
-    stale = launch.status(_summary(), _gate(), today="2026-12-01")
+    # "Three months" is measured from the newest hand verification, not from a
+    # fixed calendar day. A fixed day stops being three months after anything
+    # the moment the conditions are re-verified past it, which is what happened
+    # on 2026-12-19: verified that day, a 2026-12-01 "stale" date reads as
+    # eighteen days in the past and nothing can have expired.
+    import datetime as _dt
+    newest = max(_dt.date.fromisoformat(c["verified_on"])
+                 for c in launch._DECLARED if "verified_on" in c)
+    fresh = launch.status(_summary(), _gate(), today=newest.isoformat())
+    stale = launch.status(_summary(), _gate(),
+                          today=(newest + _dt.timedelta(days=92)).isoformat())
     assert stale["unmet"] > fresh["unmet"], (
         "no condition expired after three months; the checklist is still a claim")
     for c in stale["conditions"]:

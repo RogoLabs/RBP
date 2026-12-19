@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 260,
+  "effective_n": 256,
   "feeds": [
    "acronis",
    "alas",
@@ -21,94 +21,70 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-09-08T18:58:56+00:00"
+  "scored_at": "2026-12-19T16:47:23+00:00"
  },
- "bytes": 9742320,
- "cnas_effective_alone": 24,
- "cnas_new_effective": 2,
+ "bytes": 234074282,
+ "cnas_effective_alone": 37,
+ "cnas_new_effective": 5,
  "cnas_new_effective_names": [
+  "Okta",
   "ThinkstAppliedResearch",
-  "netflix"
+  "chainguard",
+  "netflix",
+  "postiz"
  ],
- "cnas_reached": 57,
+ "cnas_reached": 70,
  "combine": "union",
  "disclosure": {
-  "dated_n": 11387,
+  "dated_n": 15063,
   "lead_examples": [
-   "CVE-2025-68469",
-   "CVE-2024-46508",
-   "CVE-2024-46507",
-   "CVE-2023-2332",
-   "CVE-2025-24531"
-  ],
-  "lead_max_days": 901,
-  "lead_median_days": 6,
-  "lead_n": 6592,
-  "lead_pct": 57.89,
-  "mirror_n": 4795,
-  "undated_n": 67,
-  "unpublished_examples": [
-   "CVE-2023-28641",
    "CVE-2023-40772",
    "CVE-2023-51769",
-   "CVE-2023-6537",
-   "CVE-2024-10039"
+   "CVE-2025-68469",
+   "CVE-2024-46508",
+   "CVE-2024-46507"
   ],
-  "unpublished_n": 1368
+  "lead_max_days": 1099,
+  "lead_median_days": 13,
+  "lead_n": 9313,
+  "lead_pct": 61.83,
+  "mirror_n": 5750,
+  "undated_n": 86,
+  "unpublished_examples": [
+   "CVE-2023-28641",
+   "CVE-2023-6537",
+   "CVE-2024-10039",
+   "CVE-2024-21486",
+   "CVE-2024-2699"
+  ],
+  "unpublished_n": 678
  },
  "feed": "ghsa-repos",
  "health": {},
- "ids": 12822,
- "ids_new": 6398,
+ "ids": 15827,
+ "ids_new": 7960,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 272,
-  "fetched": "2026-10-29",
-  "generated_at": "2026-10-29T14:03:24+00:00",
-  "ids_short": 65493,
+  "effective_n": 286,
+  "fetched": "2026-12-19",
+  "generated_at": "2026-12-19T12:35:26+00:00",
+  "ids_short": 42661,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 65,493 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
   "rows_short": {
-   "acronis": 13,
-   "alas": 4839,
-   "alpine": 518,
-   "arch": 1,
-   "broadcom": 67,
-   "certcc": 39,
-   "csaf": 28060,
-   "debian": 7297,
-   "ghsa": 1756,
-   "ghsa-repos": 1546,
-   "mozilla": 424,
-   "msrc": 5214,
-   "osv": 2328,
-   "redhat": 6681,
-   "samsung": 62,
-   "ubuntu": 3,
-   "ubuntu-osv": 6470,
-   "zdi": 175
+   "csaf": 42629,
+   "ghsa-repos": 32
   },
-  "source_commit": "ad0976ba6f0e",
+  "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-10-29T14:38:02+00:00",
- "stability": {
-  "fetches": 2,
-  "max": 12822,
-  "min": 12784,
-  "swing_pct": 0.3,
-  "years": [
-   2023,
-   2024,
-   2025,
-   2026
-  ]
- },
+ "scored_at": "2026-12-19T16:47:47+00:00",
+ "stability": null,
  "verdict": "detecting",
- "verdict_reason": "2 marginal CNA(s) and 6592 lead / 1368 unpublished references",
- "wall_seconds": 145.4,
+ "verdict_reason": "5 marginal CNA(s) and 9313 lead / 678 unpublished references",
+ "wall_seconds": 193.7,
  "years": [
   2023,
   2024,
