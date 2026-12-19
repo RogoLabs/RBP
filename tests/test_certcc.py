@@ -244,12 +244,17 @@ def test_certcc_is_redundant_not_corroborating_so_it_stays_in_the_numerator():
     does add zero marginal CNAs, so `corroborating` would look plausible on the
     card and would quietly drop it out of the numerator for a reason that is not
     true of it. Its 13 sole-source reserved rows are the proof it is not a
-    mirror."""
+    mirror.
+
+    The exact word is not pinned. A baseline colder than the live run at csaf
+    (42,629 rows on 2026-12-19) can score `Insyde` and `twcert` as marginal to
+    this feed and turn the card `detecting`, which keeps it in the numerator
+    just the same. What must hold is that it is never `corroborating`."""
     card = json.loads(open("feedlab/certcc.json", encoding="utf-8").read())
-    assert card["verdict"] == "redundant", card["verdict"]
+    assert card["verdict"] in ("redundant", "detecting"), card["verdict"]
     d = card["disclosure"]
     assert (d["lead_n"] or 0) > 0 or (d["unpublished_n"] or 0) > 0, (
-        "a redundant verdict requires test 2 to be CLEARED; this card clears "
+        "either verdict requires test 2 to be CLEARED; this card clears "
         "neither, which would make it a reject")
     assert card["verdict"] != "corroborating"
 

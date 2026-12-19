@@ -156,7 +156,12 @@ _DECLARED = [
         # passes 4 and 7, cli.py still calls it before the epoch check and
         # any feed read, and deploy.yml's only route to the value is still
         # MIN_AGE_DAYS -> --min-age-days. Unchanged since 2026-09-28.
-        "verified_on": "2026-10-29",
+        # Re-verified 2026-12-19 at a2a0c09: validate_min_age still refuses 3,
+        # 0 and -1 and passes 4 and 7, cli.py still calls it before
+        # _validate_epoch_against_data and before ensure_corpus or any feed
+        # read, and deploy.yml still reaches it only as
+        # MIN_AGE_DAYS -> --min-age-days.
+        "verified_on": "2026-12-19",
         "title": "A self-imposed naming floor, bound in code",
         "detail": ("CNA Rule 4.5.1.7 lets the Secretariat name a reserving CNA only "
                    "24 hours after public disclosure. report.validate_min_age "
@@ -189,7 +194,12 @@ _DECLARED = [
         # its one history entry carries `cumulative_precision: null`, so the
         # 09-28 fix holds. summary.json's inference block is `not_run` on both
         # leave_one_out and live.
-        "verified_on": "2026-10-29",
+        # Re-verified 2026-12-19 against the live files: unchanged.
+        # precision.json reads `precision: null, below_floor: true` at floor
+        # 20 on graded 1, its one history entry (2026-08-20) carries
+        # `cumulative_precision: null`, and summary.json's inference block is
+        # `not_run` on both leave_one_out and live.
+        "verified_on": "2026-12-19",
         "title": "One precision figure, stratified, with its sample composition",
         "detail": ("One floored figure, computed in one place, stratified by CNA with "
                    "the floor applied per stratum, and published with its composition "
@@ -226,7 +236,13 @@ _DECLARED = [
         # own snapshot_date and row count (522, 2,068, 1,847, 1,776, 1,770).
         # Absent: 09-22, 09-23 and now 10-28, the 2026-10-27 to 10-29 outage
         # (RogoLabs/RBP#70), when nothing published. 10-28 returns 404.
-        "verified_on": "2026-10-29",
+        # Re-verified 2026-12-19: 92 snapshots from 2026-08-31 to 2026-12-19.
+        # 08-22 to 08-30 and 09-01 to 09-16 have aged out of the bounded
+        # window as designed; 08-31 stays as August's last day and resolves
+        # with snapshot_date 2026-08-31 and 2,042 rows, matching the index.
+        # Still absent: 09-22, 09-23 and 10-28, the two outages. 10-28 still
+        # returns the not-found page.
+        "verified_on": "2026-12-19",
         "title": "A dated immutable archive, resolvable after the epoch flip",
         "detail": ("Anything cited before launch stays resolvable afterwards at "
                    "/data/archive/<date>/rbp.json, with /data/archive.json as the "
@@ -275,7 +291,11 @@ _DECLARED = [
         # for each of the five failures after it, and closed itself on the
         # 2026-10-29 13:47Z success. #66 to #69, one-run verify failures in
         # October, each opened and closed the same way.
-        "verified_on": "2026-10-29",
+        # Re-verified 2026-12-19 on another real episode: RogoLabs/RBP#76
+        # opened on the failed scheduled run of 2026-12-19 05:14Z (build
+        # failed on verify, deploy skipped) and closed itself on the
+        # 12:35Z success. #75 did the same for the 2026-12-05 failure.
+        "verified_on": "2026-12-19",
         "title": "A failure notification exists, and has been exercised once",
         "detail": ("One issue per failure episode, opened on the first failure, "
                    "commented on subsequent ones so the duration is visible, and "
@@ -309,7 +329,12 @@ _DECLARED = [
         # the live run published that hour. verify: no findings beyond jvn's
         # accounted-for outage. Deploy and "Persist durable state" skipped, and
         # the live site's last-modified did not move.
-        "verified_on": "2026-10-29",
+        # Re-verified 2026-12-19, first attempt: dry run 50502937200 on main at
+        # a2a0c09 built LAUNCHED with / as the dashboard, held back 530 rows
+        # before epoch 2026-08-01 (oldest 1,410 days) and counted 1,025.
+        # verify: no findings. deploy and ledger skipped, so nothing published
+        # and no state persisted.
+        "verified_on": "2026-12-19",
         "title": "The launch state rehearsed via dry_run against real data",
         "detail": ("dry_run plus rehearse_launch and rehearse_epoch build the "
                    "launched posture and an epoch flip against live data while "

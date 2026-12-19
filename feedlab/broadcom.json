@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 261,
+  "effective_n": 260,
   "feeds": [
    "acronis",
    "alas",
@@ -21,89 +21,71 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-09-08T18:58:56+00:00"
+  "scored_at": "2026-12-19T16:47:23+00:00"
  },
- "bytes": 2441306,
- "cnas_effective_alone": 29,
+ "bytes": 2845095,
+ "cnas_effective_alone": 30,
  "cnas_new_effective": 1,
  "cnas_new_effective_names": [
   "ca"
  ],
- "cnas_reached": 53,
+ "cnas_reached": 57,
  "combine": "union",
  "disclosure": {
-  "dated_n": 1256,
+  "dated_n": 1442,
   "lead_examples": [
+   "CVE-2023-5649",
+   "CVE-2023-5648",
    "CVE-2024-5461",
    "CVE-2024-5462",
-   "CVE-2023-40289",
-   "CVE-2023-40284",
-   "CVE-2023-40287"
+   "CVE-2023-40289"
   ],
-  "lead_max_days": 200,
+  "lead_max_days": 1066,
   "lead_median_days": 2,
-  "lead_n": 152,
-  "lead_pct": 12.1,
-  "mirror_n": 1104,
+  "lead_n": 248,
+  "lead_pct": 17.2,
+  "mirror_n": 1194,
   "undated_n": 5,
   "unpublished_examples": [
-   "CVE-2023-5648",
-   "CVE-2023-5649",
-   "CVE-2024-36297",
    "CVE-2025-228869",
-   "CVE-2025-228870"
+   "CVE-2025-228870",
+   "CVE-2025-228871"
   ],
-  "unpublished_n": 36
+  "unpublished_n": 3
  },
  "feed": "broadcom",
  "health": {
   "capped": false,
-  "detail": "1297 ids from 4907 advisories; 2833 of 4907 advisories list no id inline (floor)",
+  "detail": "1450 ids from 5697 advisories; 3521 of 5697 advisories list no id inline (floor)",
   "ok": true,
-  "rows": 1297,
+  "rows": 1450,
   "status": "ok",
   "truncated": false
  },
- "ids": 1297,
- "ids_new": 162,
+ "ids": 1450,
+ "ids_new": 267,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 272,
-  "fetched": "2026-10-29",
-  "generated_at": "2026-10-29T14:03:24+00:00",
-  "ids_short": 65493,
+  "effective_n": 286,
+  "fetched": "2026-12-19",
+  "generated_at": "2026-12-19T12:35:26+00:00",
+  "ids_short": 42661,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 65,493 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
   "rows_short": {
-   "acronis": 13,
-   "alas": 4839,
-   "alpine": 518,
-   "arch": 1,
-   "broadcom": 67,
-   "certcc": 39,
-   "csaf": 28060,
-   "debian": 7297,
-   "ghsa": 1756,
-   "ghsa-repos": 1546,
-   "mozilla": 424,
-   "msrc": 5214,
-   "osv": 2328,
-   "redhat": 6681,
-   "samsung": 62,
-   "ubuntu": 3,
-   "ubuntu-osv": 6470,
-   "zdi": 175
+   "csaf": 42629,
+   "ghsa-repos": 32
   },
-  "source_commit": "ad0976ba6f0e",
+  "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-10-29T14:38:00+00:00",
+ "scored_at": "2026-12-19T16:47:45+00:00",
  "stability": null,
  "verdict": "detecting",
- "verdict_reason": "1 marginal CNA(s) and 152 lead / 36 unpublished references",
- "wall_seconds": 1.1,
+ "verdict_reason": "1 marginal CNA(s) and 248 lead / 3 unpublished references",
+ "wall_seconds": 1.2,
  "years": [
   2023,
   2024,

@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 258,
+  "effective_n": 257,
   "feeds": [
    "acronis",
    "alas",
@@ -21,85 +21,69 @@
    "ubuntu",
    "ubuntu-osv"
   ],
-  "scored_at": "2026-09-08T18:58:56+00:00"
+  "scored_at": "2026-12-19T16:47:23+00:00"
  },
- "bytes": 17151946,
- "cnas_effective_alone": 54,
+ "bytes": 19240367,
+ "cnas_effective_alone": 58,
  "cnas_new_effective": 4,
  "cnas_new_effective_names": [
+  "Lexmark",
   "PaperCut",
   "WDC_PSIRT",
-  "blackberry",
   "bosch"
  ],
- "cnas_reached": 78,
+ "cnas_reached": 88,
  "combine": "union",
  "disclosure": {
-  "dated_n": 4260,
+  "dated_n": 4745,
   "lead_examples": [
+   "CVE-2023-29377",
    "CVE-2023-32249",
    "CVE-2023-32246",
    "CVE-2023-32255",
-   "CVE-2023-32253",
-   "CVE-2023-32256"
+   "CVE-2023-32253"
   ],
-  "lead_max_days": 822,
-  "lead_median_days": 33,
-  "lead_n": 2356,
-  "lead_pct": 55.31,
-  "mirror_n": 1904,
+  "lead_max_days": 1132,
+  "lead_median_days": 26,
+  "lead_n": 2525,
+  "lead_pct": 53.21,
+  "mirror_n": 2220,
   "undated_n": 0,
   "unpublished_examples": [
-   "CVE-2023-29377",
    "CVE-2024-9523",
    "CVE-2024-9525",
    "CVE-2025-14400",
-   "CVE-2025-15660"
+   "CVE-2025-271561",
+   "CVE-2025-27529"
   ],
-  "unpublished_n": 39
+  "unpublished_n": 72
  },
  "feed": "zdi",
  "health": {},
- "ids": 4299,
- "ids_new": 2438,
+ "ids": 4817,
+ "ids_new": 3051,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 272,
-  "fetched": "2026-10-29",
-  "generated_at": "2026-10-29T14:03:24+00:00",
-  "ids_short": 65493,
+  "effective_n": 286,
+  "fetched": "2026-12-19",
+  "generated_at": "2026-12-19T12:35:26+00:00",
+  "ids_short": 42661,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 65,493 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
   "rows_short": {
-   "acronis": 13,
-   "alas": 4839,
-   "alpine": 518,
-   "arch": 1,
-   "broadcom": 67,
-   "certcc": 39,
-   "csaf": 28060,
-   "debian": 7297,
-   "ghsa": 1756,
-   "ghsa-repos": 1546,
-   "mozilla": 424,
-   "msrc": 5214,
-   "osv": 2328,
-   "redhat": 6681,
-   "samsung": 62,
-   "ubuntu": 3,
-   "ubuntu-osv": 6470,
-   "zdi": 175
+   "csaf": 42629,
+   "ghsa-repos": 32
   },
-  "source_commit": "ad0976ba6f0e",
+  "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-10-29T14:38:05+00:00",
+ "scored_at": "2026-12-19T16:47:51+00:00",
  "stability": null,
  "verdict": "detecting",
- "verdict_reason": "4 marginal CNA(s) and 2356 lead / 39 unpublished references",
- "wall_seconds": 9.7,
+ "verdict_reason": "4 marginal CNA(s) and 2525 lead / 72 unpublished references",
+ "wall_seconds": 11.2,
  "years": [
   2023,
   2024,
