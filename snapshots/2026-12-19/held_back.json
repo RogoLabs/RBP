@@ -764,20 +764,22 @@
  {
   "cve_id": "CVE-2026-132500",
   "state": "RESERVED",
-  "public_date": "",
-  "sources": "debian",
-  "feed_count": 1,
-  "dates": {},
-  "refs": "debian:webkit2gtk",
-  "description": "webkit2gtk",
+  "public_date": "2026-12-19",
+  "sources": "csaf,debian",
+  "feed_count": 2,
+  "dates": {
+   "csaf": "2026-12-19"
+  },
+  "refs": "csaf:SUSE Product Security Team\tCVE-2026-132500\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-132500.json;debian:webkit2gtk",
+  "description": "CVE-2026-132500",
   "state_verified_this_run": true,
-  "public_date_origin": "none",
-  "days_public": null,
-  "clock_known": false,
-  "hours_public": null,
-  "clock_origin": "tracker",
-  "advisory_date": null,
-  "advisory_days_public": null,
+  "public_date_origin": "feed",
+  "days_public": 0,
+  "clock_known": true,
+  "hours_public": 0,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-19",
+  "advisory_days_public": 0,
   "past_expectation": false,
   "disclosure_order": "unmeasurable",
   "self_disclosed": false,
@@ -788,12 +790,13 @@
   "package": "webkit2gtk",
   "ecosystem": "",
   "source_urls": {
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-132500.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-132500"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
   "counted": false,
-  "held_back_reason": "undated"
+  "held_back_reason": "within-buffer"
  },
  {
   "cve_id": "CVE-2026-34583",
@@ -2681,9 +2684,9 @@
   "feed_count": 2,
   "dates": {
    "redhat": "2026-12-17",
-   "csaf": "2026-12-17"
+   "csaf": "2026-12-19"
   },
-  "refs": "csaf:Red Hat Product Security\tCVE-2026-144715\thttps://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-144715.json;redhat:CVE-2026-144715",
+  "refs": "csaf:SUSE Product Security Team\tCVE-2026-144715\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-144715.json;redhat:CVE-2026-144715",
   "description": "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -2703,7 +2706,7 @@
   "package": "CVE-2026-144715",
   "ecosystem": "",
   "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-144715.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-144715.json",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-144715"
   },
   "veto_evaluated": false,
@@ -3646,6 +3649,150 @@
   "ecosystem": "",
   "source_urls": {
    "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-127196.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false,
+  "counted": false,
+  "held_back_reason": "within-buffer"
+ },
+ {
+  "cve_id": "CVE-2026-141412",
+  "state": "RESERVED",
+  "public_date": "2026-12-19",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-12-19"
+  },
+  "refs": "csaf:SUSE Product Security Team\tCVE-2026-141412\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-141412.json",
+  "description": "CVE-2026-141412",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 0,
+  "clock_known": true,
+  "hours_public": 0,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-19",
+  "advisory_days_public": 0,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-141412.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false,
+  "counted": false,
+  "held_back_reason": "within-buffer"
+ },
+ {
+  "cve_id": "CVE-2026-141413",
+  "state": "RESERVED",
+  "public_date": "2026-12-19",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-12-19"
+  },
+  "refs": "csaf:SUSE Product Security Team\tCVE-2026-141413\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-141413.json",
+  "description": "CVE-2026-141413",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 0,
+  "clock_known": true,
+  "hours_public": 0,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-19",
+  "advisory_days_public": 0,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-141413.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false,
+  "counted": false,
+  "held_back_reason": "within-buffer"
+ },
+ {
+  "cve_id": "CVE-2026-141414",
+  "state": "RESERVED",
+  "public_date": "2026-12-19",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-12-19"
+  },
+  "refs": "csaf:SUSE Product Security Team\tCVE-2026-141414\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-141414.json",
+  "description": "CVE-2026-141414",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 0,
+  "clock_known": true,
+  "hours_public": 0,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-19",
+  "advisory_days_public": 0,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-141414.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false,
+  "counted": false,
+  "held_back_reason": "within-buffer"
+ },
+ {
+  "cve_id": "CVE-2026-141415",
+  "state": "RESERVED",
+  "public_date": "2026-12-19",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-12-19"
+  },
+  "refs": "csaf:SUSE Product Security Team\tCVE-2026-141415\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-141415.json",
+  "description": "CVE-2026-141415",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 0,
+  "clock_known": true,
+  "hours_public": 0,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-19",
+  "advisory_days_public": 0,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-141415.json"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
