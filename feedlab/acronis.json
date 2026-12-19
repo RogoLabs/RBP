@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 262,
+  "effective_n": 260,
   "feeds": [
    "alas",
    "alpine",
@@ -21,16 +21,18 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-09-08T18:58:56+00:00"
+  "scored_at": "2026-12-19T16:47:23+00:00"
  },
- "bytes": 139951,
+ "bytes": 159626,
  "cnas_effective_alone": 1,
- "cnas_new_effective": 0,
- "cnas_new_effective_names": [],
+ "cnas_new_effective": 1,
+ "cnas_new_effective_names": [
+  "Acronis"
+ ],
  "cnas_reached": 1,
  "combine": "union",
  "disclosure": {
-  "dated_n": 144,
+  "dated_n": 169,
   "lead_examples": [
    "CVE-2025-30411",
    "CVE-2025-30416",
@@ -41,65 +43,50 @@
   "lead_max_days": 261,
   "lead_median_days": 6,
   "lead_n": 21,
-  "lead_pct": 14.58,
-  "mirror_n": 123,
+  "lead_pct": 12.43,
+  "mirror_n": 148,
   "undated_n": 0,
   "unpublished_examples": [
    "CVE-2023-48675",
-   "CVE-2026-33090",
-   "CVE-2026-87886"
+   "CVE-2026-155513",
+   "CVE-2026-155514",
+   "CVE-2026-33090"
   ],
-  "unpublished_n": 3
+  "unpublished_n": 4
  },
  "feed": "acronis",
  "health": {
   "capped": false,
-  "detail": "147 ids from 248 advisories over 3 page(s)",
+  "detail": "173 ids from 278 advisories over 3 page(s)",
   "ok": true,
-  "rows": 147,
+  "rows": 173,
   "status": "ok",
   "truncated": false
  },
- "ids": 147,
- "ids_new": 88,
+ "ids": 173,
+ "ids_new": 173,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 272,
-  "fetched": "2026-10-29",
-  "generated_at": "2026-10-29T14:03:24+00:00",
-  "ids_short": 65493,
+  "effective_n": 286,
+  "fetched": "2026-12-19",
+  "generated_at": "2026-12-19T12:35:26+00:00",
+  "ids_short": 42661,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 65,493 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
   "rows_short": {
-   "acronis": 13,
-   "alas": 4839,
-   "alpine": 518,
-   "arch": 1,
-   "broadcom": 67,
-   "certcc": 39,
-   "csaf": 28060,
-   "debian": 7297,
-   "ghsa": 1756,
-   "ghsa-repos": 1546,
-   "mozilla": 424,
-   "msrc": 5214,
-   "osv": 2328,
-   "redhat": 6681,
-   "samsung": 62,
-   "ubuntu": 3,
-   "ubuntu-osv": 6470,
-   "zdi": 175
+   "csaf": 42629,
+   "ghsa-repos": 32
   },
-  "source_commit": "ad0976ba6f0e",
+  "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-10-29T14:37:59+00:00",
+ "scored_at": "2026-12-19T16:47:43+00:00",
  "stability": null,
- "verdict": "redundant",
- "verdict_reason": "no marginal CNA, but it references ids that were unpublished at the time, so it clears admissibility test 2 and STAYS IN THE NUMERATOR: redundant on coverage, not a publication mirror",
- "wall_seconds": 2.9,
+ "verdict": "detecting",
+ "verdict_reason": "1 marginal CNA(s) and 21 lead / 4 unpublished references",
+ "wall_seconds": 3.1,
  "years": [
   2023,
   2024,

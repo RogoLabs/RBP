@@ -211,12 +211,15 @@ def test_acronis_is_in_the_table_and_in_the_profile_with_its_card():
     assert "acronis" in cli.PROFILES["weekly"].split(",")
     card = pathlib.Path(__file__).resolve().parent.parent / "feedlab" / "acronis.json"
     assert card.exists(), "merged with no scorecard in the diff"
-    # REDUNDANT, not corroborating: it reaches no CNA the others do not, and it
-    # references ids that were unpublished at the time, so it stays in the
-    # coverage numerator. The two verdicts were once the same word and five
-    # feeds were briefly excluded from the numerator on a rule about neither.
+    # NOT CORROBORATING: it references ids that were unpublished at the time, so
+    # it stays in the coverage numerator. The two verdicts were once the same
+    # word and five feeds were briefly excluded from the numerator on a rule
+    # about neither. Whether it reads `redundant` or `detecting` depends on how
+    # deep this machine's csaf state was when the audit ran (the 2026-12-19
+    # baseline was 42,629 csaf rows colder than the live run and scored Acronis
+    # as marginal), so the word is not the invariant; staying in the numerator is.
     got = json.loads(card.read_text())
-    assert got["verdict"].startswith("redundant"), got["verdict"]
+    assert got["verdict"] != "corroborating", got["verdict"]
     assert got["disclosure"]["lead_n"] > 0, "admissibility test 2"
 
 

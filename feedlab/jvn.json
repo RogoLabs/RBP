@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 259,
+  "effective_n": 257,
   "feeds": [
    "acronis",
    "alas",
@@ -21,20 +21,21 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-09-08T18:58:56+00:00"
+  "scored_at": "2026-12-19T16:47:23+00:00"
  },
- "bytes": 1862082,
- "cnas_effective_alone": 24,
- "cnas_new_effective": 3,
+ "bytes": 2414910,
+ "cnas_effective_alone": 26,
+ "cnas_new_effective": 4,
  "cnas_new_effective_names": [
   "NEC",
   "OMRON",
-  "Panasonic_Holdings_Corporation"
+  "Panasonic_Holdings_Corporation",
+  "Xerox"
  ],
- "cnas_reached": 56,
+ "cnas_reached": 63,
  "combine": "union",
  "disclosure": {
-  "dated_n": 1959,
+  "dated_n": 3513,
   "lead_examples": [
    "CVE-2024-54014",
    "CVE-2023-35841",
@@ -43,10 +44,10 @@
    "CVE-2023-39933"
   ],
   "lead_max_days": 469,
-  "lead_median_days": 6,
-  "lead_n": 658,
-  "lead_pct": 33.59,
-  "mirror_n": 1301,
+  "lead_median_days": 5,
+  "lead_n": 707,
+  "lead_pct": 20.13,
+  "mirror_n": 2806,
   "undated_n": 0,
   "unpublished_examples": [
    "CVE-2023-1658",
@@ -55,61 +56,34 @@
    "CVE-2025-71386",
    "CVE-2025-71387"
   ],
-  "unpublished_n": 9
+  "unpublished_n": 13
  },
  "feed": "jvn",
  "health": {},
- "ids": 1968,
- "ids_new": 1193,
+ "ids": 3526,
+ "ids_new": 1449,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 272,
-  "fetched": "2026-10-29",
-  "generated_at": "2026-10-29T14:03:24+00:00",
-  "ids_short": 65493,
+  "effective_n": 286,
+  "fetched": "2026-12-19",
+  "generated_at": "2026-12-19T12:35:26+00:00",
+  "ids_short": 42661,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 65,493 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
   "rows_short": {
-   "acronis": 13,
-   "alas": 4839,
-   "alpine": 518,
-   "arch": 1,
-   "broadcom": 67,
-   "certcc": 39,
-   "csaf": 28060,
-   "debian": 7297,
-   "ghsa": 1756,
-   "ghsa-repos": 1546,
-   "mozilla": 424,
-   "msrc": 5214,
-   "osv": 2328,
-   "redhat": 6681,
-   "samsung": 62,
-   "ubuntu": 3,
-   "ubuntu-osv": 6470,
-   "zdi": 175
+   "csaf": 42629,
+   "ghsa-repos": 32
   },
-  "source_commit": "ad0976ba6f0e",
+  "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-10-29T14:38:02+00:00",
- "stability": {
-  "fetches": 2,
-  "max": 1968,
-  "min": 1968,
-  "swing_pct": 0.0,
-  "years": [
-   2023,
-   2024,
-   2025,
-   2026
-  ]
- },
+ "scored_at": "2026-12-19T16:47:47+00:00",
+ "stability": null,
  "verdict": "detecting",
- "verdict_reason": "3 marginal CNA(s) and 658 lead / 9 unpublished references",
- "wall_seconds": 9.8,
+ "verdict_reason": "4 marginal CNA(s) and 707 lead / 13 unpublished references",
+ "wall_seconds": 8.2,
  "years": [
   2023,
   2024,
