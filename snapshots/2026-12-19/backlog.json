@@ -18993,6 +18993,41 @@
   "owner_nameable": false
  },
  {
+  "cve_id": "CVE-2026-115699",
+  "state": "RESERVED",
+  "public_date": "2026-08-01",
+  "sources": "csaf,debian",
+  "feed_count": 2,
+  "dates": {
+   "csaf": "2026-08-01"
+  },
+  "refs": "csaf:Red Hat Product Security\tCVE-2026-115699\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-115699.json;debian:iwd",
+  "description": "iwd: FTE sub-element uint8_t underflow",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 140,
+  "clock_known": true,
+  "hours_public": 3360,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-08-01",
+  "advisory_days_public": 140,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "iwd",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-115699.json",
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-115699"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
   "cve_id": "CVE-2026-45518",
   "state": "RESERVED",
   "public_date": "2026-08-01",
@@ -19065,41 +19100,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-115699",
-  "state": "RESERVED",
-  "public_date": "2026-08-01",
-  "sources": "csaf",
-  "feed_count": 1,
-  "dates": {
-   "csaf": "2026-08-01"
-  },
-  "refs": "csaf:Red Hat Product Security\tCVE-2026-115699\thttps://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-115699.json",
-  "description": "iwd: FTE sub-element uint8_t underflow",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 140,
-  "clock_known": true,
-  "hours_public": 3360,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-08-01",
-  "advisory_days_public": 140,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "",
-  "ecosystem": "",
-  "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-115699.json"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-28591",
+  "cve_id": "CVE-2026-0022",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -19133,7 +19134,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-0022",
+  "cve_id": "CVE-2026-28591",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -28340,6 +28341,108 @@
   "owner_nameable": false
  },
  {
+  "cve_id": "CVE-2026-75762",
+  "state": "RESERVED",
+  "public_date": "2026-09-15",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-09-15"
+  },
+  "refs": "csaf:Red Hat Product Security\tRHSA-2026:67516\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_67516.json",
+  "description": "multicluster-global-hub: Manager trusts self-asserted evt.Source() for leaf-hub identity in all status handlers",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 95,
+  "clock_known": true,
+  "hours_public": 2280,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-09-15",
+  "advisory_days_public": 95,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_67516.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-77849",
+  "state": "RESERVED",
+  "public_date": "2026-09-15",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-09-15"
+  },
+  "refs": "csaf:Red Hat Product Security\tRHSA-2026:67516\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_67516.json",
+  "description": "grafana-global-hub: grafana-global-hub: Hardcoded Grafana admin credentials (admin / admin) in `pkg/specsyncer`",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 95,
+  "clock_known": true,
+  "hours_public": 2280,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-09-15",
+  "advisory_days_public": 95,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_67516.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-80221",
+  "state": "RESERVED",
+  "public_date": "2026-09-15",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-09-15"
+  },
+  "refs": "csaf:Red Hat Product Security\tRHSA-2026:67516\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_67516.json",
+  "description": "grafana-global-hub: grafana-global-hub: Direct database connection string with embedded credentials passed as environment variable",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 95,
+  "clock_known": true,
+  "hours_public": 2280,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-09-15",
+  "advisory_days_public": 95,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_67516.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
   "cve_id": "CVE-2026-53764",
   "state": "RESERVED",
   "public_date": "2026-09-16",
@@ -31232,108 +31335,6 @@
   "source_urls": {
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-95510",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-95510"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-75762",
-  "state": "RESERVED",
-  "public_date": "2026-09-29",
-  "sources": "csaf",
-  "feed_count": 1,
-  "dates": {
-   "csaf": "2026-09-29"
-  },
-  "refs": "csaf:Red Hat Product Security\tRHSA-2026:73419\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_73419.json",
-  "description": "multicluster-global-hub: Manager trusts self-asserted evt.Source() for leaf-hub identity in all status handlers",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 81,
-  "clock_known": true,
-  "hours_public": 1944,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-09-29",
-  "advisory_days_public": 81,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "",
-  "ecosystem": "",
-  "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_73419.json"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-77849",
-  "state": "RESERVED",
-  "public_date": "2026-09-29",
-  "sources": "csaf",
-  "feed_count": 1,
-  "dates": {
-   "csaf": "2026-09-29"
-  },
-  "refs": "csaf:Red Hat Product Security\tRHSA-2026:73419\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_73419.json",
-  "description": "grafana-global-hub: grafana-global-hub: Hardcoded Grafana admin credentials (admin / admin) in `pkg/specsyncer`",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 81,
-  "clock_known": true,
-  "hours_public": 1944,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-09-29",
-  "advisory_days_public": 81,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "",
-  "ecosystem": "",
-  "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_73419.json"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-80221",
-  "state": "RESERVED",
-  "public_date": "2026-09-29",
-  "sources": "csaf",
-  "feed_count": 1,
-  "dates": {
-   "csaf": "2026-09-29"
-  },
-  "refs": "csaf:Red Hat Product Security\tRHSA-2026:73419\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_73419.json",
-  "description": "grafana-global-hub: grafana-global-hub: Direct database connection string with embedded credentials passed as environment variable",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 81,
-  "clock_known": true,
-  "hours_public": 1944,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-09-29",
-  "advisory_days_public": 81,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "",
-  "ecosystem": "",
-  "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_73419.json"
   },
   "veto_evaluated": false,
   "owner_nameable": false
@@ -47819,7 +47820,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-68595",
+  "cve_id": "CVE-2026-59052",
   "state": "RESERVED",
   "public_date": "2026-12-01",
   "sources": "samsung",
@@ -47853,7 +47854,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-59052",
+  "cve_id": "CVE-2026-68595",
   "state": "RESERVED",
   "public_date": "2026-12-01",
   "sources": "samsung",
@@ -54258,6 +54259,74 @@
   "ecosystem": "",
   "source_urls": {
    "csaf": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5173.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-156000",
+  "state": "RESERVED",
+  "public_date": "2026-12-09",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-12-09"
+  },
+  "refs": "csaf:Red Hat Product Security\tCVE-2026-156000\thttps://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-156000.json",
+  "description": "policy-controller-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 10,
+  "clock_known": true,
+  "hours_public": 240,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-09",
+  "advisory_days_public": 10,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-156000.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-156001",
+  "state": "RESERVED",
+  "public_date": "2026-12-09",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-12-09"
+  },
+  "refs": "csaf:Red Hat Product Security\tCVE-2026-156001\thttps://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-156001.json",
+  "description": "secure-sign-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 10,
+  "clock_known": true,
+  "hours_public": 240,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-09",
+  "advisory_days_public": 10,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-156001.json"
   },
   "veto_evaluated": false,
   "owner_nameable": false
