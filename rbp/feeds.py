@@ -46,7 +46,13 @@ from urllib.parse import urlparse
 # claim to be a browser. Disclosed on /method, because a reader deserves to know
 # which doors we had to knock on differently.
 UA = {"User-Agent": "rbp-cves/1.0 (+https://rbptracker.org)"}
-MAX_BYTES = 100_000_000     # cap on a single _get body (Debian tracker ~30MB is the largest)
+MAX_BYTES = 100_000_000     # cap on a single _get body
+
+# The Debian tracker JSON used to be about 30MB. It passed 100MB between the
+# Dec 13 and Dec 17, 2026 runs, so MAX_BYTES cut it mid-string and the feed
+# failed every run after that with a JSON parse error. It is one document that
+# has to be parsed whole, so it gets its own ceiling with plenty of headroom.
+DEBIAN_MAX_BYTES = 400_000_000
 
 # Bulk archives are streamed to disk, not held in memory, so they get their own
 # much larger ceiling. Reading a 220MB zip through the MAX_BYTES cap silently
@@ -939,12 +945,20 @@ def _count_bytes(n):
         FETCH_BYTES["total"] += n
 
 
-def _get(url, timeout=90, retries=3, headers=None, body=None):
+class BodyTooLarge(ValueError):
+    """A response outgrew its read cap. Retrying gets the same answer."""
+
+
+def _get(url, timeout=90, retries=3, headers=None, body=None, max_bytes=MAX_BYTES):
     """GET a JSON document, or POST `body` as JSON and read one back.
 
     `body` exists for `broadcom`, whose advisory list answers only a POST. It
     goes through here rather than a fourth helper so the byte count and the URL
     guard stay in one place.
+
+    A body larger than `max_bytes` raises rather than reaching json.loads cut
+    short, so an outgrown cap reads as a cap and not as a parse error deep in
+    the document.
     """
     if not _url_ok(url):
         raise ValueError(f"blocked non-https/internal URL: {url}")
@@ -960,9 +974,13 @@ def _get(url, timeout=90, retries=3, headers=None, body=None):
         try:
             with _OPENER.open(urllib.request.Request(url, data=data, headers=h),
                               timeout=timeout) as r:
-                raw = r.read(MAX_BYTES)
+                raw = r.read(max_bytes + 1)
                 _count_bytes(len(raw))
+                if len(raw) > max_bytes:
+                    raise BodyTooLarge(f"body passed the {max_bytes:,}-byte cap: {url}")
                 return json.loads(raw), getattr(r, "status", 200), dict(r.headers)
+        except BodyTooLarge:
+            raise
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None, 404, {}
@@ -1682,7 +1700,8 @@ def feed_ubuntu_osv(years):
 
 
 def feed_debian(years):
-    data, _, _ = _get("https://security-tracker.debian.org/tracker/data/json", timeout=180)
+    data, _, _ = _get("https://security-tracker.debian.org/tracker/data/json",
+                      timeout=180, max_bytes=DEBIAN_MAX_BYTES)
     out, seen = [], set()
     for pkg, cves in (data or {}).items():
         for cid, meta in (cves or {}).items():
