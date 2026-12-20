@@ -339,6 +339,26 @@ jobs:
           key: msrc-months-${{ github.run_id }}
           restore-keys: msrc-months-
 
+      # Ubuntu's last read of its 4,000-record window. `feed_ubuntu` tops a
+      # walk that the budget or a dead page stopped short up from this, so a
+      # bad afternoon on ubuntu.com publishes the usual count with the carry
+      # stated in the detail, rather than a 2,000-id read marked `degraded`.
+      # Nine of the 22 deploys 2026-12-13 to 12-20 were the second kind.
+      #
+      # Identifiers, like the poller state above, which is why it lives in the
+      # cache and is never committed. Losing it is safe: a short read with no
+      # state is the TRUNCATED it was before, and the next full read rebuilds
+      # it. Records older than 48 hours are never carried, so a cache restored
+      # from long ago does nothing.
+      #
+      # Rolling, like the others.
+      - name: Cache Ubuntu tracker read
+        uses: actions/cache@v5
+        with:
+          path: data/ubuntu_state.json
+          key: ubuntu-read-${{ github.run_id }}
+          restore-keys: ubuntu-read-
+
       - name: Install dependencies
         run: pip install -r requirements.txt
 

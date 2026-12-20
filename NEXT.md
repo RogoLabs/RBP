@@ -215,6 +215,16 @@ costs a session.
   that used to be item 3b was measured the same day, FEEDS.md "MEASURED
   2026-09-08": it is mostly records not-affected on every Ubuntu release, not
   EOL scope, and neither of the two figures quoted to Canonical was right.
+  **Repriced 2026-12-20, and the bad case had become every other run.** 9 of
+  22 deploys 2026-12-13 to 12-20 truncated, every one of them on 504s or the
+  budget, at 850s to 1,533s against the good case's 135s to 789s. The cap now
+  reaches 18 days, not 38. The bad case is closed in the adapter, not by
+  deleting it: a short walk is topped up from the previous run's read of the
+  same window (at most 48h old, never the head, never more than three
+  quarters), and the budget is a deadline. Reasoning at `UBUNTU_STATE`. The
+  same week's backlog snapshots show `rows_only` 0 and at most 2 rows a day
+  that `ubuntu` sees and `ubuntu-osv` does not, so the "7 rows" above no longer
+  holds at today's reach. Re-run the audit before quoting it again.
 - **`euvd` stays out.** Decided 2026-09-08. It is a publication mirror: zero
   disclosure lead on 9,066 dated references, 60 of 60 absent ids PUBLISHED at
   the oracle. The one argument for merging it tagged `corroborating` was that

@@ -1125,7 +1125,109 @@ UBUNTU_WORKERS = 6
 UBUNTU_TIME_BUDGET_S = 900
 
 
-def _ubuntu_page(offset, limit, retries, waits, budget_s, spent):
+# THE BAD DAY IS THE ENDPOINT, AND NO RETRY POLICY READS 200 PAGES THROUGH IT.
+#
+# 22 deploys, 2026-12-13 to 12-20 (`gh run view --log`, from the gather's start
+# to ubuntu's stop line). 9 truncated: 7 on this budget, 2 on a page that
+# 504'd every attempt. The split is clean. EVERY run that needed a page-level
+# retry truncated (8 of 8, 850s to 1,533s, 1 to 12 pages recovered). Every run
+# that needed none finished the cap in 135s to 789s, except one that read 192
+# pages with no retries and spent 1,030s.
+#
+# A page is cheap or expensive and nothing in between. 48 cold offsets probed
+# 2026-12-20 at six workers: 16 came back in under 1.5s (cached), 30 took 8s to
+# 31s, median 15.4s, 108s for the 48. So a fully cold walk is ~450s before
+# anything fails, and a retried page costs what a 504 costs, about a minute an
+# attempt with `_get`'s three attempts inside each page-level one: 96 pages, 12
+# recovered and 936s works out at ~180s a recovered page. A bad day is a third
+# or more of attempts 504ing, and a model of this walk fitted to those runs
+# truncates 100% of them under any retry policy that keeps today's recovery
+# rate. Fewer attempts per page truncate SOONER, on an error, not later.
+#
+# THE CAP CANNOT SHRINK EITHER. `verify` compares each feed against its best
+# recorded run and refuses to let a configured cap explain a shortfall
+# (EXPLAINS_A_SHORTFALL). Half the cap is 2,000 ids against a best of 4,000,
+# past MAX_ROW_DROP, and the build fails on every run until the snapshots age
+# out. NEXT.md, Settled, "`feed_ubuntu` stays".
+#
+# SO A BAD DAY'S TAIL COMES FROM THE LAST GOOD READ OF IT. The 4,000-record
+# window reaches 18 days back and moves about 220 records a day; the run six
+# hours earlier read almost exactly the same tail. When the budget or a failed
+# page stops the walk short, the unread remainder of the window is carried from
+# `UBUNTU_STATE` and the detail says how many records and how old. Bounded
+# three ways, each of which keeps the carry from hiding an outage:
+#
+#   - only the TAIL: carried records are no newer than the oldest one read
+#     fresh this run, so the head, where the tracker's two-day lead over
+#     `ubuntu-osv` lives, is always this run's read;
+#   - only RECENT: a record read more than UBUNTU_CARRY_MAX_AGE_S ago is never
+#     carried. 48 hours against a longest gap between full reads of ~26h in the
+#     window above (12-18 12:49Z to 12-19 15:01Z, three bad runs in a row);
+#   - only a MINORITY: carry may supply at most three quarters of the window.
+#     A run that read less than UBUNTU_CARRY_MIN_FRESH of it fresh is mostly an
+#     old read, and it records TRUNCATED and publishes `degraded` as before.
+#
+# A short read with no usable state (a cold cache, a stale one) is exactly the
+# TRUNCATED it was. Losing the cache costs one bad day's coverage and nothing
+# else; it is not correctness state.
+UBUNTU_STATE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            "data", "ubuntu_state.json")
+UBUNTU_STATE_VERSION = 1
+UBUNTU_CARRY_MAX_AGE_S = 48 * 3600
+UBUNTU_CARRY_MIN_FRESH = 0.25
+
+
+def _ubuntu_state_load(path):
+    """{cve_id: [published, read_at_epoch, description]} or {} on anything odd."""
+    try:
+        with open(path) as f:
+            st = json.load(f)
+    except Exception:
+        return {}
+    if not isinstance(st, dict) or st.get("_version") != UBUNTU_STATE_VERSION:
+        return {}
+    recs = st.get("records")
+    if not isinstance(recs, dict):
+        return {}
+    return {k: v for k, v in recs.items()
+            if isinstance(v, list) and len(v) == 3
+            and isinstance(v[1], (int, float))}
+
+
+def _ubuntu_state_save(path, records):
+    try:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w") as f:
+            json.dump({"_version": UBUNTU_STATE_VERSION, "records": records}, f)
+    except OSError as e:
+        print(f"  [ubuntu] could not write {os.path.basename(path)}: {e}",
+              file=sys.stderr)
+
+
+def _ubuntu_carry(state, fresh, want, now, max_age_s=UBUNTU_CARRY_MAX_AGE_S):
+    """The newest `want` remembered records past the fresh read's oldest one.
+
+    `fresh` is {cve_id: published} for every record read this run, in any year.
+    Returns [(cve_id, published, description, read_at)], newest first, and never
+    a record read this run, read too long ago, or newer than the fresh boundary.
+    Records with no date are not carried: they cannot be placed in the window.
+    """
+    if want <= 0:
+        return []
+    dated = [p for p in fresh.values() if p]
+    boundary = min(dated) if dated else None
+    cands = []
+    for cid, (pub, read_at, desc) in state.items():
+        if cid in fresh or not pub or now - read_at > max_age_s:
+            continue
+        if boundary is not None and pub > boundary:
+            continue
+        cands.append((cid, pub, desc or "", read_at))
+    cands.sort(key=lambda c: (c[1], c[0]), reverse=True)
+    return cands[:want]
+
+
+def _ubuntu_page(offset, limit, retries, waits, budget_s, spent, deadline=None):
     """One page, with the pagination-level retries. Returns (rows, code, err, spent).
 
     Extracted from the walk so the walk can run pages CONCURRENTLY. Broad on
@@ -1162,13 +1264,21 @@ def _ubuntu_page(offset, limit, retries, waits, budget_s, spent):
                 last_err = RuntimeError(
                     f"{str(e)[:60]} (retry budget of {budget_s}s spent)")
                 break
+            # Nor past the walk's own deadline: the walk has stopped waiting for
+            # this page by then, and a retry nobody will read is load on a host
+            # that is already shedding it.
+            if deadline is not None and time.time() + wait > deadline:
+                last_err = RuntimeError(
+                    f"{str(e)[:60]} (wall-clock budget spent)")
+                break
             time.sleep(wait)
             spent += wait
     return None, None, last_err, spent, False
 
 
 def feed_ubuntu(years, page_cap=200, retry_budget_s=UBUNTU_RETRY_BUDGET_S,
-                workers=UBUNTU_WORKERS, time_budget_s=UBUNTU_TIME_BUDGET_S):
+                workers=UBUNTU_WORKERS, time_budget_s=UBUNTU_TIME_BUDGET_S,
+                state_path=None):
     """Ubuntu's CVE tracker, read newest-first in concurrent batches.
 
     WHY BATCHES AND NOT A SEQUENTIAL WALK. Pages are offset-addressed and
@@ -1196,12 +1306,25 @@ def feed_ubuntu(years, page_cap=200, retry_budget_s=UBUNTU_RETRY_BUDGET_S,
     200 pages that a warm run does in a fraction of that. A cap denominated only
     in pages is a cap whose cost varies five-fold with the endpoint's mood, and
     the job timeout is denominated in time.
+
+    THE BUDGET IS A DEADLINE, CHECKED AS PAGES LAND. It was checked only
+    between batches, so a batch that started at 880s ran to completion: the
+    "900s" budget spent 936s to 1,390s on the seven runs it fired on between
+    2026-12-14 and 12-20, and 1,533s on the run a page failed outright. Now the
+    walk stops waiting at the deadline, keeps every page read contiguously from
+    offset 0, and abandons the rest of the batch.
+
+    AND A SHORT READ IS TOPPED UP FROM THE LAST ONE. See `UBUNTU_STATE`.
     """
+    state_path = state_path or UBUNTU_STATE
+    state = _ubuntu_state_load(state_path)
+    fresh = {}                      # every record read this run: id -> published
     out, seen, offset, limit, capped = [], set(), 0, 20, False
     total_results = None
     retry_attempts, recovered_pages, retry_spent = 0, 0, 0.0
     ended = "exhausted"
     t0 = time.time()
+    deadline = t0 + time_budget_s
     # Batch wide enough to keep every worker busy and narrow enough that the
     # early stop is not overshot by much: at most `batch` pages past the window
     # boundary are fetched and discarded.
@@ -1217,12 +1340,19 @@ def feed_ubuntu(years, page_cap=200, retry_budget_s=UBUNTU_RETRY_BUDGET_S,
         if not offsets:
             break
         results = {}
-        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
-            futs = {ex.submit(_ubuntu_page, o, limit, UBUNTU_PAGE_RETRIES,
-                              UBUNTU_RETRY_WAITS, retry_budget_s, retry_spent): o
-                    for o in offsets}
-            for f in concurrent.futures.as_completed(futs):
-                results[futs[f]] = f.result()
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=workers)
+        futs = {ex.submit(_ubuntu_page, o, limit, UBUNTU_PAGE_RETRIES,
+                          UBUNTU_RETRY_WAITS, retry_budget_s, retry_spent,
+                          deadline): o
+                for o in offsets}
+        done, pending = concurrent.futures.wait(
+            futs, timeout=max(0.0, deadline - time.time()))
+        for f in done:
+            results[futs[f]] = f.result()
+        # Not `with`: its exit joins every thread, which is the wait this is
+        # here to stop. A page still in flight finishes in the background,
+        # bounded by `_get`'s own timeout, and its retries see the deadline.
+        ex.shutdown(wait=not pending, cancel_futures=True)
 
         # ONE stop reason, decided in OFFSET ORDER, and the loop breaks on the
         # first one rather than letting a later page overwrite an earlier one.
@@ -1238,6 +1368,11 @@ def feed_ubuntu(years, page_cap=200, retry_budget_s=UBUNTU_RETRY_BUDGET_S,
         # beyond the boundary anyway.
         stop_reason = None
         for o in offsets:
+            if o not in results:
+                # The deadline passed with this page still out. Everything
+                # before it was read; it and everything after are not.
+                stop_reason = ("budget", o, None)
+                break
             data, code, err, spent, recovered = results[o]
             retry_spent = max(retry_spent, spent)
             if recovered:
@@ -1260,6 +1395,8 @@ def feed_ubuntu(years, page_cap=200, retry_budget_s=UBUNTU_RETRY_BUDGET_S,
             heuristic = False
             for r in rows:
                 cid = r.get("id", "")
+                if cid:
+                    fresh[cid] = _d(r.get("published"))
                 if _year(cid) in years and cid not in seen:
                     seen.add(cid)
                     out.append({"cve_id": cid, "source": "ubuntu", "source_ref": cid,
@@ -1285,7 +1422,10 @@ def feed_ubuntu(years, page_cap=200, retry_budget_s=UBUNTU_RETRY_BUDGET_S,
         # count is what `compare_magnitudes` compares.
         if stop_reason is not None:
             kind, o, extra = stop_reason
-            if kind == "error":
+            if kind == "budget":
+                budget_spent = True
+                offset = o
+            elif kind == "error":
                 print(f"  [ubuntu] stopped at offset {o}: {extra}", file=sys.stderr)
                 ended = f"error at offset {o}: {str(extra)[:80]}"
             elif kind == "empty" and extra and extra != 200:
@@ -1306,6 +1446,43 @@ def feed_ubuntu(years, page_cap=200, retry_budget_s=UBUNTU_RETRY_BUDGET_S,
         note = f"; {retry_attempts} retry attempt(s) did not recover it"
     else:
         note = ""
+
+    # THE TOP-UP, and only for the two stops a bad day causes. The year
+    # heuristic and the end of the data are where the window really ends, and a
+    # 404 is a retired path or a block, which a remembered read must not paper
+    # over for two days.
+    now = time.time()
+    window = page_cap * limit
+    short = budget_spent or ended.startswith("error at offset")
+    carry = (_ubuntu_carry(state, fresh, window - len(fresh), now)
+             if short and len(fresh) >= UBUNTU_CARRY_MIN_FRESH * window else [])
+    if fresh:
+        kept = {cid: v for cid, v in state.items()
+                if cid not in fresh and now - v[1] <= UBUNTU_CARRY_MAX_AGE_S}
+        descs = {r["cve_id"]: r["description"] for r in out}
+        kept.update({cid: [pub, now, descs.get(cid, "")]
+                     for cid, pub in fresh.items()})
+        _ubuntu_state_save(state_path, kept)
+    if carry and len(fresh) + len(carry) >= window:
+        for cid, pub, desc, _read_at in carry:
+            if _year(cid) in years and cid not in seen:
+                seen.add(cid)
+                out.append({"cve_id": cid, "source": "ubuntu", "source_ref": cid,
+                            "public_date": pub, "product": "",
+                            "description": desc[:400]})
+        oldest_read = min(c[3] for c in carry)
+        stopped = (f"read {len(fresh):,} records fresh before the "
+                   f"{time_budget_s}s wall-clock budget ran out" if budget_spent
+                   else f"read {len(fresh):,} records fresh, then {ended}")
+        carried = (f"carried the remaining {len(carry):,} from the read of "
+                   f"{dt.datetime.fromtimestamp(oldest_read, dt.timezone.utc):%Y-%m-%d %H:%MZ}"
+                   f" ({(now - oldest_read) / 3600:.1f}h old at most)")
+        print(f"  [ubuntu] {stopped}; {carried}", file=sys.stderr)
+        record_feed("ubuntu", CAPPED,
+                    _ubuntu_reach(page_cap, limit, total_results, out, years)
+                    + f"; {stopped}, {carried}" + note)
+        return out
+
     if budget_spent:
         # TRUNCATED, NOT CAPPED, since 2026-09-08, and this reversed the
         # paragraph that stood here. It argued that a wall-clock budget is a

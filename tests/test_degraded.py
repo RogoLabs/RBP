@@ -1651,6 +1651,187 @@ def test_the_page_cap_is_still_reported_as_a_standing_limit(monkeypatch):
 
 
 # --------------------------------------------------------------------------
+# Ubuntu: the deadline, and a short read topped up from the last one
+# --------------------------------------------------------------------------
+
+def _ubuntu_window(n_pages, start=0):
+    """`n_pages` of 20 records each, newest first, ten records a day."""
+    import datetime as _dt
+    base = _dt.date(2026, 12, 18)
+    return {(start + i) * 20: {"cves": [
+        {"id": f"CVE-2026-{1000 + (start + i) * 20 + j}",
+         "published": (base - _dt.timedelta(days=((start + i) * 20 + j) // 10))
+         .isoformat() + "T00:00:00Z"}
+        for j in range(20)], "total_results": 94157}
+        for i in range(n_pages)}
+
+
+def _ubuntu_remember(pages, read_at):
+    """Write the state a previous run that read `pages` would have left."""
+    recs = {r["id"]: [r["published"][:10], read_at, "desc"]
+            for p in pages.values() for r in p["cves"]}
+    with open(feeds.UBUNTU_STATE, "w") as f:
+        json.dump({"_version": feeds.UBUNTU_STATE_VERSION, "records": recs}, f)
+
+
+def _ubuntu_fail_from(pages, bad_offset, monkeypatch):
+    """Serve `pages`, and 504 every attempt at `bad_offset`."""
+    monkeypatch.setattr(feeds.time, "sleep", lambda s: None)
+
+    def fake_get(url, timeout=None):
+        off = int(url.split("offset=")[1])
+        if off == bad_offset:
+            raise OSError("HTTP Error 504: Gateway Time-out")
+        return pages.get(off, {"cves": []}), 200, {}
+    monkeypatch.setattr(feeds, "_get", fake_get)
+
+
+def test_the_ubuntu_budget_is_a_deadline_not_a_batch_boundary(monkeypatch):
+    """The budget was checked only between 24-page batches, so a batch that
+    started inside it ran to completion however long its slowest page took. The
+    seven runs it fired on 2026-12-14 to 12-20 spent 936s to 1,390s of a "900s"
+    budget. A page that never answers must cost the deadline, not the page."""
+    import threading
+    release = threading.Event()
+    pages = _ubuntu_window(10)
+
+    def fake_get(url, timeout=None):
+        off = int(url.split("offset=")[1])
+        if off == 40:
+            release.wait(10)                 # a page that hangs
+        return pages.get(off, {"cves": []}), 200, {}
+
+    monkeypatch.setattr(feeds, "_get", fake_get)
+    t0 = time.time()
+    try:
+        out = feeds.feed_ubuntu({2026}, page_cap=10, time_budget_s=0.5)
+    finally:
+        release.set()
+    took = time.time() - t0
+    assert took < 3, f"the walk waited {took:.1f}s on a page past its deadline"
+    # The two pages before the hung one are kept, and nothing after it is.
+    assert len(out) == 40, len(out)
+    h = feeds.health_detail()["ubuntu"]
+    assert h["status"] == feeds.TRUNCATED, h
+    assert "wall-clock budget" in h["detail"] and "at 40 records" in h["detail"], h
+
+
+def test_a_short_ubuntu_read_is_topped_up_from_the_last_one(monkeypatch):
+    """A bad day's tail comes from the previous run's read of it. Ten pages is
+    the window here; page 5 fails every attempt, so five are read fresh and the
+    other five are carried, the count is the usual one, and the run is not
+    degraded, because nothing is missing. The detail says how much was carried
+    and how old it is, so the carry is never invisible."""
+    pages = _ubuntu_window(10)
+    _ubuntu_remember(pages, time.time() - 6 * 3600)
+    _ubuntu_fail_from(pages, 100, monkeypatch)
+    out = feeds.feed_ubuntu({2026}, page_cap=10)
+    assert len(out) == 200, len(out)
+    assert len({r["cve_id"] for r in out}) == 200
+    h = feeds.health_detail()["ubuntu"]
+    assert h["status"] == feeds.CAPPED, h
+    assert "read 100 records fresh" in h["detail"], h
+    assert "carried the remaining 100" in h["detail"], h
+    assert "6.0h old" in h["detail"], h
+    _f, truncated, _a, capped = feeds.health_summary()
+    assert not any("ubuntu" in t for t in truncated), truncated
+
+
+def test_the_ubuntu_deadline_is_topped_up_too(monkeypatch):
+    """The common bad day is the budget, not a dead page: 7 of the 9."""
+    pages = _ubuntu_window(10)
+    _ubuntu_remember(pages, time.time() - 3600)
+    calls = {"n": 0}
+
+    def fake_get(url, timeout=None):
+        off = int(url.split("offset=")[1])
+        if off >= 120:
+            time.sleep(0.6)                  # slow enough to miss the deadline
+        return pages.get(off, {"cves": []}), 200, {}
+    monkeypatch.setattr(feeds, "_get", fake_get)
+    out = feeds.feed_ubuntu({2026}, page_cap=10, workers=10, time_budget_s=0.3)
+    assert len(out) == 200, len(out)
+    h = feeds.health_detail()["ubuntu"]
+    assert h["status"] == feeds.CAPPED, h
+    assert "before the 0.3s wall-clock budget ran out" in h["detail"], h
+
+
+def test_ubuntu_does_not_carry_a_stale_read(monkeypatch):
+    """Older than 48 hours is not "the last run", it is a cache nobody
+    refreshed, and the short read is the TRUNCATED it always was."""
+    pages = _ubuntu_window(10)
+    _ubuntu_remember(pages, time.time() - feeds.UBUNTU_CARRY_MAX_AGE_S - 60)
+    _ubuntu_fail_from(pages, 100, monkeypatch)
+    out = feeds.feed_ubuntu({2026}, page_cap=10)
+    assert len(out) == 100
+    assert feeds.health_detail()["ubuntu"]["status"] == feeds.TRUNCATED
+
+
+def test_ubuntu_does_not_carry_most_of_the_window(monkeypatch):
+    """A walk that read one page of ten is an outage with yesterday's numbers
+    on it. Carry may supply at most three quarters of the window."""
+    pages = _ubuntu_window(10)
+    _ubuntu_remember(pages, time.time() - 3600)
+    _ubuntu_fail_from(pages, 20, monkeypatch)
+    out = feeds.feed_ubuntu({2026}, page_cap=10)
+    assert len(out) == 20
+    h = feeds.health_detail()["ubuntu"]
+    assert h["status"] == feeds.TRUNCATED, h
+    assert "carried" not in h["detail"], h
+
+
+def test_ubuntu_never_carries_the_head(monkeypatch):
+    """Only records no newer than the oldest one read fresh are carried. A
+    remembered record newer than that, which this run did not see, was moved
+    or removed upstream; carrying it would put a record the tracker no longer
+    serves at the top of the window, where the tracker's lead lives."""
+    pages = _ubuntu_window(10)
+    _ubuntu_remember(pages, time.time() - 3600)
+    with open(feeds.UBUNTU_STATE) as f:
+        st = json.load(f)
+    st["records"]["CVE-2026-999999"] = ["2026-12-18", time.time() - 3600, "gone"]
+    with open(feeds.UBUNTU_STATE, "w") as f:
+        json.dump(st, f)
+    _ubuntu_fail_from(pages, 100, monkeypatch)
+    out = feeds.feed_ubuntu({2026}, page_cap=10)
+    assert "CVE-2026-999999" not in {r["cve_id"] for r in out}
+    assert len(out) == 200
+
+
+def test_a_404_is_not_topped_up(monkeypatch):
+    """A retired path or a block is not a bad afternoon. Topping it up would
+    hide it for two days behind a normal count."""
+    pages = _ubuntu_window(10)
+    _ubuntu_remember(pages, time.time() - 3600)
+
+    def fake_get(url, timeout=None):
+        off = int(url.split("offset=")[1])
+        if off >= 100:
+            return None, 404, {}
+        return pages[off], 200, {}
+    monkeypatch.setattr(feeds, "_get", fake_get)
+    out = feeds.feed_ubuntu({2026}, page_cap=10)
+    assert len(out) == 100
+    assert feeds.health_detail()["ubuntu"]["status"] == feeds.TRUNCATED
+
+
+def test_every_ubuntu_run_leaves_its_read_behind(monkeypatch):
+    """The state a later bad day needs is written by every run that read
+    anything, and a record falls out of it once it is too old to carry."""
+    pages = _ubuntu_window(3)
+    st_path = feeds.UBUNTU_STATE
+    with open(st_path, "w") as f:
+        json.dump({"_version": feeds.UBUNTU_STATE_VERSION, "records": {
+            "CVE-2026-1": ["2026-11-01", time.time() - 49 * 3600, ""],
+            "CVE-2026-2": ["2026-11-01", time.time() - 3600, ""]}}, f)
+    _ubuntu_pages(pages, monkeypatch)
+    feeds.feed_ubuntu({2026}, page_cap=10)
+    recs = json.load(open(st_path))["records"]
+    assert len(recs) == 61, len(recs)
+    assert "CVE-2026-1" not in recs and "CVE-2026-2" in recs
+
+
+# --------------------------------------------------------------------------
 # the ADVISORY cap, which is a different loss from the directory cap and was
 # applied on every run and reported nowhere
 # --------------------------------------------------------------------------

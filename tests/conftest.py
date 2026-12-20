@@ -60,6 +60,11 @@ def _hermetic_csaf_cursor(tmp_path, monkeypatch):
     # re-fetched in another that never set it.
     monkeypatch.setattr(feeds, "MSRC_STATE",
                         str(tmp_path / "msrc_state.json"), raising=False)
+    # AND UBUNTU'S REMEMBERED READ. `feed_ubuntu` tops a short walk up from
+    # data/ubuntu_state.json, so a test that left one behind would hand the next
+    # test a tail it never served, and a short read would stop truncating.
+    monkeypatch.setattr(feeds, "UBUNTU_STATE",
+                        str(tmp_path / "ubuntu_state.json"), raising=False)
 
 
 @pytest.fixture(autouse=True, scope="session")
