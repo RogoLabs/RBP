@@ -3084,9 +3084,6 @@
   "CVE-2026-73990": {
    "first_public": "2026-10-26"
   },
-  "CVE-2026-116498": {
-   "first_public": "2026-10-26"
-  },
   "CVE-2026-119796": {
    "first_public": "2026-08-02"
   },
@@ -39883,6 +39880,15 @@
    "first_public": "2026-12-09",
    "published": "2026-12-19",
    "days_to_publish": 10,
+   "closed_on": "2026-12-20"
+  },
+  {
+   "cve_id": "CVE-2026-116498",
+   "state": "PUBLISHED",
+   "transferred": false,
+   "first_public": "2026-10-26",
+   "published": "2026-12-20",
+   "days_to_publish": 55,
    "closed_on": "2026-12-20"
   }
  ]
