@@ -1,0 +1,20 @@
+[
+ {
+  "cve_id": "CVE-2026-156000",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-09",
+  "published": "2026-12-19",
+  "days_to_publish": 10,
+  "closed_on": "2026-12-20"
+ },
+ {
+  "cve_id": "CVE-2026-156001",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-09",
+  "published": "2026-12-19",
+  "days_to_publish": 10,
+  "closed_on": "2026-12-20"
+ }
+]
