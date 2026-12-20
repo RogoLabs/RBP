@@ -19215,7 +19215,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-28591",
+  "cve_id": "CVE-2026-0022",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -19249,7 +19249,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-0022",
+  "cve_id": "CVE-2026-28591",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -24976,7 +24976,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-78331",
+  "cve_id": "CVE-2026-78332",
   "state": "RESERVED",
   "public_date": "2026-08-24",
   "sources": "oss-security",
@@ -25010,7 +25010,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-78332",
+  "cve_id": "CVE-2026-78331",
   "state": "RESERVED",
   "public_date": "2026-08-24",
   "sources": "oss-security",
@@ -47939,40 +47939,6 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-80015",
-  "state": "RESERVED",
-  "public_date": "2026-12-01",
-  "sources": "samsung",
-  "feed_count": 1,
-  "dates": {
-   "samsung": "2026-12-01"
-  },
-  "refs": "samsung:SMR-Dec-2026",
-  "description": "Samsung SMR Dec 2026",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 19,
-  "clock_known": true,
-  "hours_public": 456,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-12-01",
-  "advisory_days_public": 19,
-  "past_expectation": true,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "",
-  "ecosystem": "",
-  "source_urls": {
-   "samsung": "https://security.samsungmobile.com/securityUpdate.smsb"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
   "cve_id": "CVE-2026-68595",
   "state": "RESERVED",
   "public_date": "2026-12-01",
@@ -48008,6 +47974,40 @@
  },
  {
   "cve_id": "CVE-2026-59052",
+  "state": "RESERVED",
+  "public_date": "2026-12-01",
+  "sources": "samsung",
+  "feed_count": 1,
+  "dates": {
+   "samsung": "2026-12-01"
+  },
+  "refs": "samsung:SMR-Dec-2026",
+  "description": "Samsung SMR Dec 2026",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 19,
+  "clock_known": true,
+  "hours_public": 456,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-01",
+  "advisory_days_public": 19,
+  "past_expectation": true,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "samsung": "https://security.samsungmobile.com/securityUpdate.smsb"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-80015",
   "state": "RESERVED",
   "public_date": "2026-12-01",
   "sources": "samsung",
