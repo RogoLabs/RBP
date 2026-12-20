@@ -2,9 +2,11 @@
  "baseline": {
   "effective_n": 261,
   "feeds": [
+   "acronis",
    "alas",
    "alpine",
    "arch",
+   "broadcom",
    "certcc",
    "csaf",
    "debian",
@@ -20,28 +22,28 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-09-08T18:58:56+00:00"
+  "scored_at": "2026-12-19T16:47:23+00:00"
  },
- "bytes": 1196654,
- "cnas_effective_alone": 35,
+ "bytes": 1485325,
+ "cnas_effective_alone": 41,
  "cnas_new_effective": 0,
  "cnas_new_effective_names": [],
- "cnas_reached": 61,
+ "cnas_reached": 69,
  "combine": "union",
  "disclosure": {
-  "dated_n": 2430,
+  "dated_n": 3454,
   "lead_examples": [
-   "CVE-2025-27462",
-   "CVE-2025-27464",
    "CVE-2025-27463",
+   "CVE-2025-27464",
+   "CVE-2025-27462",
    "CVE-2025-24531",
    "CVE-2025-58146"
   ],
   "lead_max_days": 408,
   "lead_median_days": 1,
-  "lead_n": 807,
-  "lead_pct": 33.21,
-  "mirror_n": 1623,
+  "lead_n": 1106,
+  "lead_pct": 32.02,
+  "mirror_n": 2348,
   "undated_n": 1,
   "unpublished_examples": [
    "CVE-2024-13745",
@@ -50,39 +52,35 @@
    "CVE-2025-14269",
    "CVE-2025-55662"
   ],
-  "unpublished_n": 40
+  "unpublished_n": 38
  },
  "feed": "oss-security",
  "health": {},
- "ids": 2471,
- "ids_new": 363,
+ "ids": 3493,
+ "ids_new": 819,
  "live": {
   "already_merged": false,
   "cnas_new_effective": 0,
   "cnas_new_effective_names": [],
-  "effective_n": 266,
-  "fetched": "2026-09-08",
-  "generated_at": "2026-09-08T21:18:12+00:00",
-  "ids_not_in_baseline": 363,
-  "ids_short": 11613,
+  "effective_n": 286,
+  "fetched": "2026-12-19",
+  "generated_at": "2026-12-19T12:35:26+00:00",
+  "ids_not_in_baseline": 819,
+  "ids_short": 42661,
   "pinned": true,
-  "reason": "an upper bound: this baseline is 11,613 rows colder than the live run at alas, csaf, debian, ghsa, ghsa-repos, osv",
+  "reason": "an upper bound: this baseline is 42,661 rows colder than the live run at csaf, ghsa-repos",
   "rows_short": {
-   "alas": 14,
-   "csaf": 11532,
-   "debian": 3,
-   "ghsa": 52,
-   "ghsa-repos": 1,
-   "osv": 11
+   "csaf": 42629,
+   "ghsa-repos": 32
   },
-  "source_commit": "3c0effe30aa2",
+  "source_commit": "ba5f59d43cc6",
   "upper_bound": true
  },
- "scored_at": "2026-09-09T16:52:29+00:00",
+ "scored_at": "2026-12-20T01:41:57+00:00",
  "stability": null,
  "verdict": "redundant",
  "verdict_reason": "no marginal CNA, but it references ids that were unpublished at the time, so it clears admissibility test 2 and STAYS IN THE NUMERATOR: redundant on coverage, not a publication mirror",
- "wall_seconds": 46.1,
+ "wall_seconds": 51.1,
  "years": [
   2023,
   2024,

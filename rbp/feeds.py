@@ -4679,16 +4679,10 @@ ADAPTERS = {"alas": feed_alas, "ubuntu": feed_ubuntu, "debian": feed_debian,
             "arch": feed_arch, "samsung": feed_samsung,
             "ubuntu-osv": feed_ubuntu_osv, "jvn": feed_jvn,
             "zdi": feed_zdi, "certcc": feed_certcc,
-            # IN THE TABLE AND NOT IN THE PROFILE, deliberately and for exactly
-            # as long as it takes to score it. `feedlab.fetch` refuses a feed
-            # that is not an adapter ("being scoreable and being runnable must be
-            # the same condition"), so a candidate cannot be measured until it is
-            # here; `cli.PROFILES["weekly"]` is what the cron runs, and this is
-            # not in it, so no row from it can reach the site. The two lists are
-            # allowed to differ in this direction and only this one:
-            # `test_the_profile_names_only_feeds_that_have_adapters` pins the
-            # other. Merging it means adding it to `_WEEKLY` with its scorecard
-            # in the same diff.
+            # Scored 2026-09-09 while IN THE TABLE AND NOT IN THE PROFILE,
+            # which is how every candidate is measured: `feedlab.fetch` refuses
+            # a feed that is not an adapter. Merged 2026-12-19, in
+            # `cli._WEEKLY`, with its re-audited scorecard in the same diff.
             "oss-security": feed_oss_security,
             # Same standing as `oss-security` above: in the table so
             # `feedlab.fetch` can measure it, out of `cli._WEEKLY` until its

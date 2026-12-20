@@ -2119,6 +2119,33 @@ browser to get past one.
 > `test_it_is_an_adapter_and_deliberately_not_in_the_profile` fails the moment it is added,
 > which is the intended cost: the diff that merges this feed is the diff that inverts that
 > test.
+>
+> ### MERGED 2026-12-19. `oss-security`, on rows per request.
+>
+> `oss-security` is in the profile, and the test above is inverted in the same diff
+> (`test_it_is_in_the_profile_the_cron_runs`). The baseline went to twenty by
+> `baseline --add oss-security`, and `feedlab audit` re-scored the card against the
+> 2026-12-19 pin. `feedlab.PENDING_FIRST_RUN` carries the name until the first live run
+> puts it in the pin.
+>
+> | | 2026-09-09 | 2026-12-19 |
+> |---|---:|---:|
+> | in-window ids | 2,471 | 3,493 |
+> | **marginal CNAs (test 1)** | **0** | **0** |
+> | dated references leading publication | 807 of 2,430 (33.21%) | 1,106 of 3,454 (32.02%) |
+> | unpublished at the corpus (test 2) | 40 | 38 |
+> | wall | 46.1s | 51.1s |
+> | verdict | `redundant` | `redundant` |
+>
+> **The decision was the one the card left open:** nine reserved rows in no merged feed, for
+> 45 requests a run. Against the other two detection feeds that is the fewest rows and the
+> most rows per request (`certcc` 13 for 210, `zdi` 24 for four), and the rows are the kind
+> this site exists for, publicly referenced and unpublished for months. The reserved count
+> was not re-measured at the live oracle on the merge day; the first live run's `/status`
+> line is where it shows next.
+>
+> **The zero is still firm.** The 12-19 baseline is 42,661 rows colder than the live run,
+> almost all of it `csaf`, and an upper bound of 0 is 0.
 
 Tier 2 lands somewhere around **35 to 42% of roster, 51 to 61% of reachable**, and the
 range is that wide because six of eight rows are estimates.

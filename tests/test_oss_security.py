@@ -199,24 +199,18 @@ def test_a_ref_that_is_not_an_archive_path_builds_no_link():
         assert not report._derive_meta(row)[2].get("oss-security")
 
 
-def test_it_is_an_adapter_and_deliberately_not_in_the_profile():
-    """The one direction the two lists are allowed to differ.
+def test_it_is_in_the_profile_the_cron_runs():
+    """INVERTED ON MERGE, 2026-12-19. Until then this asserted the feed was an
+    adapter and deliberately NOT in the profile, the one direction the two lists
+    may differ while a candidate is scored.
 
-    `feedlab.fetch` refuses to score a feed that is not an adapter, because being
-    scoreable and being runnable must be the same condition. So a candidate has
-    to be in ADAPTERS before it has a scorecard, and it must NOT be in the
-    profile until someone decides on that scorecard: `cli.PROFILES["weekly"]` is
-    what the cron runs and what reaches the site.
-
-    THIS TEST INVERTS WHEN THE FEED IS MERGED. `test_zdi_is_in_the_profile_the_
-    cron_runs` is the shape it becomes, and the diff that flips it is the diff
-    that adds `oss-security` to `_WEEKLY`."""
+    The decision was nine reserved ids no other feed carries, for 45 requests a
+    run: the fewest rows of the three detection feeds and the most per request.
+    A feed in ADAPTERS and out of `weekly` contributes nothing, so being merged
+    means being here; the re-audited scorecard is in the same diff."""
     from rbp.cli import PROFILES
     assert "oss-security" in feeds.ADAPTERS
-    assert "oss-security" not in PROFILES["weekly"].split(","), (
-        "oss-security is now in the profile the cron runs, so this test should "
-        "have been inverted in the same diff: assert it IS there, and confirm "
-        "its scorecard is in that diff too.")
+    assert "oss-security" in PROFILES["weekly"].split(",")
 
 
 def test_it_has_a_committed_scorecard():

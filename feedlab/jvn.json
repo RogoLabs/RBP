@@ -14,6 +14,7 @@
    "ghsa-repos",
    "mozilla",
    "msrc",
+   "oss-security",
    "osv",
    "redhat",
    "samsung",
@@ -61,7 +62,7 @@
  "feed": "jvn",
  "health": {},
  "ids": 3526,
- "ids_new": 1449,
+ "ids_new": 1447,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
@@ -79,7 +80,7 @@
   "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-12-19T16:47:47+00:00",
+ "scored_at": "2026-12-20T01:41:56+00:00",
  "stability": null,
  "verdict": "detecting",
  "verdict_reason": "4 marginal CNA(s) and 707 lead / 13 unpublished references",

@@ -333,6 +333,7 @@
                csaf:"CSAF Advisory", samsung:"Samsung", jvn:"JVN",
                zdi:"Zero Day Initiative", certcc:"CERT/CC",
                acronis:"Acronis", broadcom:"Broadcom",
+               "oss-security":"oss-security",
                "ghsa-repos":"GitHub Repo Advisory"};
 
   // CSAF IS A TRANSPORT, NOT A PUBLISHER, and the control treated it as one.
@@ -697,7 +698,7 @@
     });
 
     // A CONTROL THAT LEADS NOWHERE IS NOT A CONTROL, so an entry with no rows in
-    // this view is not drawn. Two feeds of nineteen return nothing on a normal
+    // this view is not drawn. Two feeds of twenty return nothing on a normal
     // run, and a search narrows most of the rest to zero on almost any term.
     //
     // WITH ONE EXCEPTION, and it is the one that matters: the entry for the
@@ -929,8 +930,9 @@
   // a screen reader's link list read "OSV" 44 times and "open advisory" more than
   // that, each pointing somewhere different, with nothing to tell them apart.
   function chipLabel(feed, cve) {
-    // "ENTRY", NOT "ADVISORY". Five of the nineteen feeds are distribution
-    // trackers, and clock.py draws that distinction as the whole difference
+    // "ENTRY", NOT "ADVISORY". Five of the twenty feeds are distribution
+    // trackers (and `oss-security` is classed with them, so a forwarded post
+    // reads as an entry too), and clock.py draws that distinction as the whole difference
     // between belonging in the count and starting a 72-hour clock: a tracker
     // entry records that an id exists and how a package is affected, and is
     // created when the tracker ingests it rather than when anyone disclosed.

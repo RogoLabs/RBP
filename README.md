@@ -42,10 +42,10 @@ ensure corpus  ->  gather feeds  ->  classify  ->  report  ->  build site  ->  p
 1. **Corpus.** The full CVE List (`cvelistV5`, ~365k records) is downloaded and
    indexed to parquet. It contains zero `RESERVED` records, which is the whole
    problem: the reserved population is invisible in the bulk data.
-2. **Feeds.** 19 public advisory sources are read for CVE IDs
+2. **Feeds.** 20 public sources are read for CVE IDs
    (`acronis`, `alas`, `alpine`, `arch`, `broadcom`, `certcc`, `csaf`, `debian`,
-   `ghsa`, `ghsa-repos`, `jvn`, `mozilla`, `msrc`, `osv`, `redhat`, `samsung`,
-   `ubuntu`, `ubuntu-osv`, `zdi`). `ghsa-repos` polls
+   `ghsa`, `ghsa-repos`, `jvn`, `mozilla`, `msrc`, `osv`, `oss-security`,
+   `redhat`, `samsung`, `ubuntu`, `ubuntu-osv`, `zdi`). `ghsa-repos` polls
    repository security advisories one repo at a time, because an advisory with no
    package ecosystem never enters GitHub's advisory database and no page of the
    global endpoint can return it. `ubuntu-osv` reads Canonical's OSV tarball on

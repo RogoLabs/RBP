@@ -15,6 +15,7 @@
    "jvn",
    "mozilla",
    "msrc",
+   "oss-security",
    "osv",
    "samsung",
    "ubuntu",
@@ -59,7 +60,7 @@
  "feed": "redhat",
  "health": {},
  "ids": 41581,
- "ids_new": 1021,
+ "ids_new": 986,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
@@ -77,7 +78,7 @@
   "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-12-19T16:47:49+00:00",
+ "scored_at": "2026-12-20T01:41:58+00:00",
  "stability": null,
  "verdict": "detecting",
  "verdict_reason": "2 marginal CNA(s) and 3470 lead / 175 unpublished references",
