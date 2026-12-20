@@ -215,6 +215,24 @@ costs a session.
   that used to be item 3b was measured the same day, FEEDS.md "MEASURED
   2026-09-08": it is mostly records not-affected on every Ubuntu release, not
   EOL scope, and neither of the two figures quoted to Canonical was right.
+  **Repriced 2026-12-20, and the bad case had become every other run.** 9 of
+  22 deploys 2026-12-13 to 12-20 truncated, every one of them on 504s or the
+  budget, at 850s to 1,533s against the good case's 135s to 789s. The cap now
+  reaches 18 days, not 38. The bad case is closed in the adapter, not by
+  deleting it: a short walk is topped up from the previous run's read of the
+  same window (at most 48h old, never the head, never more than three
+  quarters), and the budget is a deadline. Reasoning at `UBUNTU_STATE`.
+  **The "7 rows" above is now 0.** `feedlab audit` re-run 2026-12-20 on the
+  2026-12-19 baseline (20 feeds; reach 2026-11-30 to 12-18): still
+  `redundant`, 0 marginal CNAs. Of ubuntu's 3,998 ids, 970 are not in
+  `ubuntu-osv`, 954 of those are in another feed, and they bunch on three
+  days (501 on 12-09, 236 on 12-16, 200 on 12-18), which reads as OSV lag.
+  16 are in no other feed, all PUBLISHED, so none is a candidate row; 10 of
+  them are dated 12-18, the newest day. Of 157 unpublished references,
+  `ubuntu-osv` holds 146 and `debian`/`redhat`/`csaf`/`alas` the other 11. All
+  16 lead references are in `ubuntu-osv` too. The baseline is 42,661 rows
+  colder than the live run (`csaf`, `ghsa-repos`), which can only shrink
+  these. So `ubuntu` now stays on the 2026-08-31 independence argument alone.
 - **`euvd` stays out.** Decided 2026-09-08. It is a publication mirror: zero
   disclosure lead on 9,066 dated references, 60 of 60 absent ids PUBLISHED at
   the oracle. The one argument for merging it tagged `corroborating` was that
