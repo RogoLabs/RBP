@@ -185,6 +185,15 @@
    "verdict": "detecting",
    "wall_seconds": 11.7
   },
+  "oss-security": {
+   "cnas_new_effective": 0,
+   "cnas_new_effective_names": [],
+   "combine": "union",
+   "lead_n": 1106,
+   "unpublished_n": 38,
+   "verdict": "redundant",
+   "wall_seconds": 51.1
+  },
   "osv": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
@@ -263,5 +272,5 @@
   "source_commit": "ba5f59d43cc6"
  },
  "note": "each feed scored against ALL THE OTHERS, so these marginal figures do not sum: two feeds that both uniquely cover the same CNA each score 0",
- "scored_at": "2026-12-19T16:47:51+00:00"
+ "scored_at": "2026-12-20T01:41:59+00:00"
 }

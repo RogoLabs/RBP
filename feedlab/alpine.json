@@ -14,6 +14,7 @@
    "jvn",
    "mozilla",
    "msrc",
+   "oss-security",
    "osv",
    "redhat",
    "samsung",
@@ -50,7 +51,7 @@
  "feed": "alpine",
  "health": {},
  "ids": 5900,
- "ids_new": 120,
+ "ids_new": 101,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
@@ -68,7 +69,7 @@
   "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-12-19T16:47:44+00:00",
+ "scored_at": "2026-12-20T01:41:53+00:00",
  "stability": null,
  "verdict": "redundant",
  "verdict_reason": "no marginal CNA, but it references ids that were unpublished at the time, so it clears admissibility test 2 and STAYS IN THE NUMERATOR: redundant on coverage, not a publication mirror",

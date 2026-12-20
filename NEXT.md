@@ -60,9 +60,9 @@ drains, not what the site can see. SUSE, Red Hat's CSAF endpoint and CERT-Bund
 each hold more than one budget reads, so their counts climb over several runs
 rather than jumping. That is the drain working, and it needs nothing.
 
-**Nineteen feeds, and four of them are there for a different reason.** `zdi` and
-`certcc` were both merged 2026-09-08, `acronis` on 2026-09-16 and `broadcom` on
-2026-10-06, and they are the sources admitted on DETECTION rather than on coverage. Coverage stopped being the
+**Twenty feeds, and five of them are there for a different reason.** `zdi` and
+`certcc` were both merged 2026-09-08, `acronis` on 2026-09-16, `broadcom` on
+2026-10-06 and `oss-security` on 2026-12-19, and they are the sources admitted on DETECTION rather than on coverage. Coverage stopped being the
 binding constraint: the gate stands at 49 of 50, the one miss (`huawei`) publishes
 a CSAF catalogue no unauthenticated client can read, and the 120 reachable CNAs
 still short of the floor are all sub-160-volume, one parser each. What the site is
@@ -88,6 +88,14 @@ short of is rows.
   twelve of them Brocade ASCG ids from 2026-10-02. It reads only the ids listed
   inline: 2,833 advisories say "See CVE list in advisory" or nothing, and their
   pages are unread. The health line carries that count on every run.
+- **`oss-security`** is the mailing list, read from its monthly index pages,
+  subject lines only: 45 requests and about a minute. Zero marginal CNAs, so
+  `redundant`, the `certcc` verdict; 32% of its dated references lead
+  publication, at a 1-day median. Nine reserved ids in no other feed when it was
+  scored on 2026-09-09: the fewest rows of the detection feeds and the most per
+  request. It is mapped to `tracker` in `clock._ORIGIN_KIND`, because a
+  forwarded advisory reads exactly like a first-party one and must not start a
+  72-hour clock.
 
 The general rule the first two produced, in FEEDS.md's two "MEASURED AND MERGED
 2026-09-08" blocks: **ask what makes a source publish.** EUVD publishes because a
@@ -129,42 +137,19 @@ positive; it does not block publication. FEEDS.md section 3, "BUILT 2026-09-07".
 
 ## What is open
 
-**1. `oss-security` is scored, wired in, and not merged. The merge is a
-judgement, not a measurement.** Opened 2026-09-09, and the measuring half is
-closed the same day: adapter in `feeds.ADAPTERS`, card in
-`feedlab/oss-security.json`, tests in `tests/test_oss_security.py`.
+**Nothing is open as of 2026-12-19.** The one item that stood here, merging
+`oss-security`, was decided and merged that day: FEEDS.md section 4, "MERGED
+2026-12-19". `feedlab.PENDING_FIRST_RUN` names it until the first live run puts
+it in the pin, and the next re-pin has to take it out again.
 
-| the four-year window | |
-|---|---:|
-| in-window ids | 2,471 |
-| marginal CNAs (test 1) | **0**, and firm: an upper bound of 0 is 0 |
-| lead (test 2) | **807 of 2,430 dated (33.21%)**, median 1d, max 408d |
-| RESERVED at the live oracle | 19 |
-| **reserved and in no merged feed** | **9** |
-| cost | 45 requests, 1.2 MB, 46.1s |
-| verdict | **`redundant`**, mergeable, stays in the numerator |
-
-**What is left is one line in `_WEEKLY` and the reason to write it.** `redundant`
-is `certcc`'s verdict from eight days ago, so admissibility is not the question.
-The question is whether nine rows are worth 45 requests a run, and the comparable
-trades are `certcc` at 13 sole-source rows for 210 requests and `zdi` at 24 for
-four. On rows-per-request this is the best of the three; on rows it is the
-smallest. **That is a call about what the site is for, and it is yours.**
-
-The diff that merges it adds `oss-security` to `_WEEKLY` and inverts
-`test_it_is_an_adapter_and_deliberately_not_in_the_profile`, which fails the
-moment the feed enters the profile. That is the intended cost rather than an
-obstacle: it makes merging a deliberate edit to a test that says why.
-
-Two things already decided by the card and not to be re-opened at merge time.
-The slug is mapped to `tracker` in `clock._ORIGIN_KIND`, explicitly rather than
-by omission, because the index cannot say whether the poster is the owning CNA
-and a forwarded advisory reads exactly like a first-party one; calling it an
-advisory would start a 72-hour MUST clock on rows where the CNA may not have
-spoken. And the adapter reads SUBJECT LINES only. A body read is one request per
-message against one per month, about 300x the cost, so it is a different feed
-with a different trade and the floor is stated in the adapter rather than
-implied.
+**A re-audit can move a `redundant` card to `detecting` without anything about
+the feed changing.** The 2026-12-19 baseline was rebuilt from scratch and came
+out 42,629 rows colder than the live run at `csaf`, because the live csaf state
+is drained over many runs and one fetch cannot reach it. Against that,
+`acronis`, `certcc` and `msrc` each gained a marginal CNA (Acronis, Insyde,
+twcert) that the deeper csaf state very likely covers. Their tests now pin
+"not `corroborating`", which is the property coverage depends on, rather than
+the word.
 
 ---
 

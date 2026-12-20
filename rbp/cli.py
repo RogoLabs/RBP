@@ -101,8 +101,18 @@ from . import (cvelist, feeds, classify, report, coverage,
 # reason: no CSAF, so the vendor reached the site only through CERT-Bund. 16 of
 # its 21 reserved ids were in no feed on the day it was added. One request
 # reaches four CNAs (`vmware`, `brocade`, `ca`, `symantec`).
+#
+# `oss-security` added 2026-12-19 on `feedlab/oss-security.json`, re-audited
+# against the 12-19 pin the day it was merged: 3,493 in-window ids, ZERO
+# marginal CNAs, 1,106 of 3,454 dated references leading publication (32.0%),
+# so REDUNDANT, the `certcc` verdict, and it stays in the numerator. At the
+# 2026-09-09 scoring it held nine reserved ids in no other feed, for 45 requests
+# and 1.2 MB: the fewest rows of the three detection feeds and the most per
+# request. Subject lines only, and mapped to `tracker` in `clock._ORIGIN_KIND`
+# so a forwarded post cannot start a 72-hour clock.
 _WEEKLY = ("alas,ubuntu,ubuntu-osv,debian,ghsa,ghsa-repos,redhat,alpine,osv,"
-           "mozilla,arch,csaf,msrc,samsung,jvn,zdi,certcc,acronis,broadcom")
+           "mozilla,arch,csaf,msrc,samsung,jvn,zdi,certcc,acronis,broadcom,"
+           "oss-security")
 PROFILES = {
     "weekly": _WEEKLY,
     # ONE STRING, REFERENCED TWICE, not two identical literals.

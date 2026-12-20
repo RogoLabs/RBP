@@ -14,6 +14,7 @@
    "jvn",
    "mozilla",
    "msrc",
+   "oss-security",
    "osv",
    "redhat",
    "samsung",
@@ -62,7 +63,7 @@
   "source_commit": "ba5f59d43cc6",
   "upper_bound": null
  },
- "scored_at": "2026-12-19T16:47:44+00:00",
+ "scored_at": "2026-12-20T01:41:53+00:00",
  "stability": null,
  "verdict": "unmeasurable",
  "verdict_reason": "every one of its 96 references is undated and none is currently unpublished, so admissibility test 2 could not be run. Not a mirror; not measured. It must not be excluded from the coverage numerator on this evidence",
