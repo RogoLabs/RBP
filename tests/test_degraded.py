@@ -1741,7 +1741,6 @@ def test_the_ubuntu_deadline_is_topped_up_too(monkeypatch):
     """The common bad day is the budget, not a dead page: 7 of the 9."""
     pages = _ubuntu_window(10)
     _ubuntu_remember(pages, time.time() - 3600)
-    calls = {"n": 0}
 
     def fake_get(url, timeout=None):
         off = int(url.split("offset=")[1])
