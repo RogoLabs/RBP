@@ -19215,7 +19215,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-28591",
+  "cve_id": "CVE-2026-0022",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -19249,7 +19249,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-0022",
+  "cve_id": "CVE-2026-28591",
   "state": "RESERVED",
   "public_date": "2026-08-01",
   "sources": "samsung",
@@ -22869,6 +22869,70 @@
   "owner_nameable": false
  },
  {
+  "cve_id": "CVE-2026-52047",
+  "state": "RESERVED",
+  "public_date": "2026-08-13",
+  "sources": "debian",
+  "feed_count": 1,
+  "dates": {},
+  "refs": "debian:mongoose",
+  "description": "mongoose",
+  "state_verified_this_run": true,
+  "public_date_origin": "lookup",
+  "days_public": 130,
+  "clock_known": true,
+  "hours_public": 3120,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "mongoose",
+  "ecosystem": "",
+  "source_urls": {
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52047"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-52048",
+  "state": "RESERVED",
+  "public_date": "2026-08-13",
+  "sources": "debian",
+  "feed_count": 1,
+  "dates": {},
+  "refs": "debian:mongoose",
+  "description": "mongoose",
+  "state_verified_this_run": true,
+  "public_date_origin": "lookup",
+  "days_public": 130,
+  "clock_known": true,
+  "hours_public": 3120,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "mongoose",
+  "ecosystem": "",
+  "source_urls": {
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52048"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
   "cve_id": "CVE-2026-52050",
   "state": "RESERVED",
   "public_date": "2026-08-13",
@@ -22997,6 +23061,38 @@
   "owner_nameable": false
  },
  {
+  "cve_id": "CVE-2026-52056",
+  "state": "RESERVED",
+  "public_date": "2026-08-13",
+  "sources": "debian",
+  "feed_count": 1,
+  "dates": {},
+  "refs": "debian:mongoose",
+  "description": "mongoose",
+  "state_verified_this_run": true,
+  "public_date_origin": "lookup",
+  "days_public": 130,
+  "clock_known": true,
+  "hours_public": 3120,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "mongoose",
+  "ecosystem": "",
+  "source_urls": {
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52056"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
   "cve_id": "CVE-2026-52057",
   "state": "RESERVED",
   "public_date": "2026-08-13",
@@ -23056,6 +23152,70 @@
   "ecosystem": "",
   "source_urls": {
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52058"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-52059",
+  "state": "RESERVED",
+  "public_date": "2026-08-13",
+  "sources": "debian",
+  "feed_count": 1,
+  "dates": {},
+  "refs": "debian:mongoose",
+  "description": "mongoose",
+  "state_verified_this_run": true,
+  "public_date_origin": "lookup",
+  "days_public": 130,
+  "clock_known": true,
+  "hours_public": 3120,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "mongoose",
+  "ecosystem": "",
+  "source_urls": {
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52059"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-52060",
+  "state": "RESERVED",
+  "public_date": "2026-08-13",
+  "sources": "debian",
+  "feed_count": 1,
+  "dates": {},
+  "refs": "debian:mongoose",
+  "description": "mongoose",
+  "state_verified_this_run": true,
+  "public_date_origin": "lookup",
+  "days_public": 130,
+  "clock_known": true,
+  "hours_public": 3120,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "mongoose",
+  "ecosystem": "",
+  "source_urls": {
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52060"
   },
   "veto_evaluated": false,
   "owner_nameable": false
@@ -23312,6 +23472,134 @@
   "ecosystem": "",
   "source_urls": {
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52071"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-52072",
+  "state": "RESERVED",
+  "public_date": "2026-08-13",
+  "sources": "debian",
+  "feed_count": 1,
+  "dates": {},
+  "refs": "debian:mongoose",
+  "description": "mongoose",
+  "state_verified_this_run": true,
+  "public_date_origin": "lookup",
+  "days_public": 130,
+  "clock_known": true,
+  "hours_public": 3120,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "mongoose",
+  "ecosystem": "",
+  "source_urls": {
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52072"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-52073",
+  "state": "RESERVED",
+  "public_date": "2026-08-13",
+  "sources": "debian",
+  "feed_count": 1,
+  "dates": {},
+  "refs": "debian:mongoose",
+  "description": "mongoose",
+  "state_verified_this_run": true,
+  "public_date_origin": "lookup",
+  "days_public": 130,
+  "clock_known": true,
+  "hours_public": 3120,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "mongoose",
+  "ecosystem": "",
+  "source_urls": {
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52073"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-52075",
+  "state": "RESERVED",
+  "public_date": "2026-08-13",
+  "sources": "debian",
+  "feed_count": 1,
+  "dates": {},
+  "refs": "debian:mongoose",
+  "description": "mongoose",
+  "state_verified_this_run": true,
+  "public_date_origin": "lookup",
+  "days_public": 130,
+  "clock_known": true,
+  "hours_public": 3120,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "mongoose",
+  "ecosystem": "",
+  "source_urls": {
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52075"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false
+ },
+ {
+  "cve_id": "CVE-2026-52076",
+  "state": "RESERVED",
+  "public_date": "2026-08-13",
+  "sources": "debian",
+  "feed_count": 1,
+  "dates": {},
+  "refs": "debian:mongoose",
+  "description": "mongoose",
+  "state_verified_this_run": true,
+  "public_date_origin": "lookup",
+  "days_public": 130,
+  "clock_known": true,
+  "hours_public": 3120,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "mongoose",
+  "ecosystem": "",
+  "source_urls": {
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52076"
   },
   "veto_evaluated": false,
   "owner_nameable": false
@@ -29165,7 +29453,7 @@
    "redhat": "2026-09-23",
    "csaf": "2026-09-23"
   },
-  "refs": "csaf:Red Hat Product Security\tCVE-2026-84679\thttps://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-84679.json;redhat:CVE-2026-84679",
+  "refs": "csaf:Red Hat Product Security\tRHSA-2026:71179\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_71179.json;redhat:CVE-2026-84679",
   "description": "automation-controller: automation-controller-container: automation-controller: the AWX_TASK_ENV setting applies arbitrary environment variables to the control-plane web and task processes, enabling TLS interception of external credentials",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -29185,7 +29473,7 @@
   "package": "CVE-2026-84679",
   "ecosystem": "",
   "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-84679.json",
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_71179.json",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-84679"
   },
   "veto_evaluated": false,
@@ -31321,13 +31609,14 @@
   "cve_id": "CVE-2026-77913",
   "state": "RESERVED",
   "public_date": "2026-09-30",
-  "sources": "alas,debian,ubuntu-osv",
-  "feed_count": 3,
+  "sources": "alas,csaf,debian,ubuntu-osv",
+  "feed_count": 4,
   "dates": {
    "alas": "2026-10-01",
-   "ubuntu-osv": "2026-09-30"
+   "ubuntu-osv": "2026-09-30",
+   "csaf": "2026-12-20"
   },
-  "refs": "alas:CVE-2026-77913;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-77913",
+  "refs": "alas:CVE-2026-77913;csaf:Bundesamt f\u00fcr Sicherheit in der Informationstechnik\tWID-SEC-W-2026-5439\thttps://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5439.json;debian:qemu;ubuntu-osv:UBUNTU-CVE-2026-77913",
   "description": "hw/display/vga: fix text-mode OOB write after a graphics surface switch",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -31348,6 +31637,7 @@
   "ecosystem": "",
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-77913.html",
+   "csaf": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5439.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-77913",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-77913"
   },
@@ -36162,10 +36452,10 @@
   "feed_count": 5,
   "dates": {
    "ubuntu-osv": "2026-10-28",
-   "csaf": "2026-10-28",
+   "csaf": "2026-12-09",
    "oss-security": "2026-10-26"
   },
-  "refs": "alpine:git-annex;csaf:SUSE Product Security Team\tCVE-2026-112818\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-112818.json;debian:git-annex;oss-security:2026/10/26/17;ubuntu-osv:UBUNTU-CVE-2026-112818",
+  "refs": "alpine:git-annex;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23010-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23010-1.json;debian:git-annex;oss-security:2026/10/26/17;ubuntu-osv:UBUNTU-CVE-2026-112818",
   "description": "git-annex",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -36173,8 +36463,8 @@
   "clock_known": true,
   "hours_public": 1344,
   "clock_origin": "advisory",
-  "advisory_date": "2026-10-28",
-  "advisory_days_public": 54,
+  "advisory_date": "2026-12-09",
+  "advisory_days_public": 12,
   "past_expectation": true,
   "disclosure_order": "unmeasurable",
   "self_disclosed": false,
@@ -36186,7 +36476,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-112818",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-112818.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23010-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-112818",
    "oss-security": "https://www.openwall.com/lists/oss-security/2026/10/26/17",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-112818"
@@ -42002,10 +42292,10 @@
    "ubuntu-osv": "2026-11-13",
    "ghsa-repos": "2026-11-11",
    "redhat": "2026-11-11",
-   "csaf": "2026-11-13",
+   "csaf": "2026-12-17",
    "oss-security": "2026-11-11"
   },
-  "refs": "alas:CVE-2026-93404;csaf:SUSE Product Security Team\tCVE-2026-93404\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-93404.json;debian:rsyslog;ghsa-repos:rsyslog/rsyslog\tGHSA-8rx7-ww92-p4vr;oss-security:2026/11/11/26;redhat:CVE-2026-9",
+  "refs": "alas:CVE-2026-93404;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22844-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json;debian:rsyslog;ghsa-repos:rsyslog/rsyslog\tGHSA-8rx7-ww92-p4vr;oss-security:2026/11/11/26;r",
   "description": "An SQL injection issue affects rsyslog deployments using the optional omclickhouse output module.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -42026,7 +42316,7 @@
   "ecosystem": "",
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-93404.html",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-93404.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93404",
    "ghsa-repos": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-8rx7-ww92-p4vr",
    "oss-security": "https://www.openwall.com/lists/oss-security/2026/11/11/26",
@@ -43457,9 +43747,9 @@
    "alas": "2026-11-18",
    "ubuntu-osv": "2026-11-18",
    "redhat": "2026-11-17",
-   "csaf": "2026-11-19"
+   "csaf": "2026-12-17"
   },
-  "refs": "alas:CVE-2026-129835;csaf:SUSE Product Security Team\tCVE-2026-129835\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-129835.json;debian:rsyslog;redhat:CVE-2026-129835;ubuntu-osv:UBUNTU-CVE-2026-129835",
+  "refs": "alas:CVE-2026-129835;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22844-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json;debian:rsyslog;redhat:CVE-2026-129835;ubuntu-osv:UBUNTU-CVE-2026-129835",
   "description": "imdtls can stall its listener and bypass permitted-peer checks during DTLS sessions",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -43480,7 +43770,7 @@
   "ecosystem": "",
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-129835.html",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-129835.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-129835",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-129835",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-129835"
@@ -43499,9 +43789,9 @@
    "ubuntu-osv": "2026-11-18",
    "ghsa-repos": "2026-11-17",
    "redhat": "2026-11-17",
-   "csaf": "2026-11-19"
+   "csaf": "2026-12-17"
   },
-  "refs": "alas:CVE-2026-129836;alpine:rsyslog;csaf:SUSE Product Security Team\tCVE-2026-129836\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-129836.json;debian:rsyslog;ghsa-repos:rsyslog/rsyslog\tGHSA-4chq-f2r9-5jp8;redhat:CVE-2026-129836;ubu",
+  "refs": "alas:CVE-2026-129836;alpine:rsyslog;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22844-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json;debian:rsyslog;ghsa-repos:rsyslog/rsyslog\tGHSA-4chq-f2r9-5jp8;redhat:CVE-2",
   "description": "imdtls can stall its listener and bypass permitted-peer checks during DTLS sessions",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -43523,7 +43813,7 @@
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-129836.html",
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-129836",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-129836.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-129836",
    "ghsa-repos": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-4chq-f2r9-5jp8",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-129836",
@@ -43542,9 +43832,9 @@
    "alas": "2026-11-18",
    "ubuntu-osv": "2026-11-18",
    "redhat": "2026-11-17",
-   "csaf": "2026-11-19"
+   "csaf": "2026-12-17"
   },
-  "refs": "alas:CVE-2026-129834;csaf:SUSE Product Security Team\tCVE-2026-129834\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-129834.json;debian:rsyslog;redhat:CVE-2026-129834;ubuntu-osv:UBUNTU-CVE-2026-129834",
+  "refs": "alas:CVE-2026-129834;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22844-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json;debian:rsyslog;redhat:CVE-2026-129834;ubuntu-osv:UBUNTU-CVE-2026-129834",
   "description": "imdtls can stall its listener and bypass permitted-peer checks during DTLS sessions",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -43565,7 +43855,7 @@
   "ecosystem": "",
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-129834.html",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-129834.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-129834",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-129834",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-129834"
@@ -45439,9 +45729,9 @@
   "dates": {
    "alas": "2026-11-18",
    "ubuntu-osv": "2026-11-18",
-   "csaf": "2026-11-19"
+   "csaf": "2026-12-17"
   },
-  "refs": "alas:CVE-2026-129831;csaf:SUSE Product Security Team\tCVE-2026-129831\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-129831.json;debian:rsyslog;ubuntu-osv:UBUNTU-CVE-2026-129831",
+  "refs": "alas:CVE-2026-129831;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22844-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json;debian:rsyslog;ubuntu-osv:UBUNTU-CVE-2026-129831",
   "description": "Bound imuxsock PRI digit accumulation to the three digits accepted by its syntax check.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -45462,7 +45752,7 @@
   "ecosystem": "",
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-129831.html",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-129831.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-129831",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-129831"
   },
@@ -47573,9 +47863,9 @@
    "ubuntu": "2026-12-10",
    "ubuntu-osv": "2026-12-10",
    "ghsa-repos": "2026-12-01",
-   "csaf": "2026-12-16"
+   "csaf": "2026-12-17"
   },
-  "refs": "alas:CVE-2026-146717;csaf:SUSE Product Security Team\tCVE-2026-146717\thttps://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-146717.json;debian:rsyslog;ghsa-repos:rsyslog/rsyslog\tGHSA-gp9m-f4cv-wxvg;ubuntu-osv:UBUNTU-CVE-2026-146717;ubuntu:",
+  "refs": "alas:CVE-2026-146717;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22844-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json;debian:rsyslog;ghsa-repos:rsyslog/rsyslog\tGHSA-gp9m-f4cv-wxvg;ubuntu-osv:UBUNTU-CVE-2026-",
   "description": "rsyslog marks a message as discarded when it should not be accepted, for example because the sender is not on the allowed-sender list of a UDP input, or because no configured parser accepts it.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -47596,7 +47886,7 @@
   "ecosystem": "",
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-146717.html",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf-vex/2026/cve-2026-146717.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22844-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-146717",
    "ghsa-repos": "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-gp9m-f4cv-wxvg",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-146717",
@@ -47651,7 +47941,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-68595",
+  "cve_id": "CVE-2026-59052",
   "state": "RESERVED",
   "public_date": "2026-12-01",
   "sources": "samsung",
@@ -47685,7 +47975,7 @@
   "owner_nameable": false
  },
  {
-  "cve_id": "CVE-2026-59052",
+  "cve_id": "CVE-2026-68595",
   "state": "RESERVED",
   "public_date": "2026-12-01",
   "sources": "samsung",
@@ -48335,40 +48625,6 @@
   "ecosystem": "",
   "source_urls": {
    "csaf": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4945.json"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false
- },
- {
-  "cve_id": "CVE-2026-134176",
-  "state": "RESERVED",
-  "public_date": "2026-12-02",
-  "sources": "oss-security",
-  "feed_count": 1,
-  "dates": {
-   "oss-security": "2026-12-02"
-  },
-  "refs": "oss-security:2026/12/02/11",
-  "description": "Apache Roller 6.1.8: fixes for 22 vulnerabilities (CVE-2026-134176 and others)",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 19,
-  "clock_known": true,
-  "hours_public": 456,
-  "clock_origin": "tracker",
-  "advisory_date": null,
-  "advisory_days_public": null,
-  "past_expectation": false,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "",
-  "ecosystem": "",
-  "source_urls": {
-   "oss-security": "https://www.openwall.com/lists/oss-security/2026/12/02/11"
   },
   "veto_evaluated": false,
   "owner_nameable": false
@@ -50441,7 +50697,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93845;ubuntu:CVE-2026-93845",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93845;ubuntu:CVE-2026-93845",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50462,7 +50718,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-93845",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93845",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-93845",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-93845"
@@ -50481,7 +50737,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93844;ubuntu:CVE-2026-93844",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93844;ubuntu:CVE-2026-93844",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50502,7 +50758,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-93844",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93844",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-93844",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-93844"
@@ -50521,7 +50777,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93843;ubuntu:CVE-2026-93843",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93843;ubuntu:CVE-2026-93843",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50542,7 +50798,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-93843",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93843",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-93843",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-93843"
@@ -50561,7 +50817,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93842;ubuntu:CVE-2026-93842",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93842;ubuntu:CVE-2026-93842",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50582,7 +50838,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-93842",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93842",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-93842",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-93842"
@@ -50601,7 +50857,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93835;ubuntu:CVE-2026-93835",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93835;ubuntu:CVE-2026-93835",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50622,7 +50878,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-93835",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93835",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-93835",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-93835"
@@ -50641,7 +50897,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93833;ubuntu:CVE-2026-93833",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93833;ubuntu:CVE-2026-93833",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50662,7 +50918,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-93833",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93833",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-93833",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-93833"
@@ -50681,7 +50937,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93831;ubuntu:CVE-2026-93831",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93831;ubuntu:CVE-2026-93831",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50702,7 +50958,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-93831",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93831",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-93831",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-93831"
@@ -50721,7 +50977,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93777;ubuntu:CVE-2026-93777",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93777;ubuntu:CVE-2026-93777",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50742,7 +50998,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-93777",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93777",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-93777",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-93777"
@@ -50761,7 +51017,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93776;ubuntu:CVE-2026-93776",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-93776;ubuntu:CVE-2026-93776",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50782,7 +51038,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-93776",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-93776",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-93776",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-93776"
@@ -50801,7 +51057,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-90475;ubuntu:CVE-2026-90475",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-90475;ubuntu:CVE-2026-90475",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50822,7 +51078,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-90475",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-90475",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-90475",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-90475"
@@ -50841,7 +51097,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-90470;ubuntu:CVE-2026-90470",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-90470;ubuntu:CVE-2026-90470",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50862,7 +51118,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-90470",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-90470",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-90470",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-90470"
@@ -50881,7 +51137,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-90469;ubuntu:CVE-2026-90469",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-90469;ubuntu:CVE-2026-90469",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50902,7 +51158,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-90469",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-90469",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-90469",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-90469"
@@ -50921,7 +51177,7 @@
    "ubuntu-osv": "2026-12-07",
    "csaf": "2026-12-08"
   },
-  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:22737-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-50582;ubuntu:CVE-2026-50582",
+  "refs": "alpine:mbedtls;csaf:SUSE Product Security Team\topenSUSE-SU-2026:23006-1\thttps://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json;debian:mbedtls;ubuntu-osv:UBUNTU-CVE-2026-50582;ubuntu:CVE-2026-50582",
   "description": "mbedtls",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -50942,7 +51198,7 @@
   "ecosystem": "",
   "source_urls": {
    "alpine": "https://security.alpinelinux.org/vuln/CVE-2026-50582",
-   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_22737-1.json",
+   "csaf": "https://ftp.suse.com/pub/projects/security/csaf/2026/opensuse-su-2026_23006-1.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-50582",
    "ubuntu": "https://ubuntu.com/security/CVE-2026-50582",
    "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-50582"
@@ -54104,9 +54360,9 @@
   "feed_count": 2,
   "dates": {
    "redhat": "2026-12-09",
-   "csaf": "2026-12-09"
+   "csaf": "2026-12-20"
   },
-  "refs": "csaf:Red Hat Product Security\tCVE-2026-155150\thttps://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-155150.json;redhat:CVE-2026-155150",
+  "refs": "csaf:Red Hat Product Security\tRHSA-2026:119604\thttps://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_119604.json;redhat:CVE-2026-155150",
   "description": "openshift4/topology-aware-lifecycle-manager-rhel8-operator: openshift4/topology-aware-lifecycle-manager-rhel9-operator: openshift5/topology-aware-lifecycle-manager-rhel9-operator: cluster-group-upgrades-operator: potential privilege",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -54126,7 +54382,7 @@
   "package": "CVE-2026-155150",
   "ecosystem": "",
   "source_urls": {
-   "csaf": "https://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-155150.json",
+   "csaf": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_119604.json",
    "redhat": "https://access.redhat.com/security/cve/CVE-2026-155150"
   },
   "veto_evaluated": false,
