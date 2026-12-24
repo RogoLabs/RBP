@@ -1,7 +1,7 @@
 {
  "source": "https://raw.githubusercontent.com/CVEProject/cve-website/dev/src/assets/data/CNAsList.json",
- "fetched": "2026-11-01",
- "count": 563,
+ "fetched": "2026-12-24",
+ "count": 586,
  "cnas": [
   {
    "short_name": "2N",
@@ -220,6 +220,10 @@
    "organization": "Baidu, Inc."
   },
   {
+   "short_name": "Bareos",
+   "organization": "Bareos GmbH & Co. KG"
+  },
+  {
    "short_name": "Baxter",
    "organization": "Baxter Healthcare"
   },
@@ -297,7 +301,7 @@
   },
   {
    "short_name": "ca",
-   "organization": "CA Technologies - A Broadcom Company"
+   "organization": "Broadcom"
   },
   {
    "short_name": "Caliptra",
@@ -372,6 +376,10 @@
    "organization": "Check Point Software Ltd."
   },
   {
+   "short_name": "ChoreoLabs",
+   "organization": "Choreo Labs LLC"
+  },
+  {
    "short_name": "Chrome",
    "organization": "Chrome"
   },
@@ -422,6 +430,10 @@
   {
    "short_name": "CODRA",
    "organization": "CODRA"
+  },
+  {
+   "short_name": "Collabora_Productivity",
+   "organization": "Collabora Productivity Ltd."
   },
   {
    "short_name": "Commvault",
@@ -488,6 +500,10 @@
    "organization": "CyberDanube"
   },
   {
+   "short_name": "Cyberwatch",
+   "organization": "Cyberwatch SAS"
+  },
+  {
    "short_name": "cygence",
    "organization": "Cygence Pty Ltd"
   },
@@ -498,6 +514,10 @@
   {
    "short_name": "Cytiva",
    "organization": "Cytiva"
+  },
+  {
+   "short_name": "CYVIATION",
+   "organization": "CYVIATION Ltd."
   },
   {
    "short_name": "dahua",
@@ -534,6 +554,10 @@
   {
    "short_name": "DEVOLUTIONS",
    "organization": "Devolutions Inc."
+  },
+  {
+   "short_name": "Dewaguard",
+   "organization": "PT Dewaguard Nusantara Siber"
   },
   {
    "short_name": "Dfinity",
@@ -969,11 +993,15 @@
   },
   {
    "short_name": "IDEMIA",
-   "organization": "IDEMIA"
+   "organization": "IDEMIA Public Security"
   },
   {
    "short_name": "IDT-DNA",
    "organization": "Integrated DNA Technologies, Inc."
+  },
+  {
+   "short_name": "iFAX",
+   "organization": "iFAX Solutions, Inc."
   },
   {
    "short_name": "Illumio",
@@ -1084,6 +1112,10 @@
    "organization": "Keeper Security, Inc."
   },
   {
+   "short_name": "Kludex",
+   "organization": "Marcelo Trylesinski"
+  },
+  {
    "short_name": "KNIME",
    "organization": "KNIME AG"
   },
@@ -1102,6 +1134,10 @@
   {
    "short_name": "krcert",
    "organization": "KrCERT/CC"
+  },
+  {
+   "short_name": "KSAcademy",
+   "organization": "Knight Squad Academy"
   },
   {
    "short_name": "kubernetes",
@@ -1188,6 +1224,10 @@
    "organization": "Medtronic"
   },
   {
+   "short_name": "Mesalvo",
+   "organization": "Mesalvo"
+  },
+  {
    "short_name": "Meta",
    "organization": "Meta Platforms, Inc."
   },
@@ -1236,6 +1276,10 @@
    "organization": "MongoDB, Inc."
   },
   {
+   "short_name": "MottaSec",
+   "organization": "MottaSec SA"
+  },
+  {
    "short_name": "Moxa",
    "organization": "Moxa Inc."
   },
@@ -1268,6 +1312,10 @@
    "organization": "National Cyber Security Centre Netherlands (NCSC-NL)"
   },
   {
+   "short_name": "NCSC-UK",
+   "organization": "National Cyber Security Centre - United Kingdom"
+  },
+  {
    "short_name": "NCSC.ch",
    "organization": "Switzerland National Cyber Security Centre (NCSC)"
   },
@@ -1290,6 +1338,10 @@
   {
    "short_name": "netflix",
    "organization": "Netflix, Inc."
+  },
+  {
+   "short_name": "NetFoundry",
+   "organization": "NetFoundry"
   },
   {
    "short_name": "NETGEAR",
@@ -1408,6 +1460,10 @@
    "organization": "OpenAM Consortium"
   },
   {
+   "short_name": "OpenCloudOS",
+   "organization": "OpenCloudOS Community"
+  },
+  {
    "short_name": "openEuler",
    "organization": "openEuler"
   },
@@ -1464,6 +1520,10 @@
    "organization": "Open-Xchange"
   },
   {
+   "short_name": "Paessler",
+   "organization": "Paessler GmbH"
+  },
+  {
    "short_name": "Palantir",
    "organization": "Palantir Technologies"
   },
@@ -1490,6 +1550,10 @@
   {
    "short_name": "PaperCut",
    "organization": "PaperCut Software Pty Ltd"
+  },
+  {
+   "short_name": "Passbolt",
+   "organization": "Passbolt SA"
   },
   {
    "short_name": "Patchstack",
@@ -1592,6 +1656,10 @@
    "organization": "PTC Inc."
   },
   {
+   "short_name": "Pydantic",
+   "organization": "Pydantic Services Inc."
+  },
+  {
    "short_name": "QCI",
    "organization": "Quanta Computer, Inc."
   },
@@ -1618,6 +1686,10 @@
   {
    "short_name": "rapid7",
    "organization": "Rapid7, Inc."
+  },
+  {
+   "short_name": "RasterSec",
+   "organization": "RasterSec"
   },
   {
    "short_name": "RealPage",
@@ -1698,6 +1770,10 @@
   {
    "short_name": "sap",
    "organization": "SAP SE"
+  },
+  {
+   "short_name": "Satel",
+   "organization": "Satel Sp. z o.o."
   },
   {
    "short_name": "Saviynt",
@@ -1904,6 +1980,10 @@
    "organization": "Symantec - A Division of Broadcom"
   },
   {
+   "short_name": "Symfony",
+   "organization": "Symfony"
+  },
+  {
    "short_name": "Synaptics",
    "organization": "Synaptics, Inc."
   },
@@ -1922,10 +2002,6 @@
   {
    "short_name": "systemd",
    "organization": "The systemd project"
-  },
-  {
-   "short_name": "Tacit",
-   "organization": "Tacit"
   },
   {
    "short_name": "talos",
@@ -2028,6 +2104,10 @@
    "organization": "Teradyne Robotics"
   },
   {
+   "short_name": "TrueNAS",
+   "organization": "iXsystems dba TrueNAS"
+  },
+  {
    "short_name": "TuranSec",
    "organization": "Turan Security"
   },
@@ -2080,8 +2160,16 @@
    "organization": "Verizon"
   },
   {
+   "short_name": "Verkada",
+   "organization": "Verkada"
+  },
+  {
    "short_name": "Vestel",
    "organization": "Vestel Electronics Industry & Trade Co."
+  },
+  {
+   "short_name": "Vim",
+   "organization": "Vim"
   },
   {
    "short_name": "Vivo",
@@ -2160,10 +2248,6 @@
    "organization": "Wren Security"
   },
   {
-   "short_name": "WSO2",
-   "organization": "WSO2 LLC"
-  },
-  {
    "short_name": "XEN",
    "organization": "Xen Project"
   },
@@ -2184,12 +2268,20 @@
    "organization": "Xona Systems"
   },
   {
+   "short_name": "XWiki",
+   "organization": "XWiki SAS"
+  },
+  {
    "short_name": "Xylem",
    "organization": "Xylem"
   },
   {
    "short_name": "yandex",
    "organization": "Yandex N.V."
+  },
+  {
+   "short_name": "Yealink",
+   "organization": "Yealink Network Technology Co., Ltd."
   },
   {
    "short_name": "YesWeHack",
