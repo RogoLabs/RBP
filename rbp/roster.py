@@ -25,12 +25,25 @@ own list is a denominator nobody is measuring. `tests/test_roster.py` fetches th
 live list and fails when the pinned copy has drifted beyond a tolerance, so the
 refresh is a deliberate commit with a visible diff rather than a background number
 that moved.
+
+REFRESHED WEEKLY, AUTOMATICALLY, SINCE 2026-12-24. The drift test reached 27
+against a tolerance of 25 and failed every commit until someone refreshed by
+hand, which is the second time (the first was 2026-10-27, see deploy.yml). The
+refresh is now `python -m rbp.roster refresh`, run by
+`.github/workflows/roster.yml` every Monday. It is still a commit with a visible
+diff: the job runs the full suite against the new file first, commits only if it
+passes, and the commit message lists every CNA added and removed. The
+denominator still moves only in that commit, never inside a build. `refresh()`
+refuses a live list that is less than half the pinned one, so a bad fetch cannot
+empty the denominator.
 """
 from __future__ import annotations
 
 import datetime as dt
 import json
 import os
+import sys
+import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROSTER_PATH = os.path.join(HERE, "roster_data", "cna_roster.json")
@@ -101,3 +114,77 @@ def normalise(name):
 def index(roster):
     """normalised short name -> canonical short name."""
     return {normalise(n): n for n in roster["names"]}
+
+
+# A live list smaller than this share of the pinned one is treated as a bad fetch,
+# not as the Program decertifying half its CNAs.
+MIN_LIVE_SHARE = 0.5
+
+
+def _fetch_live(url=SOURCE_URL, timeout=60):
+    with urllib.request.urlopen(url, timeout=timeout) as r:
+        return json.loads(r.read())
+
+
+def build(live, today):
+    """The pinned-file document for a live CNAsList.json, in the committed format:
+    one entry per CNA with a short name, sorted case-insensitively."""
+    seen = {}
+    for e in live:
+        name = (e.get("shortName") or "").strip()
+        if name and name not in seen:
+            seen[name] = (e.get("organizationName") or "").strip()
+    cnas = [{"short_name": n, "organization": o}
+            for n, o in sorted(seen.items(), key=lambda kv: kv[0].lower())]
+    return {"source": SOURCE_URL, "fetched": today, "count": len(cnas), "cnas": cnas}
+
+
+def refresh(path=None, today=None, fetch=_fetch_live):
+    """Re-pin the roster from the Program's live list.
+
+    Returns (added, removed) as sorted lists of short names. Writes nothing and
+    returns ([], []) when the membership is unchanged, so an unchanged list does
+    not produce a commit that only moves the date. Raises ValueError when the live
+    list is empty or less than MIN_LIVE_SHARE of the pinned one.
+    """
+    path = path or ROSTER_PATH
+    today = today or dt.date.today().isoformat()
+    pinned = load(path)
+    live = fetch()
+    if not isinstance(live, list):
+        raise ValueError("the live roster is not a JSON list")
+    doc = build(live, today)
+    if doc["count"] < MIN_LIVE_SHARE * pinned["count"]:
+        raise ValueError(
+            f"the live roster lists {doc['count']} CNAs against {pinned['count']} "
+            "pinned; refusing to re-pin from what looks like a bad fetch")
+    names = {c["short_name"] for c in doc["cnas"]}
+    added = sorted(names - pinned["names"], key=str.lower)
+    removed = sorted(pinned["names"] - names, key=str.lower)
+    if not added and not removed:
+        return [], []
+    with open(path, "w") as f:
+        f.write(json.dumps(doc, indent=1, ensure_ascii=True))
+    return added, removed
+
+
+def _main(argv):
+    if argv[:1] != ["refresh"]:
+        print("usage: python -m rbp.roster refresh", file=sys.stderr)
+        return 2
+    before = load()["count"]
+    added, removed = refresh()
+    if not added and not removed:
+        print(f"roster unchanged: {before} CNAs")
+        return 0
+    after = load()["count"]
+    print(f"roster refreshed: {before} -> {after} CNAs (+{len(added)} / -{len(removed)})")
+    for n in added:
+        print(f"  + {n}")
+    for n in removed:
+        print(f"  - {n}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(_main(sys.argv[1:]))

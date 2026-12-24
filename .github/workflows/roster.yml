@@ -1,0 +1,80 @@
+name: Refresh CNA roster
+
+# The pinned CNA roster (rbp/roster_data/cna_roster.json) is the coverage
+# denominator. It was refreshed by hand, and twice the hand was late: the drift
+# test (tests/test_roster.py) passed its tolerance of 25 on 2026-10-27 and again
+# in December, and failed every commit until someone noticed. Since 2026-12-24
+# this job does the refresh once a week.
+#
+# It is still a deliberate commit with a visible diff, which is what rbp/roster.py
+# asks for: the job re-pins from the Program's live list, runs the suite against
+# the new file, and commits only if it passes, with every CNA added and removed in
+# the commit message. Nothing changes the denominator inside a build. An
+# unchanged roster makes no commit.
+
+on:
+  schedule:
+    # Mondays, off the hour (GitHub's scheduler is oversubscribed on the hour)
+    # and away from deploy.yml's ticks at minute 17.
+    - cron: '41 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: roster-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+
+      - name: Re-pin the roster from the live list
+        id: refresh
+        run: |
+          python -m rbp.roster refresh | tee roster-summary.txt
+          if git diff --quiet -- rbp/roster_data/cna_roster.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # The same filter as deploy.yml's test job, except that upstream_pin is
+      # included: the drift and staleness tests are the point of this job.
+      - name: Run the suite against the new roster
+        if: steps.refresh.outputs.changed == 'true'
+        run: python -m pytest tests/ -q --ignore=tests/render -m "not harness_artefact and not hand_verified"
+
+      - name: Commit the refreshed roster
+        if: steps.refresh.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rbp/roster_data/cna_roster.json
+          {
+            echo "roster: weekly refresh from the CVE Program's CNA list"
+            echo
+            cat roster-summary.txt
+            echo
+            echo "Committed by .github/workflows/roster.yml after the suite passed against the new file."
+          } > commit-msg.txt
+          git commit -F commit-msg.txt
+          for i in 1 2 3; do
+            if git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            sleep $((i * 10))
+          done
+          echo "::error::could not push the refreshed roster"
+          exit 1

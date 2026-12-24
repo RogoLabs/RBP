@@ -163,6 +163,18 @@ change a test result.
 | `RBP_PAUSE` | `1` runs the pipeline and publishes nothing. |
 | `RBP_MIN_AGE_DAYS` | the reportable buffer, in days. |
 
+### The CNA roster refreshes itself
+
+The coverage denominator is the CVE Program's list of certified CNAs, pinned in
+`rbp/roster_data/cna_roster.json` (see `rbp/roster.py`). Since 2026-12-24,
+`.github/workflows/roster.yml` re-pins it every Monday: it runs
+`python -m rbp.roster refresh`, runs the suite against the new file, and commits
+only if that passes, with every CNA added and removed listed in the commit message.
+An unchanged roster makes no commit, and a live list under half the pinned size is
+refused as a bad fetch. To refresh by hand, run the same command and commit the
+diff. Before this, the drift test in `tests/test_roster.py` failed every commit
+until someone refreshed by hand (2026-10-27 and again in December).
+
 ---
 
 ## Why there is no attribution
