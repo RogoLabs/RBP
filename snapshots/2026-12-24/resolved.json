@@ -1,1 +1,11 @@
-[]
+[
+ {
+  "cve_id": "CVE-2026-124757",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-11-17",
+  "published": "2026-12-24",
+  "days_to_publish": 37,
+  "closed_on": "2026-12-24"
+ }
+]
