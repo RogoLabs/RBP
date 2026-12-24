@@ -1,0 +1,11 @@
+[
+ {
+  "cve_id": "CVE-2026-154676",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-10-18",
+  "published": "2026-12-23",
+  "days_to_publish": 66,
+  "closed_on": "2026-12-24"
+ }
+]
