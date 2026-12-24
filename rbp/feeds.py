@@ -89,9 +89,13 @@ def reset_health():
     FETCH_BYTES is per-run state for the same reason: a scorecard that adds one
     candidate's bytes to the previous candidate's is a scorecard that gets worse
     the more feeds you measure.
+
+    The SSRF guard's DNS cache is per-run state too: a host refused in one run
+    must be looked up again in the next.
     """
     FEED_HEALTH.clear()
     FETCH_BYTES["total"] = 0
+    _reset_dns_cache()
 
 
 def record_feed(name, status, detail="", rows=None, counts_coverage=True,
@@ -850,27 +854,102 @@ def _stream_tar_xz(url, want, stats):
             pass
 
 
-def _public_ips(host):
-    """Resolve host; return its addresses IFF every one is public (else [], reject the
-    whole host if ANY record is private/loopback/link-local/reserved)."""
-    try:
-        infos = socket.getaddrinfo(host, None)
-    except Exception:
-        return []
-    ips = []
+# Hosts already resolved this run, and what the guard concluded about them.
+#
+# 2026-12-22 23:08 and 2026-12-24 13:54 UTC: every api.github.com request in the
+# run was refused as "non-https/internal" (ghsa, ghsa-repos and mozilla, 1,883
+# refusals each time), the three feeds published 0 ids, and verify failed the
+# build. The runs before and after were clean, and no code had changed. The old
+# guard re-resolved the host on every request, returned the same empty list for
+# "the lookup failed" as for "the host is internal", and never said which, so a
+# resolver blip on the runner read as an SSRF block and nothing in the log could
+# tell the two apart.
+#
+# Now: a lookup that raises is retried, a host that resolved to public addresses
+# keeps them for _DNS_TTL_SECONDS (so one blip can't empty a feed of 1,875
+# requests), a host that could not be resolved stays refused for
+# _DNS_FAIL_TTL_SECONDS (so a real outage costs one round of retries, not one per
+# request), and every refusal carries its reason. The pinned connection still
+# connects only to addresses that were checked public, so caching them does not
+# reopen the rebinding gap _PinnedHTTPSConnection closes.
+_DNS_TTL_SECONDS = 600
+_DNS_FAIL_TTL_SECONDS = 30
+_DNS_ATTEMPTS = 3
+_DNS_CACHE = {}          # host -> (monotonic time, tuple of ips, refusal reason)
+_DNS_LOCK = threading.Lock()
+
+
+def _reset_dns_cache():
+    with _DNS_LOCK:
+        _DNS_CACHE.clear()
+
+
+def _resolve_public(host):
+    """Resolve host. Return (ips, reason): its addresses and "" IFF every one is
+    public, else ([], why it was refused). A host with ANY private, loopback,
+    link-local or reserved record is refused whole."""
+    now = time.monotonic()
+    with _DNS_LOCK:
+        hit = _DNS_CACHE.get(host)
+    if hit is not None:
+        at, ips, reason = hit
+        if now - at < (_DNS_TTL_SECONDS if ips else _DNS_FAIL_TTL_SECONDS):
+            return list(ips), reason
+
+    ips, reason = [], ""
+    last = None
+    for attempt in range(_DNS_ATTEMPTS):
+        try:
+            infos = socket.getaddrinfo(host, None)
+            break
+        except Exception as e:
+            last = e
+            if attempt + 1 < _DNS_ATTEMPTS:
+                time.sleep(0.5 * (attempt + 1))
+    else:
+        reason = f"DNS lookup for {host} failed after {_DNS_ATTEMPTS} tries: {last}"
+        infos = []
+
     for info in infos:
-        ip = ipaddress.ip_address(info[4][0])
+        addr = info[4][0]
+        ip = ipaddress.ip_address(addr)
         if (ip.is_private or ip.is_loopback or ip.is_link_local
                 or ip.is_reserved or ip.is_multicast or ip.is_unspecified):
-            return []
-        ips.append(info[4][0])
-    return ips
+            ips, reason = [], f"{host} resolves to non-public address {addr}"
+            break
+        ips.append(addr)
+    if not ips and not reason:
+        reason = f"DNS lookup for {host} returned no addresses"
+
+    with _DNS_LOCK:
+        _DNS_CACHE[host] = (now, tuple(ips), reason)
+    return ips, reason
+
+
+def _public_ips(host):
+    """Resolve host; return its addresses IFF every one is public (else [])."""
+    return _resolve_public(host)[0]
+
+
+def _url_refusal(url):
+    """Why the SSRF guard refuses url, or "" if it doesn't: https only, resolvable
+    public host. Blocks file://, http://, internal IPs."""
+    p = urlparse(url)
+    if p.scheme != "https":
+        return f"scheme is {p.scheme or 'missing'}, not https"
+    if not p.hostname:
+        return "no host"
+    return _resolve_public(p.hostname)[1]
 
 
 def _url_ok(url):
     """SSRF guard: https only, resolvable public host. Blocks file://, internal IPs."""
-    p = urlparse(url)
-    return p.scheme == "https" and bool(p.hostname) and bool(_public_ips(p.hostname))
+    return not _url_refusal(url)
+
+
+def _blocked(url):
+    """The error a fetch helper raises for a refused URL, with the guard's reason."""
+    return ValueError(f"URL refused by the SSRF guard ({_url_refusal(url) or 'refused'}): {url}")
 
 
 class _PinnedHTTPSConnection(http.client.HTTPSConnection):
@@ -898,9 +977,9 @@ class _PinnedHTTPSConnection(http.client.HTTPSConnection):
 class _PinnedHTTPSHandler(urllib.request.HTTPSHandler):
     def https_open(self, req):
         def factory(host, **kw):
-            ips = _public_ips(host.split(":")[0])
+            ips, reason = _resolve_public(host.split(":")[0])
             if not ips:
-                raise urllib.error.URLError(f"blocked non-public/unresolvable host: {host}")
+                raise urllib.error.URLError(f"refused host {host}: {reason}")
             return _PinnedHTTPSConnection(host, pinned_ips=ips, **kw)
         return self.do_open(factory, req, context=self._context)
 
@@ -961,7 +1040,7 @@ def _get(url, timeout=90, retries=3, headers=None, body=None, max_bytes=MAX_BYTE
     the document.
     """
     if not _url_ok(url):
-        raise ValueError(f"blocked non-https/internal URL: {url}")
+        raise _blocked(url)
     h = dict(UA)
     if headers:
         h.update(headers)
@@ -1020,7 +1099,7 @@ def _parse_month_day_year(s):
 def _get_text(url, timeout=30):
     """Fetch raw text (for non-JSON sources like Mozilla's YAML), SSRF-guarded."""
     if not _url_ok(url):
-        raise ValueError(f"blocked non-https/internal URL: {url}")
+        raise _blocked(url)
     with _OPENER.open(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
         raw = r.read(MAX_BYTES)
         _count_bytes(len(raw))
@@ -2031,7 +2110,7 @@ def _get_cond(url, headers=None, timeout=60):
     answers, not errors, and are returned as such.
     """
     if not _url_ok(url):
-        raise ValueError(f"blocked non-https/internal URL: {url}")
+        raise _blocked(url)
     h = dict(UA)
     if headers:
         h.update(headers)
@@ -2491,7 +2570,8 @@ def feed_osv(years, ecosystems=("PyPI", "npm", "Go", "crates.io", "RubyGems",
         url = ("https://osv-vulnerabilities.storage.googleapis.com/"
                f"{urllib.parse.quote(eco)}/all.zip")
         if not _url_ok(url):
-            record_feed(f"osv:{eco}", False, "url rejected by the SSRF guard")
+            record_feed(f"osv:{eco}", False,
+                        f"url rejected by the SSRF guard: {_url_refusal(url)}"[:120])
             continue
         tmp_path = None
         try:
