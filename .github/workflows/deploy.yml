@@ -362,6 +362,41 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # 2026-12-25 06:01 and 14:08 UTC: the runner's resolver answered 127.0.0.2
+      # for api.github.com for the whole run, twice in a row, and ghsa,
+      # ghsa-repos and mozilla published 0 ids. rbp/feeds.py now asks a public
+      # DNS-over-HTTPS resolver itself when that happens to one of its own
+      # hosts, but not everything in this job goes through that guard. This
+      # pins the public answer in /etc/hosts for the rest of the job, and only
+      # when the runner's own answer is not public. It never fails the build:
+      # with no usable answer it changes nothing and the guard decides.
+      - name: Pin api.github.com if the runner's DNS answers with a local address
+        run: |
+          python - <<'PY'
+          import socket, subprocess
+          from rbp import feeds
+          host = "api.github.com"
+          try:
+              addrs = sorted({i[4][0] for i in socket.getaddrinfo(host, 443)})
+          except OSError as e:
+              addrs = []
+              print(f"{host}: system lookup failed: {e}")
+          bad = [a for a in addrs if not feeds._is_public(a)]
+          if addrs and not bad:
+              print(f"{host}: runner DNS answers {', '.join(addrs)}; nothing to pin")
+              raise SystemExit(0)
+          ips = feeds.public_fallback(host)
+          if not ips:
+              print(f"::warning::{host}: runner DNS answered {addrs or 'nothing'} "
+                    "and DNS-over-HTTPS gave no public answer; not pinning")
+              raise SystemExit(0)
+          line = f"{ips[0]} {host}\n"
+          subprocess.run(["sudo", "tee", "-a", "/etc/hosts"], input=line.encode(),
+                         check=True, stdout=subprocess.DEVNULL)
+          print(f"::warning::{host}: runner DNS answered {addrs or 'nothing'}; "
+                f"pinned {ips[0]} from DNS-over-HTTPS for this job")
+          PY
+
       - name: Seed ledger from durable state
         run: |
           mkdir -p data

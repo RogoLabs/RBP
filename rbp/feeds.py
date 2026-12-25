@@ -878,10 +878,96 @@ _DNS_ATTEMPTS = 3
 _DNS_CACHE = {}          # host -> (monotonic time, tuple of ips, refusal reason)
 _DNS_LOCK = threading.Lock()
 
+# A SECOND OPINION, for the hosts this pipeline already fetches from, and only
+# when the runner's own resolver answers with an address that is not public.
+#
+# 2026-12-25 06:01 and 14:08 UTC: on two scheduled runs in a row, on the same
+# commit and runner image that published at 22:56 the night before, the runner's
+# resolver answered 127.0.0.2 for api.github.com for the whole run. #83 made the
+# guard say so, but a lookup that SUCCEEDS with a loopback answer is not a
+# lookup that failed, so nothing retried it, and ghsa, ghsa-repos and mozilla
+# published 0 ids again. Every other host in those runs resolved normally.
+#
+# So for a host on this list, a non-public answer from the system resolver is
+# put to a public DNS-over-HTTPS resolver before the guard refuses. Its answer
+# goes through exactly the same public-address test, and the pinned connection
+# still connects only to addresses that passed it. A host NOT on this list that
+# resolves to an internal address is refused as before: the list is the feeds'
+# own endpoints, written out, so the fallback cannot become a way to reach a
+# host nobody chose. tests/test_dns_guard.py checks that every https host
+# written in this file is on it, so a new feed cannot silently miss out.
+_DNS_FALLBACK_HOSTS = frozenset({
+    "access.redhat.com", "advisories.ncsc.nl", "api.github.com",
+    "api.msrc.microsoft.com", "cert-portal.siemens.com", "cveawg.mitre.org",
+    "explore.alas.aws.amazon.com", "github.com", "jvndb.jvn.jp",
+    "osv-vulnerabilities.storage.googleapis.com", "raw.githubusercontent.com",
+    "rbptracker.org", "secdb.alpinelinux.org", "security-advisory.acronis.com",
+    "security-metadata.canonical.com", "security-tracker.debian.org",
+    "security.archlinux.org", "security.samsungmobile.com",
+    "support.broadcom.com", "ubuntu.com", "wid.cert-bund.de", "www.cisa.gov",
+    "www.cisco.com", "www.kb.cert.org", "www.openwall.com", "www.suse.com",
+    "www.trendmicro.com", "www.zerodayinitiative.com",
+})
+# JSON DNS-over-HTTPS endpoints, tried in order. Addressed by IP so that asking
+# for a second opinion does not itself depend on the resolver in question; both
+# certificates carry the IP.
+_DOH_ENDPOINTS = (
+    "https://1.1.1.1/dns-query?name={host}&type=A",
+    "https://8.8.8.8/resolve?name={host}&type=A",
+)
+# Hosts the fallback answered for this run, with the system resolver's answer,
+# so the log says it happened rather than a build quietly going green.
+DNS_FALLBACKS = {}
+
 
 def _reset_dns_cache():
     with _DNS_LOCK:
         _DNS_CACHE.clear()
+        DNS_FALLBACKS.clear()
+
+
+def _is_public(addr):
+    ip = ipaddress.ip_address(addr)
+    return not (ip.is_private or ip.is_loopback or ip.is_link_local
+                or ip.is_reserved or ip.is_multicast or ip.is_unspecified)
+
+
+def _doh_lookup(host):
+    """Public A records for host from a DNS-over-HTTPS resolver, or ([], why).
+
+    Plain urllib rather than _OPENER: the endpoints are IP literals, so there is
+    no name for the guard to resolve, and the answer is checked public below
+    before anything connects to it."""
+    errors = []
+    for tmpl in _DOH_ENDPOINTS:
+        url = tmpl.format(host=urllib.parse.quote(host, safe=""))
+        try:
+            req = urllib.request.Request(
+                url, headers={**UA, "Accept": "application/dns-json"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                body = json.loads(r.read(65536))
+        except Exception as e:
+            errors.append(f"{urllib.parse.urlparse(url).hostname}: {e}")
+            continue
+        addrs = [a.get("data") for a in (body.get("Answer") or [])
+                 if isinstance(a, dict) and a.get("type") == 1 and a.get("data")]
+        try:
+            public = [a for a in addrs if _is_public(a)]
+        except ValueError:
+            public = []
+        if addrs and len(public) == len(addrs):
+            return public, ""
+        errors.append(f"{urllib.parse.urlparse(url).hostname}: "
+                      f"{'no A records' if not addrs else 'non-public answer ' + ', '.join(addrs)}")
+    return [], "; ".join(errors)
+
+
+def public_fallback(host):
+    """The fallback on its own, for the workflow's pin step: public addresses
+    for a listed host from DNS-over-HTTPS, or [] for any other host."""
+    if host not in _DNS_FALLBACK_HOSTS:
+        return []
+    return _doh_lookup(host)[0]
 
 
 def _resolve_public(host):
@@ -910,16 +996,29 @@ def _resolve_public(host):
         reason = f"DNS lookup for {host} failed after {_DNS_ATTEMPTS} tries: {last}"
         infos = []
 
+    bad = None
     for info in infos:
         addr = info[4][0]
-        ip = ipaddress.ip_address(addr)
-        if (ip.is_private or ip.is_loopback or ip.is_link_local
-                or ip.is_reserved or ip.is_multicast or ip.is_unspecified):
-            ips, reason = [], f"{host} resolves to non-public address {addr}"
+        if not _is_public(addr):
+            ips, bad = [], addr
+            reason = f"{host} resolves to non-public address {addr}"
             break
         ips.append(addr)
     if not ips and not reason:
         reason = f"DNS lookup for {host} returned no addresses"
+
+    if bad is not None and host in _DNS_FALLBACK_HOSTS:
+        doh, why = _doh_lookup(host)
+        if doh:
+            ips, reason = doh, ""
+            with _DNS_LOCK:
+                first = host not in DNS_FALLBACKS
+                DNS_FALLBACKS[host] = bad
+            if first:
+                print(f"  [dns] {host}: the runner's resolver answered {bad}; "
+                      f"using the public DNS-over-HTTPS answer {', '.join(doh)}")
+        else:
+            reason += f", and the DNS-over-HTTPS fallback did not help ({why})"
 
     with _DNS_LOCK:
         _DNS_CACHE[host] = (now, tuple(ips), reason)
