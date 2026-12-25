@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "cve_id": "CVE-2026-132821",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ },
+ {
+  "cve_id": "CVE-2026-132820",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ },
+ {
+  "cve_id": "CVE-2026-132819",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ },
+ {
+  "cve_id": "CVE-2026-132818",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ },
+ {
+  "cve_id": "CVE-2026-132817",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ },
+ {
+  "cve_id": "CVE-2026-132816",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ },
+ {
+  "cve_id": "CVE-2026-132815",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ },
+ {
+  "cve_id": "CVE-2026-132813",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ },
+ {
+  "cve_id": "CVE-2026-132812",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ },
+ {
+  "cve_id": "CVE-2026-132811",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-07",
+  "published": "2026-12-25",
+  "days_to_publish": 18,
+  "closed_on": "2026-12-25"
+ }
+]
