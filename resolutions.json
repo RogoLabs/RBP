@@ -2067,9 +2067,6 @@
   "CVE-2026-61408": {
    "first_public": "2026-09-03"
   },
-  "CVE-2026-71197": {
-   "first_public": "2026-09-04"
-  },
   "CVE-2026-86067": {
    "first_public": "2026-09-05"
   },
@@ -40756,6 +40753,15 @@
    "first_public": "2026-12-17",
    "published": "2026-12-25",
    "days_to_publish": 8,
+   "closed_on": "2026-12-26"
+  },
+  {
+   "cve_id": "CVE-2026-71197",
+   "state": "PUBLISHED",
+   "transferred": false,
+   "first_public": "2026-09-04",
+   "published": "2026-12-26",
+   "days_to_publish": 113,
    "closed_on": "2026-12-26"
   }
  ]
