@@ -1,16 +1,58 @@
 [
  {
-  "cve_id": "CVE-2026-155802",
+  "cve_id": "CVE-2026-116601",
   "state": "RESERVED",
-  "public_date": "2026-12-22",
-  "sources": "alas,csaf,debian,redhat",
+  "public_date": "2026-12-25",
+  "sources": "alas,debian,ubuntu,ubuntu-osv",
   "feed_count": 4,
   "dates": {
    "alas": "2026-12-25",
+   "ubuntu": "2026-12-25",
+   "ubuntu-osv": "2026-12-25"
+  },
+  "refs": "alas:CVE-2026-116601;debian:collectd;ubuntu-osv:UBUNTU-CVE-2026-116601;ubuntu:CVE-2026-116601",
+  "description": "GHSA-3429-r5gp-mwc7: network plugin: Heap out-of-bounds read in parse_part_number() via crafted UDP packet",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 3,
+  "clock_known": true,
+  "hours_public": 72,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-25",
+  "advisory_days_public": 3,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "collectd",
+  "ecosystem": "",
+  "source_urls": {
+   "alas": "https://explore.alas.aws.amazon.com/CVE-2026-116601.html",
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-116601",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-116601",
+   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-116601"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false,
+  "counted": false,
+  "held_back_reason": "within-buffer"
+ },
+ {
+  "cve_id": "CVE-2026-155802",
+  "state": "RESERVED",
+  "public_date": "2026-12-22",
+  "sources": "alas,csaf,debian,redhat,ubuntu",
+  "feed_count": 5,
+  "dates": {
+   "alas": "2026-12-25",
+   "ubuntu": "2026-12-28",
    "redhat": "2026-12-22",
    "csaf": "2026-12-22"
   },
-  "refs": "alas:CVE-2026-155802;csaf:Bundesamt f\u00fcr Sicherheit in der Informationstechnik\tWID-SEC-W-2026-5509\thttps://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5509.json;debian:emacs;redhat:CVE-2026-155802",
+  "refs": "alas:CVE-2026-155802;csaf:Bundesamt f\u00fcr Sicherheit in der Informationstechnik\tWID-SEC-W-2026-5509\thttps://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5509.json;debian:emacs;redhat:CVE-2026-155802;ubuntu:CVE-2026-155802",
   "description": "Arbitrary code execution upon user invoking Emacs's jump-to-definition command, M-. (Alt+.) or Ctrl+click on an indentifier.",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -33,7 +75,8 @@
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-155802.html",
    "csaf": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5509.json",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-155802",
-   "redhat": "https://access.redhat.com/security/cve/CVE-2026-155802"
+   "redhat": "https://access.redhat.com/security/cve/CVE-2026-155802",
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-155802"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
@@ -44,13 +87,14 @@
   "cve_id": "CVE-2026-151663",
   "state": "RESERVED",
   "public_date": "2026-12-25",
-  "sources": "alas,debian,ubuntu",
-  "feed_count": 3,
+  "sources": "alas,debian,ubuntu,ubuntu-osv",
+  "feed_count": 4,
   "dates": {
    "alas": "2026-12-25",
-   "ubuntu": "2026-12-25"
+   "ubuntu": "2026-12-25",
+   "ubuntu-osv": "2026-12-25"
   },
-  "refs": "alas:CVE-2026-151663;debian:librelp;ubuntu:CVE-2026-151663",
+  "refs": "alas:CVE-2026-151663;debian:librelp;ubuntu-osv:UBUNTU-CVE-2026-151663;ubuntu:CVE-2026-151663",
   "description": "librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -72,46 +116,8 @@
   "source_urls": {
    "alas": "https://explore.alas.aws.amazon.com/CVE-2026-151663.html",
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-151663",
-   "ubuntu": "https://ubuntu.com/security/CVE-2026-151663"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false,
-  "counted": false,
-  "held_back_reason": "within-buffer"
- },
- {
-  "cve_id": "CVE-2026-116601",
-  "state": "RESERVED",
-  "public_date": "2026-12-25",
-  "sources": "alas,debian,ubuntu",
-  "feed_count": 3,
-  "dates": {
-   "alas": "2026-12-25",
-   "ubuntu": "2026-12-25"
-  },
-  "refs": "alas:CVE-2026-116601;debian:collectd;ubuntu:CVE-2026-116601",
-  "description": "GHSA-3429-r5gp-mwc7: network plugin: Heap out-of-bounds read in parse_part_number() via crafted UDP packet",
-  "state_verified_this_run": true,
-  "public_date_origin": "feed",
-  "days_public": 3,
-  "clock_known": true,
-  "hours_public": 72,
-  "clock_origin": "advisory",
-  "advisory_date": "2026-12-25",
-  "advisory_days_public": 3,
-  "past_expectation": false,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "collectd",
-  "ecosystem": "",
-  "source_urls": {
-   "alas": "https://explore.alas.aws.amazon.com/CVE-2026-116601.html",
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-116601",
-   "ubuntu": "https://ubuntu.com/security/CVE-2026-116601"
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-151663",
+   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-151663"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
@@ -122,12 +128,13 @@
   "cve_id": "CVE-2026-158643",
   "state": "RESERVED",
   "public_date": "2026-12-25",
-  "sources": "debian,ubuntu",
-  "feed_count": 2,
+  "sources": "debian,ubuntu,ubuntu-osv",
+  "feed_count": 3,
   "dates": {
-   "ubuntu": "2026-12-25"
+   "ubuntu": "2026-12-25",
+   "ubuntu-osv": "2026-12-25"
   },
-  "refs": "debian:kdenlive;ubuntu:CVE-2026-158643",
+  "refs": "debian:kdenlive;ubuntu-osv:UBUNTU-CVE-2026-158643;ubuntu:CVE-2026-158643",
   "description": "[Arbitrary code execution]",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -148,7 +155,8 @@
   "ecosystem": "",
   "source_urls": {
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-158643",
-   "ubuntu": "https://ubuntu.com/security/CVE-2026-158643"
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-158643",
+   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-158643"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
@@ -159,12 +167,13 @@
   "cve_id": "CVE-2026-158642",
   "state": "RESERVED",
   "public_date": "2026-12-25",
-  "sources": "debian,ubuntu",
-  "feed_count": 2,
+  "sources": "debian,ubuntu,ubuntu-osv",
+  "feed_count": 3,
   "dates": {
-   "ubuntu": "2026-12-25"
+   "ubuntu": "2026-12-25",
+   "ubuntu-osv": "2026-12-25"
   },
-  "refs": "debian:kdenlive;ubuntu:CVE-2026-158642",
+  "refs": "debian:kdenlive;ubuntu-osv:UBUNTU-CVE-2026-158642;ubuntu:CVE-2026-158642",
   "description": "[Opening archives can overwrite existing files]",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -185,7 +194,8 @@
   "ecosystem": "",
   "source_urls": {
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-158642",
-   "ubuntu": "https://ubuntu.com/security/CVE-2026-158642"
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-158642",
+   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-158642"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
@@ -196,12 +206,13 @@
   "cve_id": "CVE-2026-158424",
   "state": "RESERVED",
   "public_date": "2026-12-25",
-  "sources": "debian,ubuntu",
-  "feed_count": 2,
+  "sources": "debian,ubuntu,ubuntu-osv",
+  "feed_count": 3,
   "dates": {
-   "ubuntu": "2026-12-25"
+   "ubuntu": "2026-12-25",
+   "ubuntu-osv": "2026-12-25"
   },
-  "refs": "debian:libcrypt-jwt-perl;ubuntu:CVE-2026-158424",
+  "refs": "debian:libcrypt-jwt-perl;ubuntu-osv:UBUNTU-CVE-2026-158424;ubuntu:CVE-2026-158424",
   "description": "libcrypt-jwt-perl",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -222,7 +233,8 @@
   "ecosystem": "",
   "source_urls": {
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-158424",
-   "ubuntu": "https://ubuntu.com/security/CVE-2026-158424"
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-158424",
+   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-158424"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
@@ -233,12 +245,13 @@
   "cve_id": "CVE-2026-158423",
   "state": "RESERVED",
   "public_date": "2026-12-25",
-  "sources": "debian,ubuntu",
-  "feed_count": 2,
+  "sources": "debian,ubuntu,ubuntu-osv",
+  "feed_count": 3,
   "dates": {
-   "ubuntu": "2026-12-25"
+   "ubuntu": "2026-12-25",
+   "ubuntu-osv": "2026-12-25"
   },
-  "refs": "debian:libcrypt-jwt-perl;ubuntu:CVE-2026-158423",
+  "refs": "debian:libcrypt-jwt-perl;ubuntu-osv:UBUNTU-CVE-2026-158423;ubuntu:CVE-2026-158423",
   "description": "libcrypt-jwt-perl",
   "state_verified_this_run": true,
   "public_date_origin": "feed",
@@ -259,148 +272,13 @@
   "ecosystem": "",
   "source_urls": {
    "debian": "https://security-tracker.debian.org/tracker/CVE-2026-158423",
-   "ubuntu": "https://ubuntu.com/security/CVE-2026-158423"
+   "ubuntu": "https://ubuntu.com/security/CVE-2026-158423",
+   "ubuntu-osv": "https://ubuntu.com/security/CVE-2026-158423"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
   "counted": false,
   "held_back_reason": "within-buffer"
- },
- {
-  "cve_id": "CVE-2026-52048",
-  "state": "RESERVED",
-  "public_date": "",
-  "sources": "debian",
-  "feed_count": 1,
-  "dates": {},
-  "refs": "debian:mongoose",
-  "description": "mongoose",
-  "state_verified_this_run": true,
-  "public_date_origin": "none",
-  "days_public": null,
-  "clock_known": false,
-  "hours_public": null,
-  "clock_origin": "tracker",
-  "advisory_date": null,
-  "advisory_days_public": null,
-  "past_expectation": false,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "mongoose",
-  "ecosystem": "",
-  "source_urls": {
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52048"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false,
-  "counted": false,
-  "held_back_reason": "undated"
- },
- {
-  "cve_id": "CVE-2026-52052",
-  "state": "RESERVED",
-  "public_date": "",
-  "sources": "debian",
-  "feed_count": 1,
-  "dates": {},
-  "refs": "debian:mongoose",
-  "description": "mongoose",
-  "state_verified_this_run": true,
-  "public_date_origin": "none",
-  "days_public": null,
-  "clock_known": false,
-  "hours_public": null,
-  "clock_origin": "tracker",
-  "advisory_date": null,
-  "advisory_days_public": null,
-  "past_expectation": false,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "mongoose",
-  "ecosystem": "",
-  "source_urls": {
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52052"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false,
-  "counted": false,
-  "held_back_reason": "undated"
- },
- {
-  "cve_id": "CVE-2026-52055",
-  "state": "RESERVED",
-  "public_date": "",
-  "sources": "debian",
-  "feed_count": 1,
-  "dates": {},
-  "refs": "debian:mongoose",
-  "description": "mongoose",
-  "state_verified_this_run": true,
-  "public_date_origin": "none",
-  "days_public": null,
-  "clock_known": false,
-  "hours_public": null,
-  "clock_origin": "tracker",
-  "advisory_date": null,
-  "advisory_days_public": null,
-  "past_expectation": false,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "mongoose",
-  "ecosystem": "",
-  "source_urls": {
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52055"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false,
-  "counted": false,
-  "held_back_reason": "undated"
- },
- {
-  "cve_id": "CVE-2026-52057",
-  "state": "RESERVED",
-  "public_date": "",
-  "sources": "debian",
-  "feed_count": 1,
-  "dates": {},
-  "refs": "debian:mongoose",
-  "description": "mongoose",
-  "state_verified_this_run": true,
-  "public_date_origin": "none",
-  "days_public": null,
-  "clock_known": false,
-  "hours_public": null,
-  "clock_origin": "tracker",
-  "advisory_date": null,
-  "advisory_days_public": null,
-  "past_expectation": false,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "mongoose",
-  "ecosystem": "",
-  "source_urls": {
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52057"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false,
-  "counted": false,
-  "held_back_reason": "undated"
  },
  {
   "cve_id": "CVE-2026-52059",
@@ -437,7 +315,7 @@
   "held_back_reason": "undated"
  },
  {
-  "cve_id": "CVE-2026-52060",
+  "cve_id": "CVE-2026-52069",
   "state": "RESERVED",
   "public_date": "",
   "sources": "debian",
@@ -463,7 +341,7 @@
   "package": "mongoose",
   "ecosystem": "",
   "source_urls": {
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52060"
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52069"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
@@ -471,7 +349,7 @@
   "held_back_reason": "undated"
  },
  {
-  "cve_id": "CVE-2026-52072",
+  "cve_id": "CVE-2026-52070",
   "state": "RESERVED",
   "public_date": "",
   "sources": "debian",
@@ -497,7 +375,7 @@
   "package": "mongoose",
   "ecosystem": "",
   "source_urls": {
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52072"
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52070"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
@@ -505,19 +383,21 @@
   "held_back_reason": "undated"
  },
  {
-  "cve_id": "CVE-2026-52073",
+  "cve_id": "CVE-2026-161219",
   "state": "RESERVED",
-  "public_date": "",
-  "sources": "debian",
-  "feed_count": 1,
-  "dates": {},
-  "refs": "debian:mongoose",
-  "description": "mongoose",
+  "public_date": "2026-12-28",
+  "sources": "debian,oss-security",
+  "feed_count": 2,
+  "dates": {
+   "oss-security": "2026-12-28"
+  },
+  "refs": "debian:xen;oss-security:2026/12/28/22",
+  "description": "Xen Security Advisory 553 v1 (CVE-2026-161219) - x86: PV emulation may invoke NULL put-FPU hook",
   "state_verified_this_run": true,
-  "public_date_origin": "none",
-  "days_public": null,
-  "clock_known": false,
-  "hours_public": null,
+  "public_date_origin": "feed",
+  "days_public": 0,
+  "clock_known": true,
+  "hours_public": 0,
   "clock_origin": "tracker",
   "advisory_date": null,
   "advisory_days_public": null,
@@ -528,83 +408,16 @@
   "rule_strength": "SHOULD",
   "rule_basis": "unattributed",
   "rule_certainty": "unmeasurable",
-  "package": "mongoose",
+  "package": "xen",
   "ecosystem": "",
   "source_urls": {
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52073"
+   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-161219",
+   "oss-security": "https://www.openwall.com/lists/oss-security/2026/12/28/22"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
   "counted": false,
-  "held_back_reason": "undated"
- },
- {
-  "cve_id": "CVE-2026-52075",
-  "state": "RESERVED",
-  "public_date": "",
-  "sources": "debian",
-  "feed_count": 1,
-  "dates": {},
-  "refs": "debian:mongoose",
-  "description": "mongoose",
-  "state_verified_this_run": true,
-  "public_date_origin": "none",
-  "days_public": null,
-  "clock_known": false,
-  "hours_public": null,
-  "clock_origin": "tracker",
-  "advisory_date": null,
-  "advisory_days_public": null,
-  "past_expectation": false,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "mongoose",
-  "ecosystem": "",
-  "source_urls": {
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52075"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false,
-  "counted": false,
-  "held_back_reason": "undated"
- },
- {
-  "cve_id": "CVE-2026-52076",
-  "state": "RESERVED",
-  "public_date": "",
-  "sources": "debian",
-  "feed_count": 1,
-  "dates": {},
-  "refs": "debian:mongoose",
-  "description": "mongoose",
-  "state_verified_this_run": true,
-  "public_date_origin": "none",
-  "days_public": null,
-  "clock_known": false,
-  "hours_public": null,
-  "clock_origin": "tracker",
-  "advisory_date": null,
-  "advisory_days_public": null,
-  "past_expectation": false,
-  "disclosure_order": "unmeasurable",
-  "self_disclosed": false,
-  "rule": "4.5.1.6",
-  "rule_strength": "SHOULD",
-  "rule_basis": "unattributed",
-  "rule_certainty": "unmeasurable",
-  "package": "mongoose",
-  "ecosystem": "",
-  "source_urls": {
-   "debian": "https://security-tracker.debian.org/tracker/CVE-2026-52076"
-  },
-  "veto_evaluated": false,
-  "owner_nameable": false,
-  "counted": false,
-  "held_back_reason": "undated"
+  "held_back_reason": "within-buffer"
  },
  {
   "cve_id": "CVE-2026-63468",
@@ -1242,6 +1055,78 @@
   "held_back_reason": "within-buffer"
  },
  {
+  "cve_id": "CVE-2026-115879",
+  "state": "RESERVED",
+  "public_date": "2026-12-27",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-12-27"
+  },
+  "refs": "csaf:Bundesamt f\u00fcr Sicherheit in der Informationstechnik\tWID-SEC-W-2026-5542\thttps://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5542.json",
+  "description": "CVE-2026-115879",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 1,
+  "clock_known": true,
+  "hours_public": 24,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-27",
+  "advisory_days_public": 1,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5542.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false,
+  "counted": false,
+  "held_back_reason": "within-buffer"
+ },
+ {
+  "cve_id": "CVE-2026-137015",
+  "state": "RESERVED",
+  "public_date": "2026-12-27",
+  "sources": "csaf",
+  "feed_count": 1,
+  "dates": {
+   "csaf": "2026-12-27"
+  },
+  "refs": "csaf:Bundesamt f\u00fcr Sicherheit in der Informationstechnik\tWID-SEC-W-2026-5542\thttps://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5542.json",
+  "description": "CVE-2026-137015",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 1,
+  "clock_known": true,
+  "hours_public": 24,
+  "clock_origin": "advisory",
+  "advisory_date": "2026-12-27",
+  "advisory_days_public": 1,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "csaf": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5542.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false,
+  "counted": false,
+  "held_back_reason": "within-buffer"
+ },
+ {
   "cve_id": "CVE-2026-137593",
   "state": "RESERVED",
   "public_date": "2026-12-22",
@@ -1523,6 +1408,42 @@
   "ecosystem": "",
   "source_urls": {
    "csaf": "https://security.access.redhat.com/data/csaf/v2/vex-feed/2026/cve-2026-158695.json"
+  },
+  "veto_evaluated": false,
+  "owner_nameable": false,
+  "counted": false,
+  "held_back_reason": "within-buffer"
+ },
+ {
+  "cve_id": "CVE-2026-146961",
+  "state": "RESERVED",
+  "public_date": "2026-12-28",
+  "sources": "oss-security",
+  "feed_count": 1,
+  "dates": {
+   "oss-security": "2026-12-28"
+  },
+  "refs": "oss-security:2026/12/28/17",
+  "description": "CVE-2026-146961: Apache Karaf: Viewer can write feature bundles into the Karaf installation",
+  "state_verified_this_run": true,
+  "public_date_origin": "feed",
+  "days_public": 0,
+  "clock_known": true,
+  "hours_public": 0,
+  "clock_origin": "tracker",
+  "advisory_date": null,
+  "advisory_days_public": null,
+  "past_expectation": false,
+  "disclosure_order": "unmeasurable",
+  "self_disclosed": false,
+  "rule": "4.5.1.6",
+  "rule_strength": "SHOULD",
+  "rule_basis": "unattributed",
+  "rule_certainty": "unmeasurable",
+  "package": "",
+  "ecosystem": "",
+  "source_urls": {
+   "oss-security": "https://www.openwall.com/lists/oss-security/2026/12/28/17"
   },
   "veto_evaluated": false,
   "owner_nameable": false,
