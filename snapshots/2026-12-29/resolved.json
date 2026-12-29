@@ -1,0 +1,11 @@
+[
+ {
+  "cve_id": "CVE-2026-148113",
+  "state": "PUBLISHED",
+  "transferred": false,
+  "first_public": "2026-12-16",
+  "published": "2026-12-28",
+  "days_to_publish": 12,
+  "closed_on": "2026-12-29"
+ }
+]
