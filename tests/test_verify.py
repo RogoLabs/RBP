@@ -485,3 +485,50 @@ def test_an_unchanged_epoch_still_compares_the_published_totals(tmp_path):
     _epoch_snap(tmp_path, "2026-09-28", 500, "2026-08-01", 500)
     problems = verify.check(site, snaps)
     assert any("count fell 1,000 -> 500" in p for p in problems), problems
+
+
+# --------------------------------------------------------------------------
+# the year window rolling over
+# --------------------------------------------------------------------------
+
+def _snap_w(tmp_path, name, total, feeds_detail, window):
+    d = tmp_path / "snaps" / name
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "summary.json").write_text(json.dumps(
+        {"total": total, "feeds": {"detail": feeds_detail},
+         "coverage": {"window": window}}))
+    return str(tmp_path / "snaps")
+
+
+def test_the_window_rolling_on_january_1_is_not_a_finding(tmp_path):
+    """2027-01-01: the window moved 2023-2026 -> 2024-2027, 2023 left every feed
+    at once, and broadcom fell 1,453 -> 1,015 with status ok. That is a new
+    population, not a shrink, and it failed the build and skipped the deploy."""
+    site = _site(tmp_path, [_row(i) for i in range(50)])
+    snaps = _snap_w(tmp_path, "2026-12-31", 1800, {"broadcom": {"rows": 1453}},
+                    [2026, 2025, 2024, 2023])
+    _snap_w(tmp_path, "2027-01-01", 1750, {"broadcom": {"rows": 1015}},
+            [2027, 2026, 2025, 2024])
+    assert verify.check(site, snaps) == []
+
+
+def test_a_shrink_inside_the_new_window_still_fails(tmp_path):
+    """The old window's best is set aside, not the check: once the new window
+    has a run of its own, a real shrink against it is still a finding."""
+    site = _site(tmp_path, [_row(i) for i in range(50)])
+    old, new = [2026, 2025, 2024, 2023], [2027, 2026, 2025, 2024]
+    snaps = _snap_w(tmp_path, "2026-12-31", 1800, {"broadcom": {"rows": 1453}}, old)
+    _snap_w(tmp_path, "2027-01-01", 1750, {"broadcom": {"rows": 1015}}, new)
+    _snap_w(tmp_path, "2027-01-02", 1740, {"broadcom": {"rows": 300}}, new)
+    problems = verify.check(site, snaps)
+    assert any("broadcom returned 1,015" in p for p in problems), problems
+
+
+def test_a_snapshot_without_a_window_is_still_compared(tmp_path):
+    """Older snapshots recorded no window. They stay in the comparison, so the
+    change only ever sets aside a best that is known to be a different window."""
+    site = _site(tmp_path, [_row(i) for i in range(50)])
+    snaps = _snap(tmp_path, "2026-08-28", 1800, {"csaf": {"rows": 20000}})
+    _snap_w(tmp_path, "2026-08-29", 400, {"csaf": {"rows": 300}},
+            [2026, 2025, 2024, 2023])
+    assert any("csaf" in p for p in verify.check(site, snaps))
