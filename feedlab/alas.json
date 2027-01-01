@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 261,
+  "effective_n": 259,
   "feeds": [
    "acronis",
    "alpine",
@@ -22,29 +22,29 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-12-19T16:47:23+00:00"
+  "scored_at": "2027-01-01T22:01:41+00:00"
  },
- "bytes": 13877049,
- "cnas_effective_alone": 82,
+ "bytes": 14211735,
+ "cnas_effective_alone": 81,
  "cnas_new_effective": 0,
  "cnas_new_effective_names": [],
- "cnas_reached": 104,
+ "cnas_reached": 101,
  "combine": "union",
  "disclosure": {
-  "dated_n": 30362,
+  "dated_n": 28081,
   "lead_examples": [
-   "CVE-2023-32803",
    "CVE-2024-8928",
-   "CVE-2023-3866",
-   "CVE-2023-3867",
-   "CVE-2023-3865"
+   "CVE-2025-0577",
+   "CVE-2025-1272",
+   "CVE-2025-24528",
+   "CVE-2025-24531"
   ],
-  "lead_max_days": 1138,
-  "lead_median_days": 13,
-  "lead_n": 1244,
-  "lead_pct": 4.1,
-  "mirror_n": 29118,
-  "undated_n": 18,
+  "lead_max_days": 796,
+  "lead_median_days": 11,
+  "lead_n": 846,
+  "lead_pct": 3.01,
+  "mirror_n": 27235,
+  "undated_n": 4,
   "unpublished_examples": [
    "CVE-2024-12455",
    "CVE-2024-13745",
@@ -52,38 +52,38 @@
    "CVE-2024-31884",
    "CVE-2024-31969"
   ],
-  "unpublished_n": 147
+  "unpublished_n": 125
  },
  "feed": "alas",
  "health": {},
- "ids": 30527,
- "ids_new": 75,
+ "ids": 28210,
+ "ids_new": 53,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 286,
-  "fetched": "2026-12-19",
-  "generated_at": "2026-12-19T12:35:26+00:00",
-  "ids_short": 42661,
+  "effective_n": 282,
+  "fetched": "2027-01-01",
+  "generated_at": "2027-01-01T20:15:27+00:00",
+  "ids_short": 27567,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 27,567 rows colder than the live run",
   "rows_short": {
-   "csaf": 42629,
-   "ghsa-repos": 32
+   "csaf": 27537,
+   "ghsa-repos": 30
   },
-  "source_commit": "ba5f59d43cc6",
+  "source_commit": "b327a7995859",
   "upper_bound": null
  },
- "scored_at": "2026-12-20T01:41:53+00:00",
+ "scored_at": "2027-01-01T22:22:47+00:00",
  "stability": null,
  "verdict": "redundant",
  "verdict_reason": "no marginal CNA, but it references ids that were unpublished at the time, so it clears admissibility test 2 and STAYS IN THE NUMERATOR: redundant on coverage, not a publication mirror",
  "wall_seconds": 1.2,
  "years": [
-  2023,
   2024,
   2025,
-  2026
+  2026,
+  2027
  ]
 }

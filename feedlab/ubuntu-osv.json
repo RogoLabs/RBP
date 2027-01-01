@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 260,
+  "effective_n": 257,
   "feeds": [
    "acronis",
    "alas",
@@ -22,77 +22,78 @@
    "ubuntu",
    "zdi"
   ],
-  "scored_at": "2026-12-19T16:47:23+00:00"
+  "scored_at": "2027-01-01T22:01:41+00:00"
  },
- "bytes": 72963608,
- "cnas_effective_alone": 114,
- "cnas_new_effective": 1,
+ "bytes": 77427700,
+ "cnas_effective_alone": 116,
+ "cnas_new_effective": 2,
  "cnas_new_effective_names": [
+  "Bitdefender",
   "Jaspersoft"
  ],
  "cnas_reached": 145,
  "combine": "union",
  "disclosure": {
-  "dated_n": 40052,
+  "dated_n": 37748,
   "lead_examples": [
-   "CVE-2023-3866",
-   "CVE-2023-3865",
-   "CVE-2023-3867",
-   "CVE-2023-27539",
-   "CVE-2023-5616"
+   "CVE-2025-24528",
+   "CVE-2025-24531",
+   "CVE-2024-2201",
+   "CVE-2024-48916",
+   "CVE-2024-5594"
   ],
-  "lead_max_days": 703,
-  "lead_median_days": 20,
-  "lead_n": 644,
-  "lead_pct": 1.61,
-  "mirror_n": 39408,
-  "undated_n": 15,
+  "lead_max_days": 350,
+  "lead_median_days": 14,
+  "lead_n": 396,
+  "lead_pct": 1.05,
+  "mirror_n": 37352,
+  "undated_n": 4,
   "unpublished_examples": [
-   "CVE-2023-40316",
-   "CVE-2023-40317",
-   "CVE-2023-40318",
-   "CVE-2023-40319",
-   "CVE-2023-40320"
+   "CVE-2024-13745",
+   "CVE-2024-31884",
+   "CVE-2024-48943",
+   "CVE-2024-52948",
+   "CVE-2024-55919"
   ],
-  "unpublished_n": 392
+  "unpublished_n": 356
  },
  "feed": "ubuntu-osv",
  "health": {
   "capped": false,
-  "detail": "40459 ids from 73MB; unpacked 12.56GB of the 16GB ceiling (78%); skipped 909 withdrawn record(s)",
+  "detail": "38108 ids from 77MB; unpacked 12.29GB of the 16GB ceiling (77%); skipped 765 withdrawn record(s)",
   "ok": true,
-  "rows": 40459,
+  "rows": 38108,
   "status": "ok",
   "truncated": false
  },
- "ids": 40459,
- "ids_new": 1230,
+ "ids": 38108,
+ "ids_new": 813,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 286,
-  "fetched": "2026-12-19",
-  "generated_at": "2026-12-19T12:35:26+00:00",
-  "ids_short": 42661,
+  "effective_n": 282,
+  "fetched": "2027-01-01",
+  "generated_at": "2027-01-01T20:15:27+00:00",
+  "ids_short": 27567,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 27,567 rows colder than the live run",
   "rows_short": {
-   "csaf": 42629,
-   "ghsa-repos": 32
+   "csaf": 27537,
+   "ghsa-repos": 30
   },
-  "source_commit": "ba5f59d43cc6",
+  "source_commit": "b327a7995859",
   "upper_bound": null
  },
- "scored_at": "2026-12-20T01:41:59+00:00",
+ "scored_at": "2027-01-01T22:22:53+00:00",
  "stability": null,
  "verdict": "detecting",
- "verdict_reason": "1 marginal CNA(s) and 644 lead / 392 unpublished references",
- "wall_seconds": 82.0,
+ "verdict_reason": "2 marginal CNA(s) and 396 lead / 356 unpublished references",
+ "wall_seconds": 60.6,
  "years": [
-  2023,
   2024,
   2025,
-  2026
+  2026,
+  2027
  ]
 }

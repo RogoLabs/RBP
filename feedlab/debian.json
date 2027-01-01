@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 261,
+  "effective_n": 259,
   "feeds": [
    "acronis",
    "alas",
@@ -22,13 +22,13 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-12-19T16:47:23+00:00"
+  "scored_at": "2027-01-01T22:01:41+00:00"
  },
- "bytes": 102756495,
- "cnas_effective_alone": 110,
+ "bytes": 106161472,
+ "cnas_effective_alone": 111,
  "cnas_new_effective": 0,
  "cnas_new_effective_names": [],
- "cnas_reached": 137,
+ "cnas_reached": 136,
  "combine": "union",
  "disclosure": {
   "dated_n": 0,
@@ -38,46 +38,46 @@
   "lead_n": 0,
   "lead_pct": 0.0,
   "mirror_n": 0,
-  "undated_n": 43391,
+  "undated_n": 41013,
   "unpublished_examples": [
-   "CVE-2023-7122",
    "CVE-2024-12455",
    "CVE-2024-13745",
    "CVE-2024-31884",
-   "CVE-2024-48943"
+   "CVE-2024-48943",
+   "CVE-2024-52948"
   ],
-  "unpublished_n": 426
+  "unpublished_n": 398
  },
  "feed": "debian",
  "health": {},
- "ids": 43817,
- "ids_new": 256,
+ "ids": 41411,
+ "ids_new": 209,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 286,
-  "fetched": "2026-12-19",
-  "generated_at": "2026-12-19T12:35:26+00:00",
-  "ids_short": 42661,
+  "effective_n": 282,
+  "fetched": "2027-01-01",
+  "generated_at": "2027-01-01T20:15:27+00:00",
+  "ids_short": 27567,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 27,567 rows colder than the live run",
   "rows_short": {
-   "csaf": 42629,
-   "ghsa-repos": 32
+   "csaf": 27537,
+   "ghsa-repos": 30
   },
-  "source_commit": "ba5f59d43cc6",
+  "source_commit": "b327a7995859",
   "upper_bound": null
  },
- "scored_at": "2026-12-20T01:41:55+00:00",
+ "scored_at": "2027-01-01T22:22:49+00:00",
  "stability": null,
  "verdict": "redundant",
  "verdict_reason": "no marginal CNA, but it references ids that were unpublished at the time, so it clears admissibility test 2 and STAYS IN THE NUMERATOR: redundant on coverage, not a publication mirror",
- "wall_seconds": 2.8,
+ "wall_seconds": 8.7,
  "years": [
-  2023,
   2024,
   2025,
-  2026
+  2026,
+  2027
  ]
 }

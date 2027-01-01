@@ -1,5 +1,5 @@
 {
- "baseline_scored_at": "2026-12-19T16:47:23+00:00",
+ "baseline_scored_at": "2027-01-01T22:01:41+00:00",
  "feeds": {
   "acronis": {
    "cnas_new_effective": 1,
@@ -7,17 +7,17 @@
     "Acronis"
    ],
    "combine": "union",
-   "lead_n": 21,
-   "unpublished_n": 4,
+   "lead_n": 22,
+   "unpublished_n": 2,
    "verdict": "detecting",
-   "wall_seconds": 3.1
+   "wall_seconds": 2.5
   },
   "alas": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 1244,
-   "unpublished_n": 147,
+   "lead_n": 846,
+   "unpublished_n": 125,
    "verdict": "redundant",
    "wall_seconds": 1.2
   },
@@ -26,9 +26,9 @@
    "cnas_new_effective_names": [],
    "combine": "union",
    "lead_n": 0,
-   "unpublished_n": 244,
+   "unpublished_n": 209,
    "verdict": "redundant",
-   "wall_seconds": 5.5
+   "wall_seconds": 6.5
   },
   "arch": {
    "cnas_new_effective": 0,
@@ -37,7 +37,7 @@
    "lead_n": 0,
    "unpublished_n": 0,
    "verdict": "unmeasurable",
-   "wall_seconds": 1.8
+   "wall_seconds": 1.6
   },
   "broadcom": {
    "cnas_new_effective": 1,
@@ -45,10 +45,10 @@
     "ca"
    ],
    "combine": "union",
-   "lead_n": 248,
+   "lead_n": 172,
    "unpublished_n": 3,
    "verdict": "detecting",
-   "wall_seconds": 1.2
+   "wall_seconds": 1.0
   },
   "certcc": {
    "cnas_new_effective": 2,
@@ -57,22 +57,23 @@
     "twcert"
    ],
    "combine": "union",
-   "lead_n": 65,
-   "unpublished_n": 17,
+   "lead_n": 55,
+   "unpublished_n": 16,
    "verdict": "detecting",
-   "wall_seconds": 16.2
+   "wall_seconds": 15.9
   },
   "csaf": {
-   "cnas_new_effective": 46,
+   "cnas_new_effective": 47,
    "cnas_new_effective_names": [
+    "Absolute",
     "Axis",
-    "BD",
     "BT",
     "Baxter",
     "Carrier",
     "Citrix",
     "CyberDanube",
     "DEVOLUTIONS",
+    "DIVD",
     "Danfoss",
     "Dragos",
     "Fortra",
@@ -82,7 +83,6 @@
     "Hanwha_Vision",
     "Hitachi_Energy",
     "Honeywell",
-    "Kaspersky",
     "Mandiant",
     "Medtronic",
     "Moxa",
@@ -105,6 +105,7 @@
     "Zyxel",
     "atlassian",
     "avaya",
+    "checkpoint",
     "jci",
     "juniper",
     "krcert",
@@ -113,28 +114,28 @@
     "wibu"
    ],
    "combine": "union",
-   "lead_n": 7419,
-   "unpublished_n": 501,
+   "lead_n": 8685,
+   "unpublished_n": 426,
    "verdict": "detecting",
-   "wall_seconds": 1384.4
+   "wall_seconds": 986.6
   },
   "debian": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
    "lead_n": 0,
-   "unpublished_n": 426,
+   "unpublished_n": 398,
    "verdict": "redundant",
-   "wall_seconds": 2.8
+   "wall_seconds": 8.7
   },
   "ghsa": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 4838,
-   "unpublished_n": 42,
+   "lead_n": 4546,
+   "unpublished_n": 40,
    "verdict": "redundant",
-   "wall_seconds": 273.5
+   "wall_seconds": 242.6
   },
   "ghsa-repos": {
    "cnas_new_effective": 5,
@@ -146,10 +147,10 @@
     "postiz"
    ],
    "combine": "union",
-   "lead_n": 9313,
-   "unpublished_n": 678,
+   "lead_n": 9200,
+   "unpublished_n": 676,
    "verdict": "detecting",
-   "wall_seconds": 193.7
+   "wall_seconds": 181.4
   },
   "jvn": {
    "cnas_new_effective": 4,
@@ -160,19 +161,19 @@
     "Xerox"
    ],
    "combine": "union",
-   "lead_n": 707,
-   "unpublished_n": 13,
+   "lead_n": 425,
+   "unpublished_n": 4,
    "verdict": "detecting",
-   "wall_seconds": 8.2
+   "wall_seconds": 6.2
   },
   "mozilla": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 171,
+   "lead_n": 51,
    "unpublished_n": 0,
    "verdict": "redundant",
-   "wall_seconds": 11.1
+   "wall_seconds": 8.8
   },
   "msrc": {
    "cnas_new_effective": 1,
@@ -180,28 +181,28 @@
     "twcert"
    ],
    "combine": "union",
-   "lead_n": 473,
-   "unpublished_n": 11,
+   "lead_n": 405,
+   "unpublished_n": 31,
    "verdict": "detecting",
-   "wall_seconds": 11.7
+   "wall_seconds": 18.1
   },
   "oss-security": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 1106,
-   "unpublished_n": 38,
+   "lead_n": 931,
+   "unpublished_n": 35,
    "verdict": "redundant",
-   "wall_seconds": 51.1
+   "wall_seconds": 39.4
   },
   "osv": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 8275,
-   "unpublished_n": 133,
+   "lead_n": 7372,
+   "unpublished_n": 124,
    "verdict": "redundant",
-   "wall_seconds": 16.5
+   "wall_seconds": 24.9
   },
   "redhat": {
    "cnas_new_effective": 2,
@@ -210,67 +211,66 @@
     "Yugabyte"
    ],
    "combine": "union",
-   "lead_n": 3470,
-   "unpublished_n": 175,
+   "lead_n": 2726,
+   "unpublished_n": 155,
    "verdict": "detecting",
-   "wall_seconds": 30.8
+   "wall_seconds": 23.6
   },
   "samsung": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 666,
-   "unpublished_n": 70,
+   "lead_n": 692,
+   "unpublished_n": 43,
    "verdict": "redundant",
-   "wall_seconds": 1.4
+   "wall_seconds": 1.6
   },
   "ubuntu": {
    "cnas_new_effective": 0,
    "cnas_new_effective_names": [],
    "combine": "union",
-   "lead_n": 16,
-   "unpublished_n": 153,
+   "lead_n": 18,
+   "unpublished_n": 75,
    "verdict": "redundant",
-   "wall_seconds": 366.5
+   "wall_seconds": 871.4
   },
   "ubuntu-osv": {
-   "cnas_new_effective": 1,
+   "cnas_new_effective": 2,
    "cnas_new_effective_names": [
+    "Bitdefender",
     "Jaspersoft"
    ],
    "combine": "union",
-   "lead_n": 644,
-   "unpublished_n": 392,
+   "lead_n": 396,
+   "unpublished_n": 356,
    "verdict": "detecting",
-   "wall_seconds": 82.0
+   "wall_seconds": 60.6
   },
   "zdi": {
-   "cnas_new_effective": 4,
+   "cnas_new_effective": 2,
    "cnas_new_effective_names": [
     "Lexmark",
-    "PaperCut",
-    "WDC_PSIRT",
     "bosch"
    ],
    "combine": "union",
-   "lead_n": 2525,
-   "unpublished_n": 72,
+   "lead_n": 1480,
+   "unpublished_n": 58,
    "verdict": "detecting",
-   "wall_seconds": 11.2
+   "wall_seconds": 10.0
   }
  },
  "live": {
-  "effective_n": 286,
-  "fetched": "2026-12-19",
-  "generated_at": "2026-12-19T12:35:26+00:00",
-  "ids_short": 42661,
+  "effective_n": 282,
+  "fetched": "2027-01-01",
+  "generated_at": "2027-01-01T20:15:27+00:00",
+  "ids_short": 27567,
   "pinned": true,
   "rows_short": {
-   "csaf": 42629,
-   "ghsa-repos": 32
+   "csaf": 27537,
+   "ghsa-repos": 30
   },
-  "source_commit": "ba5f59d43cc6"
+  "source_commit": "b327a7995859"
  },
  "note": "each feed scored against ALL THE OTHERS, so these marginal figures do not sum: two feeds that both uniquely cover the same CNA each score 0",
- "scored_at": "2026-12-20T01:41:59+00:00"
+ "scored_at": "2027-01-01T22:22:53+00:00"
 }

@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 256,
+  "effective_n": 254,
   "feeds": [
    "acronis",
    "alas",
@@ -22,10 +22,10 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-12-19T16:47:23+00:00"
+  "scored_at": "2027-01-01T22:01:41+00:00"
  },
- "bytes": 234074282,
- "cnas_effective_alone": 37,
+ "bytes": 129601250,
+ "cnas_effective_alone": 42,
  "cnas_new_effective": 5,
  "cnas_new_effective_names": [
   "Okta",
@@ -34,62 +34,62 @@
   "netflix",
   "postiz"
  ],
- "cnas_reached": 70,
+ "cnas_reached": 67,
  "combine": "union",
  "disclosure": {
-  "dated_n": 15063,
+  "dated_n": 14169,
   "lead_examples": [
-   "CVE-2023-40772",
-   "CVE-2023-51769",
    "CVE-2025-68469",
    "CVE-2024-46508",
-   "CVE-2024-46507"
+   "CVE-2024-46507",
+   "CVE-2024-22031",
+   "CVE-2025-24531"
   ],
-  "lead_max_days": 1099,
-  "lead_median_days": 13,
-  "lead_n": 9313,
-  "lead_pct": 61.83,
-  "mirror_n": 5750,
-  "undated_n": 86,
+  "lead_max_days": 901,
+  "lead_median_days": 14,
+  "lead_n": 9200,
+  "lead_pct": 64.93,
+  "mirror_n": 4969,
+  "undated_n": 89,
   "unpublished_examples": [
-   "CVE-2023-28641",
-   "CVE-2023-6537",
    "CVE-2024-10039",
    "CVE-2024-21486",
-   "CVE-2024-2699"
+   "CVE-2024-2699",
+   "CVE-2024-28177",
+   "CVE-2024-28178"
   ],
-  "unpublished_n": 678
+  "unpublished_n": 676
  },
  "feed": "ghsa-repos",
  "health": {},
- "ids": 15827,
- "ids_new": 7943,
+ "ids": 14934,
+ "ids_new": 7383,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 286,
-  "fetched": "2026-12-19",
-  "generated_at": "2026-12-19T12:35:26+00:00",
-  "ids_short": 42661,
+  "effective_n": 282,
+  "fetched": "2027-01-01",
+  "generated_at": "2027-01-01T20:15:27+00:00",
+  "ids_short": 27567,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 27,567 rows colder than the live run",
   "rows_short": {
-   "csaf": 42629,
-   "ghsa-repos": 32
+   "csaf": 27537,
+   "ghsa-repos": 30
   },
-  "source_commit": "ba5f59d43cc6",
+  "source_commit": "b327a7995859",
   "upper_bound": null
  },
- "scored_at": "2026-12-20T01:41:55+00:00",
+ "scored_at": "2027-01-01T22:22:50+00:00",
  "stability": null,
  "verdict": "detecting",
- "verdict_reason": "5 marginal CNA(s) and 9313 lead / 678 unpublished references",
- "wall_seconds": 193.7,
+ "verdict_reason": "5 marginal CNA(s) and 9200 lead / 676 unpublished references",
+ "wall_seconds": 181.4,
  "years": [
-  2023,
   2024,
   2025,
-  2026
+  2026,
+  2027
  ]
 }

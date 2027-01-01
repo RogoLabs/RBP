@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 259,
+  "effective_n": 257,
   "feeds": [
    "acronis",
    "alas",
@@ -22,31 +22,31 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-12-19T16:47:23+00:00"
+  "scored_at": "2027-01-01T22:01:41+00:00"
  },
- "bytes": 1310020,
- "cnas_effective_alone": 11,
+ "bytes": 1241106,
+ "cnas_effective_alone": 9,
  "cnas_new_effective": 2,
  "cnas_new_effective_names": [
   "Insyde",
   "twcert"
  ],
- "cnas_reached": 28,
+ "cnas_reached": 25,
  "combine": "union",
  "disclosure": {
-  "dated_n": 350,
+  "dated_n": 320,
   "lead_examples": [
-   "CVE-2023-7005",
    "CVE-2024-2201",
    "CVE-2025-11919",
    "CVE-2026-0685",
-   "CVE-2026-0828"
+   "CVE-2026-0828",
+   "CVE-2025-57783"
   ],
-  "lead_max_days": 287,
-  "lead_median_days": 8,
-  "lead_n": 65,
-  "lead_pct": 18.57,
-  "mirror_n": 285,
+  "lead_max_days": 254,
+  "lead_median_days": 9,
+  "lead_n": 55,
+  "lead_pct": 17.19,
+  "mirror_n": 265,
   "undated_n": 0,
   "unpublished_examples": [
    "CVE-2024-24481",
@@ -55,38 +55,38 @@
    "CVE-2025-13834",
    "CVE-2025-6243"
   ],
-  "unpublished_n": 17
+  "unpublished_n": 16
  },
  "feed": "certcc",
  "health": {},
- "ids": 367,
- "ids_new": 224,
+ "ids": 336,
+ "ids_new": 204,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 286,
-  "fetched": "2026-12-19",
-  "generated_at": "2026-12-19T12:35:26+00:00",
-  "ids_short": 42661,
+  "effective_n": 282,
+  "fetched": "2027-01-01",
+  "generated_at": "2027-01-01T20:15:27+00:00",
+  "ids_short": 27567,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 27,567 rows colder than the live run",
   "rows_short": {
-   "csaf": 42629,
-   "ghsa-repos": 32
+   "csaf": 27537,
+   "ghsa-repos": 30
   },
-  "source_commit": "ba5f59d43cc6",
+  "source_commit": "b327a7995859",
   "upper_bound": null
  },
- "scored_at": "2026-12-20T01:41:54+00:00",
+ "scored_at": "2027-01-01T22:22:48+00:00",
  "stability": null,
  "verdict": "detecting",
- "verdict_reason": "2 marginal CNA(s) and 65 lead / 17 unpublished references",
- "wall_seconds": 16.2,
+ "verdict_reason": "2 marginal CNA(s) and 55 lead / 16 unpublished references",
+ "wall_seconds": 15.9,
  "years": [
-  2023,
   2024,
   2025,
-  2026
+  2026,
+  2027
  ]
 }

@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 215,
+  "effective_n": 212,
   "feeds": [
    "acronis",
    "alas",
@@ -22,20 +22,21 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-12-19T16:47:23+00:00"
+  "scored_at": "2027-01-01T22:01:41+00:00"
  },
- "bytes": 8282045488,
- "cnas_effective_alone": 187,
- "cnas_new_effective": 46,
+ "bytes": 5314805984,
+ "cnas_effective_alone": 199,
+ "cnas_new_effective": 47,
  "cnas_new_effective_names": [
+  "Absolute",
   "Axis",
-  "BD",
   "BT",
   "Baxter",
   "Carrier",
   "Citrix",
   "CyberDanube",
   "DEVOLUTIONS",
+  "DIVD",
   "Danfoss",
   "Dragos",
   "Fortra",
@@ -45,7 +46,6 @@
   "Hanwha_Vision",
   "Hitachi_Energy",
   "Honeywell",
-  "Kaspersky",
   "Mandiant",
   "Medtronic",
   "Moxa",
@@ -68,6 +68,7 @@
   "Zyxel",
   "atlassian",
   "avaya",
+  "checkpoint",
   "jci",
   "juniper",
   "krcert",
@@ -75,69 +76,69 @@
   "palo_alto",
   "wibu"
  ],
- "cnas_reached": 241,
+ "cnas_reached": 252,
  "combine": "union",
  "disclosure": {
-  "dated_n": 54223,
+  "dated_n": 61753,
   "lead_examples": [
-   "CVE-2023-3634",
-   "CVE-2023-53765",
-   "CVE-2023-53634",
-   "CVE-2023-53381",
-   "CVE-2023-53393"
+   "CVE-2024-7956",
+   "CVE-2024-7952",
+   "CVE-2024-7953",
+   "CVE-2024-40858",
+   "CVE-2025-43867"
   ],
-  "lead_max_days": 954,
+  "lead_max_days": 692,
   "lead_median_days": 1,
-  "lead_n": 7419,
-  "lead_pct": 13.68,
-  "mirror_n": 46804,
+  "lead_n": 8685,
+  "lead_pct": 14.06,
+  "mirror_n": 53068,
   "undated_n": 10,
   "unpublished_examples": [
-   "CVE-2023-20502",
-   "CVE-2023-20503",
-   "CVE-2023-20504",
-   "CVE-2023-20505",
-   "CVE-2023-20536"
+   "CVE-2024-20452",
+   "CVE-2024-20453",
+   "CVE-2024-28177",
+   "CVE-2024-28178",
+   "CVE-2024-31884"
   ],
-  "unpublished_n": 501
+  "unpublished_n": 426
  },
  "feed": "csaf",
  "health": {
   "capped": true,
-  "detail": "18 providers; 54734 ids; 3 stopped on time budget; 3 still catching up; 1 no advisories in scope; see the provider rows below",
+  "detail": "18 providers; 62189 ids; 3 stopped on time budget; 3 still catching up; 1 no advisories in scope; see the provider rows below",
   "ok": false,
-  "rows": 54734,
+  "rows": 62189,
   "status": "capped",
   "truncated": true
  },
- "ids": 54734,
- "ids_new": 15712,
+ "ids": 62189,
+ "ids_new": 16825,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 286,
-  "fetched": "2026-12-19",
-  "generated_at": "2026-12-19T12:35:26+00:00",
-  "ids_short": 42661,
+  "effective_n": 282,
+  "fetched": "2027-01-01",
+  "generated_at": "2027-01-01T20:15:27+00:00",
+  "ids_short": 27567,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 27,567 rows colder than the live run",
   "rows_short": {
-   "csaf": 42629,
-   "ghsa-repos": 32
+   "csaf": 27537,
+   "ghsa-repos": 30
   },
-  "source_commit": "ba5f59d43cc6",
+  "source_commit": "b327a7995859",
   "upper_bound": null
  },
- "scored_at": "2026-12-20T01:41:54+00:00",
+ "scored_at": "2027-01-01T22:22:48+00:00",
  "stability": null,
  "verdict": "detecting",
- "verdict_reason": "46 marginal CNA(s) and 7419 lead / 501 unpublished references",
- "wall_seconds": 1384.4,
+ "verdict_reason": "47 marginal CNA(s) and 8685 lead / 426 unpublished references",
+ "wall_seconds": 986.6,
  "years": [
-  2023,
   2024,
   2025,
-  2026
+  2026,
+  2027
  ]
 }
