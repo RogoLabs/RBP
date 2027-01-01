@@ -1,6 +1,6 @@
 {
  "baseline": {
-  "effective_n": 257,
+  "effective_n": 255,
   "feeds": [
    "acronis",
    "alas",
@@ -22,10 +22,10 @@
    "ubuntu-osv",
    "zdi"
   ],
-  "scored_at": "2026-12-19T16:47:23+00:00"
+  "scored_at": "2027-01-01T22:01:41+00:00"
  },
- "bytes": 2414910,
- "cnas_effective_alone": 26,
+ "bytes": 2250216,
+ "cnas_effective_alone": 25,
  "cnas_new_effective": 4,
  "cnas_new_effective_names": [
   "NEC",
@@ -33,62 +33,68 @@
   "Panasonic_Holdings_Corporation",
   "Xerox"
  ],
- "cnas_reached": 63,
+ "cnas_reached": 56,
  "combine": "union",
  "disclosure": {
-  "dated_n": 3513,
+  "dated_n": 4207,
   "lead_examples": [
-   "CVE-2024-54014",
-   "CVE-2023-35841",
    "CVE-2025-4960",
-   "CVE-2023-39223",
-   "CVE-2023-39933"
+   "CVE-2024-28038",
+   "CVE-2024-28955",
+   "CVE-2024-29146",
+   "CVE-2024-29978"
   ],
-  "lead_max_days": 469,
-  "lead_median_days": 5,
-  "lead_n": 707,
-  "lead_pct": 20.13,
-  "mirror_n": 2806,
+  "lead_max_days": 226,
+  "lead_median_days": 4,
+  "lead_n": 425,
+  "lead_pct": 10.1,
+  "mirror_n": 3782,
   "undated_n": 0,
   "unpublished_examples": [
-   "CVE-2023-1658",
    "CVE-2024-25555",
    "CVE-2024-57391",
    "CVE-2025-71386",
    "CVE-2025-71387"
   ],
-  "unpublished_n": 13
+  "unpublished_n": 4
  },
  "feed": "jvn",
- "health": {},
- "ids": 3526,
- "ids_new": 1447,
+ "health": {
+  "capped": false,
+  "detail": "read 2024+2025+2026; failed 2027: HTTP Error 404: Not Found",
+  "ok": false,
+  "rows": 4211,
+  "status": "truncated",
+  "truncated": true
+ },
+ "ids": 4211,
+ "ids_new": 1255,
  "live": {
   "already_merged": true,
   "cnas_new_effective": null,
   "cnas_new_effective_names": null,
-  "effective_n": 286,
-  "fetched": "2026-12-19",
-  "generated_at": "2026-12-19T12:35:26+00:00",
-  "ids_short": 42661,
+  "effective_n": 282,
+  "fetched": "2027-01-01",
+  "generated_at": "2027-01-01T20:15:27+00:00",
+  "ids_short": 27567,
   "pinned": true,
-  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 42,661 rows colder than the live run",
+  "reason": "already in the live profile, so it cannot be marginal to a set that contains it; the figure above is the leave-one-out one, against this machine's baseline, and is an upper bound while that baseline is 27,567 rows colder than the live run",
   "rows_short": {
-   "csaf": 42629,
-   "ghsa-repos": 32
+   "csaf": 27537,
+   "ghsa-repos": 30
   },
-  "source_commit": "ba5f59d43cc6",
+  "source_commit": "b327a7995859",
   "upper_bound": null
  },
- "scored_at": "2026-12-20T01:41:56+00:00",
+ "scored_at": "2027-01-01T22:22:50+00:00",
  "stability": null,
  "verdict": "detecting",
- "verdict_reason": "4 marginal CNA(s) and 707 lead / 13 unpublished references",
- "wall_seconds": 8.2,
+ "verdict_reason": "4 marginal CNA(s) and 425 lead / 4 unpublished references",
+ "wall_seconds": 6.2,
  "years": [
-  2023,
   2024,
   2025,
-  2026
+  2026,
+  2027
  ]
 }
