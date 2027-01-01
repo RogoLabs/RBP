@@ -141,6 +141,19 @@ def _feed_rows(summary):
     return out
 
 
+def _window(summary):
+    """The year window a run read, as a sorted tuple, or None if not recorded."""
+    cov = (summary.get("coverage") or (summary.get("summary") or {}).get("coverage")
+           or {})
+    years = cov.get("window") if isinstance(cov, dict) else None
+    if not years:
+        return None
+    try:
+        return tuple(sorted(int(y) for y in years))
+    except (TypeError, ValueError):
+        return None
+
+
 def _feed_status(summary):
     """{feed or provider: (status, detail)}, flattened the same way as _feed_rows.
 
@@ -292,10 +305,26 @@ def review(site_dir, snapshots_dir=None):
     # current one, which includes the previous. Seeding it with the previous run
     # as well was dead code, and a mutation that emptied the seed changed
     # nothing, which is how it was found.
+    #
+    # WITHIN ONE YEAR WINDOW. Feeds read `coverage.window(today)`, so on
+    # January 1 the oldest year leaves every feed at once and each one's count
+    # falls by that year's share. 2027-01-01 dropped 2023: broadcom 1,453 ->
+    # 1,015, osv:Android 2,557 -> 1,847, osv:Maven 3,294 -> 2,353, all status
+    # ok, and this check failed the build and stopped the deploy. A best
+    # reached over a different window measures a different population, the
+    # same reason check 4 adds back `epoch_excluded`, so it is not a baseline.
+    # The first runs of the new window set the new best, and a real shrink
+    # inside it still fails. A snapshot that recorded no window is compared,
+    # as before.
+    now_window = _window(now)
     best = {}
     for snap in snaps[:-1]:
         try:
-            for k, v in _feed_rows(_summary(snap)).items():
+            summary = _summary(snap)
+            then_window = _window(summary)
+            if now_window and then_window and then_window != now_window:
+                continue
+            for k, v in _feed_rows(summary).items():
                 if isinstance(v, int) and v > (best.get(k) or 0):
                     best[k] = v
         except (OSError, ValueError):
